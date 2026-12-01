@@ -12,10 +12,12 @@ inputs:
 runs:
   using: composite
   steps:
-    - name: Set up Python 3.8
-      uses: actions/setup-python@v3
+    # 3.8 is no longer available on ubuntu-latest; that made every run fail
+    # in the first step from 2026-04 on.
+    - name: Set up Python 3.12
+      uses: actions/setup-python@v5
       with:
-        python-version: "3.8"
+        python-version: "3.12"
     - name: Install YGOJSON
       shell: bash
       run: |

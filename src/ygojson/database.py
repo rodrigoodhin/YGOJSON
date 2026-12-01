@@ -16,7 +16,7 @@ from .version import __version__
 SCHEMA_VERSION = 1
 """The version of the JSON schema we are currently at."""
 
-USER_AGENT = f"YGOJSON/{__version__} (https://github.com/iconmaster5326/YGOJSON)"
+USER_AGENT = f"YGOJSON/{__version__} (https://github.com/rodrigoodhin/YGOJSON; https://odhinbox.com)"
 """The User-Agent string we use when making requests."""
 
 ROOT_DIR = os.path.abspath(
