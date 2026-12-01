@@ -3613,17 +3613,23 @@ class YugipediaBatcher:
             }
             response_text = make_request(query).text
             pages_xml = xml.etree.ElementTree.fromstring(response_text)
+            # MediaWiki bumps the export schema version (0.10 -> 0.11 broke every
+            # lookup silently: no pages matched, so nothing was ever imported).
+            # Use whatever namespace the server actually sent.
+            ns = dict(NAMESPACES)
+            if pages_xml.tag.startswith("{"):
+                ns["mw"] = pages_xml.tag[1:].split("}", 1)[0]
 
-            for page_xml in pages_xml.findall("mw:page", NAMESPACES):
-                id = int(page_xml.find("mw:id", NAMESPACES).text)
-                title = page_xml.find("mw:title", NAMESPACES).text
+            for page_xml in pages_xml.findall("mw:page", ns):
+                id = int(page_xml.find("mw:id", ns).text)
+                title = page_xml.find("mw:title", ns).text
 
                 self.namesToIDs[title] = id
                 self.idsToNames[id] = title
 
                 contents = (
-                    page_xml.find("mw:revision", NAMESPACES)
-                    .find("mw:text", NAMESPACES)
+                    page_xml.find("mw:revision", ns)
+                    .find("mw:text", ns)
                     .text
                 )
                 self.pageContentsCache[id] = contents
