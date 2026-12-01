@@ -3627,11 +3627,7 @@ class YugipediaBatcher:
                 self.namesToIDs[title] = id
                 self.idsToNames[id] = title
 
-                contents = (
-                    page_xml.find("mw:revision", ns)
-                    .find("mw:text", ns)
-                    .text
-                )
+                contents = page_xml.find("mw:revision", ns).find("mw:text", ns).text
                 self.pageContentsCache[id] = contents
                 for callback in pending.get(id, []):
                     callback(contents)
