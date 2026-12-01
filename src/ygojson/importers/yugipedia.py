@@ -605,7 +605,13 @@ def parse_card(
         if not value:
             logging.warn(f"Spell/trap has no subcategory: {title}")
             return False
-        card.subcategory = SubCategory(value.lower().replace("-", "").strip())
+        try:
+            card.subcategory = SubCategory(value.lower().replace("-", "").strip())
+        except ValueError:
+            # Placeholder pages (e.g. a not-yet-revealed card with property "???")
+            # used to abort the whole Yugipedia run; skip just that card.
+            logging.warning(f"Spell/trap has unknown subcategory {value!r}: {title}")
+            return False
     elif card.card_type == CardType.TOKEN:
         pass
     elif card.card_type == CardType.SKILL:
