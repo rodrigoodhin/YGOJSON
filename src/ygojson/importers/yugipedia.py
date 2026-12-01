@@ -597,9 +597,13 @@ def parse_card(
 
         value = get_table_entry(cardtable, "link_arrows")
         if value:
-            card.link_arrows = [
-                LinkArrow(x.lower().replace("-", "").strip()) for x in value.split(",")
-            ]
+            arrows = [x.lower().replace("-", "").strip() for x in value.split(",")]
+            if all(a in LinkArrow._value2member_map_ for a in arrows):
+                card.link_arrows = [LinkArrow(a) for a in arrows]
+            else:
+                # e.g. "???" on a Link Monster not fully revealed yet; one such
+                # page used to be able to abort the whole Yugipedia run.
+                logging.warning(f"Unknown link arrows {value.strip()!r} in {title}")
     elif card.card_type == CardType.SPELL or card.card_type == CardType.TRAP:
         value = get_table_entry(cardtable, "property")
         if not value:
