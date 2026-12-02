@@ -21,6 +21,9 @@ from ..database import *
 API_URL = "https://yugipedia.com/api.php"
 RATE_LIMIT = 1.1
 TIME_TO_JUST_REDOWNLOAD_ALL_PAGES = 30 * 24 * 60 * 60  # 1 month-ish
+# Give up after this many failed attempts at one request (~11 min of waiting),
+# so a Yugipedia outage fails the job instead of retrying forever.
+MAX_REQUEST_TRIES = 20
 
 _last_access = time.time()
 
@@ -62,11 +65,17 @@ def make_request(rawparams: typing.Dict[str, str], n_tries=0) -> requests.Respon
             logging.error(
                 f"Yugipedia server returned {response.status_code}: {response.reason}; waiting and retrying..."
             )
+            if n_tries + 1 >= MAX_REQUEST_TRIES:
+                response.raise_for_status()
             time.sleep(RATE_LIMIT * 30)
             return make_request(rawparams, n_tries + 1)
         return response
-    except requests.exceptions.Timeout:
-        logging.error("timeout; waiting and retrying...")
+    except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
+        # A read timeout while streaming the body surfaces as ConnectionError,
+        # not Timeout; uncaught, one slow response killed a 20-minute partition.
+        if n_tries + 1 >= MAX_REQUEST_TRIES:
+            raise
+        logging.error(f"{type(e).__name__}; waiting and retrying...")
         time.sleep(RATE_LIMIT * 30)
         return make_request(rawparams, n_tries + 1)
 
