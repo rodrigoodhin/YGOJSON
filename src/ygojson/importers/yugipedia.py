@@ -135,6 +135,11 @@ SET_CATS = [
     "Category:Yu-Gi-Oh! Master Duel sets",
     "Category:Yu-Gi-Oh! Duel Links sets",
     "Category:Preconstructed Decks",  # for specifically the Speed Duel box decks, because for some reason they have no format category in Yugipedia
+    # TCG tournament prize/play packs that Yugipedia files only under their own
+    # category, not under "TCG sets" (e.g. Ultimate Tournament Pack 1/2,
+    # Winner's Pack 2026-2027), so they were never imported.
+    "Category:Ultimate Tournament Packs",
+    "Category:Winner's Packs",
 ]
 
 BANLIST_CATS = {
@@ -1635,6 +1640,12 @@ MANUAL_RARITY_FIXUPS = {
 }
 
 
+def _code_prefix(code: str) -> str:
+    """The "SET-LL" part of a printing code ("BLZD-EN001" -> "BLZD-EN"), or ""."""
+    match = re.match(r"[^\-]+\-\D*", code or "")
+    return match.group(0) if match else ""
+
+
 def commonprefix(m: typing.Iterable[str]):
     "Given a list of strings, returns the longest common leading component"
 
@@ -2374,7 +2385,21 @@ def parse_tcg_ocg_set(
             if image:
                 raw_locale.images[edition] = image
 
-        prefix = commonprefix(c.code for c in raw_locale.cards.values())
+        # The set's own code prefix (e.g. "BLZD-EN"). A list can also carry
+        # printings under another set code, such as the token section of
+        # Blazing Dominion (TKN5-EN042): the common prefix of every code was
+        # then empty, the locale lost its prefix and every printing its set
+        # code. Take the common prefix over the codes of the most frequent set
+        # code only; with a single set code this is exactly the old result
+        # (and deck letters stay in the suffix: LAVD-ENL01 -> "LAVD-EN").
+        all_codes = [rc.code for rc in raw_locale.cards.values()]
+        set_codes = [code.split("-", 1)[0] for code in all_codes if "-" in code]
+        if set_codes:
+            main_set_code = max(set(set_codes), key=set_codes.count)
+            main_codes = [c for c in all_codes if c.startswith(main_set_code + "-")]
+        else:
+            main_codes = all_codes
+        prefix = commonprefix(main_codes)
         prefixfixer = re.match(r"[^\-]+\-\D*", prefix)
         if prefixfixer:
             prefix = prefixfixer.group(0)
@@ -2382,9 +2407,11 @@ def parse_tcg_ocg_set(
         def suffix_locator(rc: RawPrinting) -> PrintingLocator:
             # locale-independent locator: the code suffix (e.g. "Y20") is the
             # same across locales, whereas the full code contains the
-            # locale-specific prefix
+            # locale-specific prefix. Cut each code at its own prefix, so a
+            # printing listed under another code keeps a proper suffix too.
+            own = prefix if rc.code.startswith(prefix) else _code_prefix(rc.code)
             return PrintingLocator(
-                rc.card, rc.rarity, None if rc.noabbr else rc.code[len(prefix) :]
+                rc.card, rc.rarity, None if rc.noabbr else rc.code[len(own) :]
             )
 
         locale = SetLocale(
