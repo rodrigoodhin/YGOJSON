@@ -14,7 +14,10 @@ on:
 # One generation at a time: two runs would both start from the same v1 data
 # and give the same new printing different UUIDs.
 concurrency:
-  group: generate-database
+  # Renamed from "generate-database": run 46745311319 got stuck in "queued"
+  # during the 2026-12-02 Actions outage and GitHub refuses to cancel or delete
+  # it, so it would hold the old group and block every later run.
+  group: generate-database-v2
   cancel-in-progress: false
 
 env:
