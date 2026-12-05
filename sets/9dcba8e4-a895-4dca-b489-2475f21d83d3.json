@@ -1,0 +1,964 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "9dcba8e4-a895-4dca-b489-2475f21d83d3",
+  "name": {
+    "en": "Hobby League participation cards"
+  },
+  "locales": {
+    "fr": {
+      "language": "fr",
+      "prefix": "HL06-FR",
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cardImages": {
+        "unlimited": {
+          "36eb244a-2571-40d8-a159-0796af41b673": "https://img.yugipedia.com/e/e2/NoblemanofCrossout-HL06-FR-UPR-UE.jpg",
+          "6755ef5c-85c4-4497-b4a0-b28799773723": "https://img.yugipedia.com/d/db/LimiterRemoval-HL06-FR-UPR-UE.png",
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": "https://img.yugipedia.com/7/73/DDWarriorLady-HL06-FR-UPR-UE.png",
+          "473fb172-5cb3-479b-ba10-511e185390b2": "https://img.yugipedia.com/3/31/ReinforcementoftheArmy-HL06-FR-UPR-UE.jpg",
+          "033a0889-c391-4d38-844d-9d97e7da8285": "https://img.yugipedia.com/f/f5/CalloftheHaunted-HL06-FR-UPR-UE.png",
+          "54ec0be8-e890-4c0b-95e9-51519957b43c": "https://img.yugipedia.com/3/38/ShiningAngel-HL06-FR-UPR-UE.jpg",
+          "685245c8-6802-4e5d-a647-ec08acc695e9": "https://img.yugipedia.com/c/cd/MonsterReborn-HL07-FR-UPR-UE.png",
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": "https://img.yugipedia.com/a/a2/NeoSpacianGrandMole-HL07-FR-UPR-UE.jpg",
+          "5c2235a0-8830-4593-bc08-f6f5df9bd128": "https://img.yugipedia.com/2/2e/DarkDustSpirit-HL07-FR-UPR-UE.jpg",
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": "https://img.yugipedia.com/9/9e/RedGadget-HL07-FR-UPR-UE.jpg"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "685245c8-6802-4e5d-a647-ec08acc695e9": {
+            "image": "https://img.yugipedia.com/c/cd/MonsterReborn-HL07-FR-UPR-UE.png"
+          },
+          "6755ef5c-85c4-4497-b4a0-b28799773723": {
+            "image": "https://img.yugipedia.com/d/db/LimiterRemoval-HL06-FR-UPR-UE.png"
+          },
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": {
+            "image": "https://img.yugipedia.com/a/a2/NeoSpacianGrandMole-HL07-FR-UPR-UE.jpg"
+          },
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": {
+            "image": "https://img.yugipedia.com/7/73/DDWarriorLady-HL06-FR-UPR-UE.png"
+          },
+          "5c2235a0-8830-4593-bc08-f6f5df9bd128": {
+            "image": "https://img.yugipedia.com/2/2e/DarkDustSpirit-HL07-FR-UPR-UE.jpg"
+          },
+          "473fb172-5cb3-479b-ba10-511e185390b2": {
+            "image": "https://img.yugipedia.com/3/31/ReinforcementoftheArmy-HL06-FR-UPR-UE.jpg"
+          },
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": {
+            "image": "https://img.yugipedia.com/9/9e/RedGadget-HL07-FR-UPR-UE.jpg"
+          },
+          "033a0889-c391-4d38-844d-9d97e7da8285": {
+            "image": "https://img.yugipedia.com/f/f5/CalloftheHaunted-HL06-FR-UPR-UE.png"
+          },
+          "54ec0be8-e890-4c0b-95e9-51519957b43c": {
+            "image": "https://img.yugipedia.com/3/38/ShiningAngel-HL06-FR-UPR-UE.jpg"
+          },
+          "36eb244a-2571-40d8-a159-0796af41b673": {
+            "image": "https://img.yugipedia.com/e/e2/NoblemanofCrossout-HL06-FR-UPR-UE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "sp": {
+      "language": "es",
+      "prefix": "HL06-SP",
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "it": {
+      "language": "it",
+      "prefix": "HL06-IT",
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cardImages": {
+        "unlimited": {
+          "36eb244a-2571-40d8-a159-0796af41b673": "https://img.yugipedia.com/e/e2/NoblemanofCrossout-HL06-IT-UPR-UE.jpg",
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": "https://img.yugipedia.com/5/5d/DDWarriorLady-HL06-IT-UPR-UE.png",
+          "473fb172-5cb3-479b-ba10-511e185390b2": "https://img.yugipedia.com/c/c7/ReinforcementoftheArmy-HL06-IT-UPR-UE.jpg",
+          "033a0889-c391-4d38-844d-9d97e7da8285": "https://img.yugipedia.com/4/4c/CalloftheHaunted-HL06-IT-UPR-UE.png",
+          "54ec0be8-e890-4c0b-95e9-51519957b43c": "https://img.yugipedia.com/2/2f/ShiningAngel-HL06-IT-UPR-UE.png",
+          "685245c8-6802-4e5d-a647-ec08acc695e9": "https://img.yugipedia.com/c/cb/MonsterReborn-HL07-IT-UPR-UE.png",
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": "https://img.yugipedia.com/d/d7/NeoSpacianGrandMole-HL07-IT-UPR-UE.png",
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": "https://img.yugipedia.com/b/bc/RedGadget-HL07-IT-UPR-UE.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "685245c8-6802-4e5d-a647-ec08acc695e9": {
+            "image": "https://img.yugipedia.com/c/cb/MonsterReborn-HL07-IT-UPR-UE.png"
+          },
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": {
+            "image": "https://img.yugipedia.com/d/d7/NeoSpacianGrandMole-HL07-IT-UPR-UE.png"
+          },
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": {
+            "image": "https://img.yugipedia.com/5/5d/DDWarriorLady-HL06-IT-UPR-UE.png"
+          },
+          "473fb172-5cb3-479b-ba10-511e185390b2": {
+            "image": "https://img.yugipedia.com/c/c7/ReinforcementoftheArmy-HL06-IT-UPR-UE.jpg"
+          },
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": {
+            "image": "https://img.yugipedia.com/b/bc/RedGadget-HL07-IT-UPR-UE.png"
+          },
+          "033a0889-c391-4d38-844d-9d97e7da8285": {
+            "image": "https://img.yugipedia.com/4/4c/CalloftheHaunted-HL06-IT-UPR-UE.png"
+          },
+          "54ec0be8-e890-4c0b-95e9-51519957b43c": {
+            "image": "https://img.yugipedia.com/2/2f/ShiningAngel-HL06-IT-UPR-UE.png"
+          },
+          "36eb244a-2571-40d8-a159-0796af41b673": {
+            "image": "https://img.yugipedia.com/e/e2/NoblemanofCrossout-HL06-IT-UPR-UE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "en": {
+      "language": "en",
+      "prefix": "HL03-EN",
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cardImages": {
+        "unlimited": {
+          "1318a521-75e9-4b7c-9199-73dec03000f1": "https://img.yugipedia.com/3/32/LordoftheLamp-HL1-EN-C-UE.png",
+          "bb138940-5362-46e9-8831-9b15224cd367": "https://img.yugipedia.com/8/8b/Greenkappa-HL1-EN-SR-UE.png",
+          "1fecf59b-2643-4fd8-9b04-5f074a171bff": "https://img.yugipedia.com/1/13/ALegendaryOcean-HL1-EN-C-UE.png",
+          "b4bde91f-d705-4e4b-a6f2-2a5a67b23bbc": "https://img.yugipedia.com/4/4d/LeviaDragonDaedalus-HL1-EN-SR-UE.png",
+          "8865ac0f-921d-4a19-8acd-f261690866ed": "https://img.yugipedia.com/c/c9/FusionGate-HL1-EN-C-UE.png",
+          "49ccbb19-bda6-47b4-85d9-45f02c5d85ee": "https://img.yugipedia.com/9/90/KingoftheSwamp-HL1-EN-SR-UE.png",
+          "9bc7a36d-5040-48aa-be35-bf10b07f5181": "https://img.yugipedia.com/a/aa/CyberJar-HL2-EN-UPR-UE.png",
+          "eeca2ba1-a1ca-416a-9ec5-65aaf15179db": "https://img.yugipedia.com/8/8d/MysticalSpaceTyphoon-HL2-EN-UPR-UE.png",
+          "5cfe4f1b-d03b-414a-94c9-4e338028423c": "https://img.yugipedia.com/4/49/HeavyStorm-HL2-EN-UPR-UE.png",
+          "e2778ee9-2b4e-436b-b8a3-d4331af21601": "https://img.yugipedia.com/d/d4/MaraudingCaptain-HL2-EN-UPR-UE.png",
+          "3e63cda7-631e-4c34-b7dd-2bd90d7de12a": "https://img.yugipedia.com/d/d0/Fissure-HL2-EN-UPR-UE.png",
+          "7dd08af9-8f79-4ec5-9b9a-219840c85ce4": "https://img.yugipedia.com/c/c2/GiantRat-HL03-EN-UPR-UE.png",
+          "57356f8a-fec3-454a-92fe-651008606015": "https://img.yugipedia.com/f/f7/CreatureSwap-HL03-EN-UPR-UE.png",
+          "5ff65f04-8516-4847-bc06-f78b11a50010": "https://img.yugipedia.com/3/32/TrapHole-HL03-EN-UPR-UE.png",
+          "7a8d10e6-b05a-4fa3-b8bd-4690e0d88e36": "https://img.yugipedia.com/f/f4/SpearDragon-HL03-EN-UPR-UE.png",
+          "424d3d82-18fa-4efe-b685-0b10bed93267": "https://img.yugipedia.com/2/26/MysticTomato-HL03-EN-UPR-UE.png",
+          "0094de6b-b659-4892-8ad0-a15d5be0be29": "https://img.yugipedia.com/1/12/RoyalDecree-HL03-EN-UPR-UE.png",
+          "39bbd6a0-aae8-4a69-867e-63829ac2b794": "https://img.yugipedia.com/a/a8/DarkBaltertheTerrible-HL03-EN-UPR-UE.png",
+          "bc9fb7c3-2c8b-4353-82fd-672a5ae3e852": "https://img.yugipedia.com/7/7f/ExiledForce-HL04-EN-UPR-UE.png",
+          "7c1d6681-4cb6-466e-9221-ec0354d18aba": "https://img.yugipedia.com/c/c8/SwordsofRevealingLight-HL04-EN-UPR-UE.png",
+          "06c3b7fe-eda3-47a5-9246-8f08859cec8a": "https://img.yugipedia.com/3/3a/AsuraPriest-HL04-EN-UPR-UE.png",
+          "7ef391b0-1c66-43aa-8fc4-0fc81f8b1dab": "https://img.yugipedia.com/c/c3/GracefulCharity-HL04-EN-UPR-UE.png",
+          "726b61d6-ce67-4473-bbe6-183849c2f5cf": "https://img.yugipedia.com/2/2a/KycootheGhostDestroyer-HL04-EN-UPR-UE.png",
+          "7d7d35c5-b0ab-42e7-859b-700d5f978e5f": "https://img.yugipedia.com/9/9f/TorrentialTribute-HL04-EN-UPR-UE.png",
+          "fc5488b3-3aa1-4b69-8e63-0e3018256f0a": "https://img.yugipedia.com/f/fd/CrystalBeastRubyCarbuncle-HL05-EN-UPR-UE.png",
+          "ba86a8fd-1456-452f-b173-8f6730a272d3": "https://img.yugipedia.com/e/e0/GreenGadget-HL05-EN-UPR-UE.png",
+          "a9ea0f95-364e-46c7-81ba-267c1007f37c": "https://img.yugipedia.com/9/96/CrystalBeacon-HL05-EN-UPR-UE.jpg",
+          "bf51a774-7f1d-4620-b707-2aeecacb45c5": "https://img.yugipedia.com/6/62/DekoichitheBattlechantedLocomotive-HL05-EN-UPR-UE.png",
+          "6c2f709e-91c7-4be0-981f-16751ba42fe8": "https://img.yugipedia.com/0/0b/TheSixSamuraiZanji-HL05-EN-UPR-UE.png",
+          "6071180b-6e82-4321-9b93-b97a34087176": "https://img.yugipedia.com/e/e0/Scapegoat-HL05-EN-UPR-UE.jpg",
+          "36eb244a-2571-40d8-a159-0796af41b673": "https://img.yugipedia.com/9/9a/NoblemanofCrossout-HL06-EN-UPR-UE.png",
+          "6755ef5c-85c4-4497-b4a0-b28799773723": "https://img.yugipedia.com/e/e9/LimiterRemoval-HL06-EN-UPR-UE.jpg",
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": "https://img.yugipedia.com/c/cc/DDWarriorLady-HL06-EN-UPR-UE.jpg",
+          "473fb172-5cb3-479b-ba10-511e185390b2": "https://img.yugipedia.com/6/60/ReinforcementoftheArmy-HL06-EN-UPR-UE.jpg",
+          "033a0889-c391-4d38-844d-9d97e7da8285": "https://img.yugipedia.com/f/fa/CalloftheHaunted-HL06-EN-UPR-UE.png",
+          "54ec0be8-e890-4c0b-95e9-51519957b43c": "https://img.yugipedia.com/b/bc/ShiningAngel-HL06-EN-UPR-UE.png",
+          "685245c8-6802-4e5d-a647-ec08acc695e9": "https://img.yugipedia.com/c/cc/MonsterReborn-HL07-EN-UPR-UE.png",
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": "https://img.yugipedia.com/b/bb/NeoSpacianGrandMole-HL07-EN-UPR-UE.png",
+          "5c2235a0-8830-4593-bc08-f6f5df9bd128": "https://img.yugipedia.com/5/5f/DarkDustSpirit-HL07-EN-UPR-UE.png",
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": "https://img.yugipedia.com/d/d3/RedGadget-HL07-EN-UPR-UE.png",
+          "0a6dabe7-8fe1-4934-8a6a-cac6ce534e3d": "https://img.yugipedia.com/2/2e/CardofSafeReturn-HL07-EN-UPR-UE.png",
+          "2bd70b9a-1338-44d5-a40a-3183f8c36ead": "https://img.yugipedia.com/f/f2/YellowGadget-HL07-EN-UPR-UE.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "685245c8-6802-4e5d-a647-ec08acc695e9": {
+            "image": "https://img.yugipedia.com/c/cc/MonsterReborn-HL07-EN-UPR-UE.png"
+          },
+          "6c2f709e-91c7-4be0-981f-16751ba42fe8": {
+            "image": "https://img.yugipedia.com/0/0b/TheSixSamuraiZanji-HL05-EN-UPR-UE.png"
+          },
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": {
+            "image": "https://img.yugipedia.com/b/bb/NeoSpacianGrandMole-HL07-EN-UPR-UE.png"
+          },
+          "5cfe4f1b-d03b-414a-94c9-4e338028423c": {
+            "image": "https://img.yugipedia.com/4/49/HeavyStorm-HL2-EN-UPR-UE.png"
+          },
+          "6071180b-6e82-4321-9b93-b97a34087176": {
+            "image": "https://img.yugipedia.com/e/e0/Scapegoat-HL05-EN-UPR-UE.jpg"
+          },
+          "5c2235a0-8830-4593-bc08-f6f5df9bd128": {
+            "image": "https://img.yugipedia.com/5/5f/DarkDustSpirit-HL07-EN-UPR-UE.png"
+          },
+          "e2778ee9-2b4e-436b-b8a3-d4331af21601": {
+            "image": "https://img.yugipedia.com/d/d4/MaraudingCaptain-HL2-EN-UPR-UE.png"
+          },
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": {
+            "image": "https://img.yugipedia.com/d/d3/RedGadget-HL07-EN-UPR-UE.png"
+          },
+          "3e63cda7-631e-4c34-b7dd-2bd90d7de12a": {
+            "image": "https://img.yugipedia.com/d/d0/Fissure-HL2-EN-UPR-UE.png"
+          },
+          "7dd08af9-8f79-4ec5-9b9a-219840c85ce4": {
+            "image": "https://img.yugipedia.com/c/c2/GiantRat-HL03-EN-UPR-UE.png"
+          },
+          "57356f8a-fec3-454a-92fe-651008606015": {
+            "image": "https://img.yugipedia.com/f/f7/CreatureSwap-HL03-EN-UPR-UE.png"
+          },
+          "5ff65f04-8516-4847-bc06-f78b11a50010": {
+            "image": "https://img.yugipedia.com/3/32/TrapHole-HL03-EN-UPR-UE.png"
+          },
+          "7a8d10e6-b05a-4fa3-b8bd-4690e0d88e36": {
+            "image": "https://img.yugipedia.com/f/f4/SpearDragon-HL03-EN-UPR-UE.png"
+          },
+          "424d3d82-18fa-4efe-b685-0b10bed93267": {
+            "image": "https://img.yugipedia.com/2/26/MysticTomato-HL03-EN-UPR-UE.png"
+          },
+          "0094de6b-b659-4892-8ad0-a15d5be0be29": {
+            "image": "https://img.yugipedia.com/1/12/RoyalDecree-HL03-EN-UPR-UE.png"
+          },
+          "39bbd6a0-aae8-4a69-867e-63829ac2b794": {
+            "image": "https://img.yugipedia.com/a/a8/DarkBaltertheTerrible-HL03-EN-UPR-UE.png"
+          },
+          "bc9fb7c3-2c8b-4353-82fd-672a5ae3e852": {
+            "image": "https://img.yugipedia.com/7/7f/ExiledForce-HL04-EN-UPR-UE.png"
+          },
+          "7c1d6681-4cb6-466e-9221-ec0354d18aba": {
+            "image": "https://img.yugipedia.com/c/c8/SwordsofRevealingLight-HL04-EN-UPR-UE.png"
+          },
+          "0a6dabe7-8fe1-4934-8a6a-cac6ce534e3d": {
+            "image": "https://img.yugipedia.com/2/2e/CardofSafeReturn-HL07-EN-UPR-UE.png"
+          },
+          "06c3b7fe-eda3-47a5-9246-8f08859cec8a": {
+            "image": "https://img.yugipedia.com/3/3a/AsuraPriest-HL04-EN-UPR-UE.png"
+          },
+          "1318a521-75e9-4b7c-9199-73dec03000f1": {
+            "image": "https://img.yugipedia.com/3/32/LordoftheLamp-HL1-EN-C-UE.png"
+          },
+          "2bd70b9a-1338-44d5-a40a-3183f8c36ead": {
+            "image": "https://img.yugipedia.com/f/f2/YellowGadget-HL07-EN-UPR-UE.png"
+          },
+          "7ef391b0-1c66-43aa-8fc4-0fc81f8b1dab": {
+            "image": "https://img.yugipedia.com/c/c3/GracefulCharity-HL04-EN-UPR-UE.png"
+          },
+          "bb138940-5362-46e9-8831-9b15224cd367": {
+            "image": "https://img.yugipedia.com/8/8b/Greenkappa-HL1-EN-SR-UE.png"
+          },
+          "36eb244a-2571-40d8-a159-0796af41b673": {
+            "image": "https://img.yugipedia.com/9/9a/NoblemanofCrossout-HL06-EN-UPR-UE.png"
+          },
+          "726b61d6-ce67-4473-bbe6-183849c2f5cf": {
+            "image": "https://img.yugipedia.com/2/2a/KycootheGhostDestroyer-HL04-EN-UPR-UE.png"
+          },
+          "1fecf59b-2643-4fd8-9b04-5f074a171bff": {
+            "image": "https://img.yugipedia.com/1/13/ALegendaryOcean-HL1-EN-C-UE.png"
+          },
+          "6755ef5c-85c4-4497-b4a0-b28799773723": {
+            "image": "https://img.yugipedia.com/e/e9/LimiterRemoval-HL06-EN-UPR-UE.jpg"
+          },
+          "7d7d35c5-b0ab-42e7-859b-700d5f978e5f": {
+            "image": "https://img.yugipedia.com/9/9f/TorrentialTribute-HL04-EN-UPR-UE.png"
+          },
+          "b4bde91f-d705-4e4b-a6f2-2a5a67b23bbc": {
+            "image": "https://img.yugipedia.com/4/4d/LeviaDragonDaedalus-HL1-EN-SR-UE.png"
+          },
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": {
+            "image": "https://img.yugipedia.com/c/cc/DDWarriorLady-HL06-EN-UPR-UE.jpg"
+          },
+          "fc5488b3-3aa1-4b69-8e63-0e3018256f0a": {
+            "image": "https://img.yugipedia.com/f/fd/CrystalBeastRubyCarbuncle-HL05-EN-UPR-UE.png"
+          },
+          "8865ac0f-921d-4a19-8acd-f261690866ed": {
+            "image": "https://img.yugipedia.com/c/c9/FusionGate-HL1-EN-C-UE.png"
+          },
+          "473fb172-5cb3-479b-ba10-511e185390b2": {
+            "image": "https://img.yugipedia.com/6/60/ReinforcementoftheArmy-HL06-EN-UPR-UE.jpg"
+          },
+          "ba86a8fd-1456-452f-b173-8f6730a272d3": {
+            "image": "https://img.yugipedia.com/e/e0/GreenGadget-HL05-EN-UPR-UE.png"
+          },
+          "49ccbb19-bda6-47b4-85d9-45f02c5d85ee": {
+            "image": "https://img.yugipedia.com/9/90/KingoftheSwamp-HL1-EN-SR-UE.png"
+          },
+          "033a0889-c391-4d38-844d-9d97e7da8285": {
+            "image": "https://img.yugipedia.com/f/fa/CalloftheHaunted-HL06-EN-UPR-UE.png"
+          },
+          "a9ea0f95-364e-46c7-81ba-267c1007f37c": {
+            "image": "https://img.yugipedia.com/9/96/CrystalBeacon-HL05-EN-UPR-UE.jpg"
+          },
+          "9bc7a36d-5040-48aa-be35-bf10b07f5181": {
+            "image": "https://img.yugipedia.com/a/aa/CyberJar-HL2-EN-UPR-UE.png"
+          },
+          "54ec0be8-e890-4c0b-95e9-51519957b43c": {
+            "image": "https://img.yugipedia.com/b/bc/ShiningAngel-HL06-EN-UPR-UE.png"
+          },
+          "bf51a774-7f1d-4620-b707-2aeecacb45c5": {
+            "image": "https://img.yugipedia.com/6/62/DekoichitheBattlechantedLocomotive-HL05-EN-UPR-UE.png"
+          },
+          "eeca2ba1-a1ca-416a-9ec5-65aaf15179db": {
+            "image": "https://img.yugipedia.com/8/8d/MysticalSpaceTyphoon-HL2-EN-UPR-UE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "de": {
+      "language": "de",
+      "prefix": "HL06-DE",
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cardImages": {
+        "unlimited": {
+          "36eb244a-2571-40d8-a159-0796af41b673": "https://img.yugipedia.com/0/04/NoblemanofCrossout-HL06-DE-UPR-UE.jpg",
+          "6755ef5c-85c4-4497-b4a0-b28799773723": "https://img.yugipedia.com/1/13/LimiterRemoval-HL06-DE-UPR-UE.jpg",
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": "https://img.yugipedia.com/b/bb/DDWarriorLady-HL06-DE-UPR-UE.jpg",
+          "473fb172-5cb3-479b-ba10-511e185390b2": "https://img.yugipedia.com/8/83/ReinforcementoftheArmy-HL06-DE-UPR-UE.jpg",
+          "033a0889-c391-4d38-844d-9d97e7da8285": "https://img.yugipedia.com/0/0b/CalloftheHaunted-HL06-DE-UPR-UE.jpg",
+          "685245c8-6802-4e5d-a647-ec08acc695e9": "https://img.yugipedia.com/b/b3/MonsterReborn-HL07-DE-UPR-UE.png",
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": "https://img.yugipedia.com/7/75/NeoSpacianGrandMole-HL07-DE-UPR-UE.jpg",
+          "5c2235a0-8830-4593-bc08-f6f5df9bd128": "https://img.yugipedia.com/6/6b/DarkDustSpirit-HL07-DE-UPR-UE.jpg",
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": "https://img.yugipedia.com/7/72/RedGadget-HL07-DE-UPR-UE.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "685245c8-6802-4e5d-a647-ec08acc695e9": {
+            "image": "https://img.yugipedia.com/b/b3/MonsterReborn-HL07-DE-UPR-UE.png"
+          },
+          "6755ef5c-85c4-4497-b4a0-b28799773723": {
+            "image": "https://img.yugipedia.com/1/13/LimiterRemoval-HL06-DE-UPR-UE.jpg"
+          },
+          "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64": {
+            "image": "https://img.yugipedia.com/7/75/NeoSpacianGrandMole-HL07-DE-UPR-UE.jpg"
+          },
+          "e04cb181-730f-4553-a433-321cdf3e3d2a": {
+            "image": "https://img.yugipedia.com/b/bb/DDWarriorLady-HL06-DE-UPR-UE.jpg"
+          },
+          "5c2235a0-8830-4593-bc08-f6f5df9bd128": {
+            "image": "https://img.yugipedia.com/6/6b/DarkDustSpirit-HL07-DE-UPR-UE.jpg"
+          },
+          "473fb172-5cb3-479b-ba10-511e185390b2": {
+            "image": "https://img.yugipedia.com/8/83/ReinforcementoftheArmy-HL06-DE-UPR-UE.jpg"
+          },
+          "407fc977-cc77-4986-8685-e4ea6e37a3a6": {
+            "image": "https://img.yugipedia.com/7/72/RedGadget-HL07-DE-UPR-UE.png"
+          },
+          "033a0889-c391-4d38-844d-9d97e7da8285": {
+            "image": "https://img.yugipedia.com/0/0b/CalloftheHaunted-HL06-DE-UPR-UE.jpg"
+          },
+          "36eb244a-2571-40d8-a159-0796af41b673": {
+            "image": "https://img.yugipedia.com/0/04/NoblemanofCrossout-HL06-DE-UPR-UE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "fr"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cards": [
+        {
+          "id": "36eb244a-2571-40d8-a159-0796af41b673",
+          "card": "d46045c7-a2f9-4920-a464-5d25bf485e54",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6755ef5c-85c4-4497-b4a0-b28799773723",
+          "card": "c961c3cb-ad2c-4327-87a7-3fc0f6955ede",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "e04cb181-730f-4553-a433-321cdf3e3d2a",
+          "card": "f930b6c3-6f1a-4fcc-b750-6ff549f8d00e",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "473fb172-5cb3-479b-ba10-511e185390b2",
+          "card": "ecd8b7a4-cd01-435e-8e45-7ab05be5892e",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "033a0889-c391-4d38-844d-9d97e7da8285",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "54ec0be8-e890-4c0b-95e9-51519957b43c",
+          "card": "e1d69b9a-dd3f-4446-85de-28d2e770d68b",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "685245c8-6802-4e5d-a647-ec08acc695e9",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64",
+          "card": "4397e819-cc4e-41ca-b649-7e2fb766aa01",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "5c2235a0-8830-4593-bc08-f6f5df9bd128",
+          "card": "0f2a4cef-9a0f-4db9-91c3-069fe5da0376",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "407fc977-cc77-4986-8685-e4ea6e37a3a6",
+          "card": "6cd1f3c6-32af-490c-a27a-4f2a5ecce542",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "sp"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cards": [
+        {
+          "id": "36eb244a-2571-40d8-a159-0796af41b673",
+          "card": "d46045c7-a2f9-4920-a464-5d25bf485e54",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6755ef5c-85c4-4497-b4a0-b28799773723",
+          "card": "c961c3cb-ad2c-4327-87a7-3fc0f6955ede",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "e04cb181-730f-4553-a433-321cdf3e3d2a",
+          "card": "f930b6c3-6f1a-4fcc-b750-6ff549f8d00e",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "473fb172-5cb3-479b-ba10-511e185390b2",
+          "card": "ecd8b7a4-cd01-435e-8e45-7ab05be5892e",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "033a0889-c391-4d38-844d-9d97e7da8285",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "54ec0be8-e890-4c0b-95e9-51519957b43c",
+          "card": "e1d69b9a-dd3f-4446-85de-28d2e770d68b",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "685245c8-6802-4e5d-a647-ec08acc695e9",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64",
+          "card": "4397e819-cc4e-41ca-b649-7e2fb766aa01",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "5c2235a0-8830-4593-bc08-f6f5df9bd128",
+          "card": "0f2a4cef-9a0f-4db9-91c3-069fe5da0376",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "407fc977-cc77-4986-8685-e4ea6e37a3a6",
+          "card": "6cd1f3c6-32af-490c-a27a-4f2a5ecce542",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "it"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cards": [
+        {
+          "id": "36eb244a-2571-40d8-a159-0796af41b673",
+          "card": "d46045c7-a2f9-4920-a464-5d25bf485e54",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6755ef5c-85c4-4497-b4a0-b28799773723",
+          "card": "c961c3cb-ad2c-4327-87a7-3fc0f6955ede",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "e04cb181-730f-4553-a433-321cdf3e3d2a",
+          "card": "f930b6c3-6f1a-4fcc-b750-6ff549f8d00e",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "473fb172-5cb3-479b-ba10-511e185390b2",
+          "card": "ecd8b7a4-cd01-435e-8e45-7ab05be5892e",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "033a0889-c391-4d38-844d-9d97e7da8285",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "54ec0be8-e890-4c0b-95e9-51519957b43c",
+          "card": "e1d69b9a-dd3f-4446-85de-28d2e770d68b",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "685245c8-6802-4e5d-a647-ec08acc695e9",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64",
+          "card": "4397e819-cc4e-41ca-b649-7e2fb766aa01",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "5c2235a0-8830-4593-bc08-f6f5df9bd128",
+          "card": "0f2a4cef-9a0f-4db9-91c3-069fe5da0376",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "407fc977-cc77-4986-8685-e4ea6e37a3a6",
+          "card": "6cd1f3c6-32af-490c-a27a-4f2a5ecce542",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cards": [
+        {
+          "id": "1318a521-75e9-4b7c-9199-73dec03000f1",
+          "card": "fb5e1bf2-98a6-4460-9736-fe023948bc21",
+          "suffix": "001",
+          "rarity": "common"
+        },
+        {
+          "id": "bb138940-5362-46e9-8831-9b15224cd367",
+          "card": "d8bb6cb0-7a7c-43a6-b4c7-abacb22b9a7b",
+          "suffix": "002",
+          "rarity": "super"
+        },
+        {
+          "id": "1fecf59b-2643-4fd8-9b04-5f074a171bff",
+          "card": "bdfb23a6-3de2-400e-a726-fab4e813749d",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "b4bde91f-d705-4e4b-a6f2-2a5a67b23bbc",
+          "card": "6e4e69d4-a0a2-4cb5-9431-8b59647f6b10",
+          "suffix": "004",
+          "rarity": "super"
+        },
+        {
+          "id": "8865ac0f-921d-4a19-8acd-f261690866ed",
+          "card": "c5898caf-05d9-4e32-a05e-f5ba39203606",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "49ccbb19-bda6-47b4-85d9-45f02c5d85ee",
+          "card": "f6c3f101-d862-4f12-add1-a3e3cf9ff1e6",
+          "suffix": "006",
+          "rarity": "super"
+        },
+        {
+          "id": "9bc7a36d-5040-48aa-be35-bf10b07f5181",
+          "card": "ef7683fe-c963-4586-bfa7-f4129b2c846a",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "eeca2ba1-a1ca-416a-9ec5-65aaf15179db",
+          "card": "d15ea879-903e-481a-9ad1-774823a8518b",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "f082421e-b5f9-48ad-817c-1d62c1ee6573",
+          "card": "431a6148-ab71-445d-bb82-a18d339701e5",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "5cfe4f1b-d03b-414a-94c9-4e338028423c",
+          "card": "6dc25591-4b27-4931-b5c6-57d9b8235328",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "e2778ee9-2b4e-436b-b8a3-d4331af21601",
+          "card": "08dd85a8-5015-44ed-ade2-548b4cbc686a",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "3e63cda7-631e-4c34-b7dd-2bd90d7de12a",
+          "card": "967ebe38-3c90-4f10-822d-219430d22e94",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7dd08af9-8f79-4ec5-9b9a-219840c85ce4",
+          "card": "eb25ba27-a4a0-40a3-9357-79fc32ffd990",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "57356f8a-fec3-454a-92fe-651008606015",
+          "card": "474f45db-ad93-45f3-89a9-86e1148a5996",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "5ff65f04-8516-4847-bc06-f78b11a50010",
+          "card": "37bca14b-fe1a-4018-ae53-bf9a58e7d02c",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7a8d10e6-b05a-4fa3-b8bd-4690e0d88e36",
+          "card": "c9739160-b2f6-4eb0-b257-396bf2fcab44",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "424d3d82-18fa-4efe-b685-0b10bed93267",
+          "card": "7e30714f-58c9-41de-b9c8-3fc233599882",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "0094de6b-b659-4892-8ad0-a15d5be0be29",
+          "card": "a9dbeee4-36e5-41d6-b454-64acbf96e166",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "39bbd6a0-aae8-4a69-867e-63829ac2b794",
+          "card": "cc999872-d313-486b-b193-de456a83d4b9",
+          "suffix": "007",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "bc9fb7c3-2c8b-4353-82fd-672a5ae3e852",
+          "card": "aa34eedb-34fa-4c46-ae13-b68b56e3581b",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7c1d6681-4cb6-466e-9221-ec0354d18aba",
+          "card": "e1a7a928-8fa0-4ab1-bade-66c0258a0d0c",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "06c3b7fe-eda3-47a5-9246-8f08859cec8a",
+          "card": "a8f3dffe-cc89-4677-a039-a306366cfc2b",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7ef391b0-1c66-43aa-8fc4-0fc81f8b1dab",
+          "card": "1feb78fd-c4b0-4ec9-88ee-e83415479d1e",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "726b61d6-ce67-4473-bbe6-183849c2f5cf",
+          "card": "bcc5a0a5-2c22-48a7-a2b6-103d3da29aec",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7d7d35c5-b0ab-42e7-859b-700d5f978e5f",
+          "card": "64373eb9-b0d1-4d8b-ac79-3eee973a1de7",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "fc5488b3-3aa1-4b69-8e63-0e3018256f0a",
+          "card": "07e7f947-f333-4cf9-8199-420d250e0cea",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "ba86a8fd-1456-452f-b173-8f6730a272d3",
+          "card": "5d2da887-b5db-4c31-9b94-0ef39ccc3ed5",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "a9ea0f95-364e-46c7-81ba-267c1007f37c",
+          "card": "96cf5091-e630-40a6-b939-a64cf06a27f1",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "bf51a774-7f1d-4620-b707-2aeecacb45c5",
+          "card": "57414e8b-038b-4420-a69f-32906a520013",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6c2f709e-91c7-4be0-981f-16751ba42fe8",
+          "card": "c0aa131f-f031-4a01-9adc-e38bad423bf9",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6071180b-6e82-4321-9b93-b97a34087176",
+          "card": "2936d7e9-7c26-4dd4-a2e1-03f2746d6439",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "36eb244a-2571-40d8-a159-0796af41b673",
+          "card": "d46045c7-a2f9-4920-a464-5d25bf485e54",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6755ef5c-85c4-4497-b4a0-b28799773723",
+          "card": "c961c3cb-ad2c-4327-87a7-3fc0f6955ede",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "e04cb181-730f-4553-a433-321cdf3e3d2a",
+          "card": "f930b6c3-6f1a-4fcc-b750-6ff549f8d00e",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "473fb172-5cb3-479b-ba10-511e185390b2",
+          "card": "ecd8b7a4-cd01-435e-8e45-7ab05be5892e",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "033a0889-c391-4d38-844d-9d97e7da8285",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "54ec0be8-e890-4c0b-95e9-51519957b43c",
+          "card": "e1d69b9a-dd3f-4446-85de-28d2e770d68b",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "685245c8-6802-4e5d-a647-ec08acc695e9",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64",
+          "card": "4397e819-cc4e-41ca-b649-7e2fb766aa01",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "5c2235a0-8830-4593-bc08-f6f5df9bd128",
+          "card": "0f2a4cef-9a0f-4db9-91c3-069fe5da0376",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "407fc977-cc77-4986-8685-e4ea6e37a3a6",
+          "card": "6cd1f3c6-32af-490c-a27a-4f2a5ecce542",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "0a6dabe7-8fe1-4934-8a6a-cac6ce534e3d",
+          "card": "785fae5b-face-4067-90a7-9e0872a6de53",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "2bd70b9a-1338-44d5-a40a-3183f8c36ead",
+          "card": "3b9fc1ca-3137-4f79-b687-e2b4af712146",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "de"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/b5/HL-PromoEN.jpg",
+      "cards": [
+        {
+          "id": "36eb244a-2571-40d8-a159-0796af41b673",
+          "card": "d46045c7-a2f9-4920-a464-5d25bf485e54",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6755ef5c-85c4-4497-b4a0-b28799773723",
+          "card": "c961c3cb-ad2c-4327-87a7-3fc0f6955ede",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "e04cb181-730f-4553-a433-321cdf3e3d2a",
+          "card": "f930b6c3-6f1a-4fcc-b750-6ff549f8d00e",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "473fb172-5cb3-479b-ba10-511e185390b2",
+          "card": "ecd8b7a4-cd01-435e-8e45-7ab05be5892e",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "033a0889-c391-4d38-844d-9d97e7da8285",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "005",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "54ec0be8-e890-4c0b-95e9-51519957b43c",
+          "card": "e1d69b9a-dd3f-4446-85de-28d2e770d68b",
+          "suffix": "006",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "685245c8-6802-4e5d-a647-ec08acc695e9",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7ee91f6a-fda3-4b52-9a9e-5191d8efdd64",
+          "card": "4397e819-cc4e-41ca-b649-7e2fb766aa01",
+          "suffix": "002",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "5c2235a0-8830-4593-bc08-f6f5df9bd128",
+          "card": "0f2a4cef-9a0f-4db9-91c3-069fe5da0376",
+          "suffix": "003",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "407fc977-cc77-4986-8685-e4ea6e37a3a6",
+          "card": "6cd1f3c6-32af-490c-a27a-4f2a5ecce542",
+          "suffix": "004",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Hobby League participation cards",
+      "id": 76154
+    }
+  }
+}

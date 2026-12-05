@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "aed6d235-bf31-4323-9012-97794df6eb53",
+  "text": {
+    "en": {
+      "name": "Neo Blue-Eyes Hyper Ultimate Dragon",
+      "effect": "\"Blue-Eyes White Dragon\" + 2 monsters that are \"Blue-Eyes White Dragon\" and/or mention \"Endless Darkness\"\nCan make up to 3 attacks on monsters during each Battle Phase. You can only use each of the following effects of \"Neo Blue-Eyes Hyper Ultimate Dragon\" once per turn. During your Main Phase: You can Set 1 Spell/Trap that mentions \"Endless Darkness\" from your Deck or GY. When your opponent activates a monster effect on the field (Quick Effect): You can banish that monster.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u771f\u9752\u773c\u306e\u8d85\u7a76\u6975\u7adc"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "monsterCardTypes": [
+    "fusion"
+  ],
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 12,
+  "atk": 4500,
+  "def": 3800,
+  "passwords": [],
+  "images": [
+    {
+      "id": "0d6e8d8d-4ab6-431e-81c1-9e1d919d26df",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404029.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404029.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Neo Blue-Eyes Hyper Ultimate Dragon",
+        "id": 1240227
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404029,
+      "name": "neo-blue-eyes-hyper-ultimate-dragon-16074"
+    }
+  },
+  "series": [
+    "0ff35ab8-eac0-4f3b-b4cc-b1b689091c72"
+  ]
+}

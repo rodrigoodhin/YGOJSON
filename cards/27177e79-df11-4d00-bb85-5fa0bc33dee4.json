@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "27177e79-df11-4d00-bb85-5fa0bc33dee4",
+  "text": {
+    "en": {
+      "name": "Neo Chaos Form",
+      "effect": "Activate 1 of these effects (but you can only use each effect of \"Neo Chaos Form\" once per turn);\n\u25cf Fusion Summon 1 \"Blue-Eyes\" Fusion Monster from your Extra Deck, by shuffling its materials from your hand, GY, and/or banishment into the Deck.\n\u25cf Ritual Summon 1 \"Chaos\" or \"Black Luster Soldier\" Ritual Monster from your hand or banishment, by banishing monsters that are \"Blue-Eyes White Dragon\" and/or mention \"Endless Darkness\" from your hand, field, and/or GY whose total Levels equal or exceed its Level.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30cd\u30aa\u30fb\u30ab\u30aa\u30b9\u30fb\u30d5\u30a9\u30fc\u30e0"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "fc92464c-36ec-43b0-8988-6b23087180fc",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404050.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404050.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Neo Chaos Form",
+        "id": 1240232
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404050,
+      "name": "neo-chaos-form-16069"
+    }
+  },
+  "series": [
+    "719bd53b-c688-46b7-abb6-e4d7419360a1"
+  ]
+}

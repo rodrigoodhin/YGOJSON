@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "0035b497-cd3b-467a-9838-213943b42fb7",
+  "text": {
+    "en": {
+      "name": "Pandemic Infection",
+      "effect": "Target 1 monster in your field or GY that mentions \"Endless Darkness\"; you lose LP equal to its ATK, and if you do, monsters your opponent controls lose an equal amount of ATK this turn. You can banish this card from your GY, then target 1 monster your opponent controls with 0 ATK; banish it. You can only use each effect of \"Pandemic Infection\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d1\u30f3\u30c7\u30df\u30c3\u30af\u30fb\u30a4\u30f3\u30d5\u30a7\u30af\u30b7\u30e7\u30f3"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "547a3686-3e03-4512-bd31-393d13aa2f88",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404071.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404071.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Pandemic Infection",
+        "id": 1240236
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404071,
+      "name": "pandemic-infection-16068"
+    }
+  },
+  "series": []
+}

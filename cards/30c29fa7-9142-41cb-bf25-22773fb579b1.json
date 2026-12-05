@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "30c29fa7-9142-41cb-bf25-22773fb579b1",
+  "text": {
+    "en": {
+      "name": "Lightning Blast",
+      "official": false
+    },
+    "ja": {
+      "name": "\u53ec\u96f7\u5f3e"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "continuous",
+  "passwords": [],
+  "images": [
+    {
+      "id": "168ec137-a933-4fd2-80f7-5d69680b0040",
+      "card": "https://img.yugipedia.com/0/02/LightningBlast-VP26-JP-OP.png"
+    }
+  ],
+  "sets": [
+    "32e26487-0157-4542-bec1-3ef3d8123675"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Lightning Blast",
+        "id": 1241960
+      }
+    ]
+  },
+  "series": []
+}

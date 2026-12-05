@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "9750933d-a410-4ab0-894d-8ca7d7670edc",
+  "text": {
+    "en": {
+      "name": "Infernity Shield Bearer",
+      "effect": "Gains 800 DEF while you have no cards in your hand. You can only use each of the following effects of \"Infernity Shield Bearer\" once per turn. If this card is Normal Summoned: You can Special Summon 1 \"Infernity\" monster with 0 DEF from your hand or GY, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can banish this card from your GY; add 1 Level 5 or higher \"Infernity\" monster from your Deck or GY to your hand.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a4\u30f3\u30d5\u30a7\u30eb\u30cb\u30c6\u30a3\u30fb\u30b7\u30fc\u30eb\u30c9\u30d9\u30a2\u30e9\u30fc"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 3,
+  "atk": 0,
+  "def": 1100,
+  "passwords": [],
+  "images": [
+    {
+      "id": "e8d6bba7-f72e-4b94-890d-3013e9143726",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465009.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465009.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Infernity Shield Bearer",
+        "id": 1242305
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465009,
+      "name": "infernity-shield-bearer-16097"
+    }
+  },
+  "series": [
+    "6d111c6f-022f-42b9-85dd-9c996a4843d3"
+  ]
+}

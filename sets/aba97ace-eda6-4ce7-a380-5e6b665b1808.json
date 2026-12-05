@@ -1,0 +1,73 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "aba97ace-eda6-4ce7-a380-5e6b665b1808",
+  "name": {
+    "en": "Pharaoh Tour 2006 promotional cards"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "TKN1-EN",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "preconstructed",
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "2b35bab7-e43d-4849-95cd-b93aa631383d",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "common"
+        },
+        {
+          "id": "ce9af71a-53a8-4c3e-a400-7df9edab0a33",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "41dba6bd-a050-434a-84ee-a7f74a565151",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "b84ccdba-f59e-46d8-8939-12aaf25e2309",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Pharaoh Tour 2006 promotional cards",
+      "id": 708516
+    }
+  }
+}

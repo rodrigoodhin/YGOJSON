@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "ca6ed63d-f872-4ad6-b136-012608a8daea",
+  "text": {
+    "en": {
+      "name": "Blue-Eyes Chaos MAXIMUM Dragon",
+      "effect": "You can Ritual Summon this card with \"Chaos Form\". Must be Ritual Summoned. You can banish this card from your hand; add 1 \"Neo Chaos Form\" from your Deck, GY, or banishment to your hand. You can only use this effect of \"Blue-Eyes Chaos MAXIMUM Dragon\" once per turn. If your monster that mentions \"Endless Darkness\" attacks a Defense Position monster, inflict piercing battle damage to your opponent. Any battle damage your opponent takes from battles involving this card is doubled.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d6\u30eb\u30fc\u30a2\u30a4\u30ba\u30fb\u30ab\u30aa\u30b9\u30fb\uff2d\uff21\uff38\uff29\uff2d\uff35\uff2d\u30fb\u30c9\u30e9\u30b4\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "monsterCardTypes": [
+    "ritual"
+  ],
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 4000,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "3b09fa94-8366-4c81-80e0-093c315cd1a9",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404027.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404027.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Blue-Eyes Chaos MAXIMUM Dragon",
+        "id": 1240225
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404027,
+      "name": "blue-eyes-chaos-maximum-dragon-16073"
+    }
+  },
+  "series": [
+    "719bd53b-c688-46b7-abb6-e4d7419360a1"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "945779c3-a550-47f8-b7d8-c3e4743e86c7",
+  "text": {
+    "en": {
+      "name": "Counterattack Hand",
+      "official": false
+    },
+    "ja": {
+      "name": "\u53cd\u6483\u306e\u624b\u672d"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "quickplay",
+  "passwords": [],
+  "images": [
+    {
+      "id": "d043a9c8-f09d-4fb6-bdb0-936005a37001",
+      "card": "https://img.yugipedia.com/6/6c/CounterattackHand-VP26-JP-OP.png"
+    }
+  ],
+  "sets": [
+    "32e26487-0157-4542-bec1-3ef3d8123675"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Counterattack Hand",
+        "id": 1241963
+      }
+    ]
+  },
+  "series": []
+}

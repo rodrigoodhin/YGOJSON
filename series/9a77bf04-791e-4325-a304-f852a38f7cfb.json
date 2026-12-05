@@ -1,0 +1,23 @@
+{
+  "id": "9a77bf04-791e-4325-a304-f852a38f7cfb",
+  "name": {
+    "en": "Angelechy",
+    "fr": "Anget\u00e9lit\u00e9",
+    "de": "Engelechy",
+    "it": "Angelechy",
+    "pt": "Anjol\u00e9quia",
+    "es": "Angelequia"
+  },
+  "archetype": true,
+  "members": [
+    "78d26ca0-8947-45a7-ab34-ea70cab6b37c",
+    "bf42b5f5-8a6a-4719-85ef-09ecbb91fd70",
+    "ca0c84c2-9c42-4870-9607-a16f07841034"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Angelechy",
+      "id": 1202492
+    }
+  }
+}

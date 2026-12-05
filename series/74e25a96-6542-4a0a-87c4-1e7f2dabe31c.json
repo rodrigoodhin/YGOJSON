@@ -1,0 +1,18 @@
+{
+  "id": "74e25a96-6542-4a0a-87c4-1e7f2dabe31c",
+  "name": {
+    "en": "Endless Darkness",
+    "ja": "\u679c\u3066\u7121\u304d\u95c7"
+  },
+  "archetype": false,
+  "members": [
+    "3b54e4c8-1daf-48b6-892c-ed4e24510542",
+    "8f9312d0-1c37-4c97-b60e-5ed8afa9982c"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Endless Darkness (series)",
+      "id": 1240273
+    }
+  }
+}

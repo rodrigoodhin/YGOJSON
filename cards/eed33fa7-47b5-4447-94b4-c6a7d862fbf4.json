@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "eed33fa7-47b5-4447-94b4-c6a7d862fbf4",
+  "text": {
+    "en": {
+      "name": "Bau the Black Dog Beast",
+      "effect": "If this card is Normal or Special Summoned: You can add 1 Level 7 or higher DARK monster with 2500 DEF, 1 \"Stairway to the Underworld\", or 1 \"Domain of the Dark Ruler\" from your Deck to your hand. If this card is Tributed or banished: You can target 1 Counter Trap in your GY; add it to your hand. You can only use each effect of \"Bau the Black Dog Beast\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u9ed2\u72ac\u7363\u30d0\u30a6"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "beast",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 1800,
+  "def": 1200,
+  "passwords": [],
+  "images": [
+    {
+      "id": "28e2f057-f0d2-4e79-8d63-e62cc066f077",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465001.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465001.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Bau the Black Dog Beast",
+        "id": 1235905
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465001,
+      "name": "bau-the-black-dog-beast-16104"
+    }
+  },
+  "series": [
+    "a13d1a2b-c1e5-4a9e-bf0b-c6504c76e031"
+  ]
+}

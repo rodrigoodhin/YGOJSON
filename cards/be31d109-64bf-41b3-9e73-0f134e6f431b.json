@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "be31d109-64bf-41b3-9e73-0f134e6f431b",
+  "text": {
+    "en": {
+      "name": "Trinitas Magistus",
+      "effect": "2+ Spellcaster monsters\nIf this card is Special Summoned from the Extra Deck: You can equip 1 \"Magistus\" or Spellcaster monster from your Extra Deck to this card as an Equip Spell. You can discard 1 card; return all Fusion, Synchro, Xyz, and Link Monsters from your opponent's field and GY to the Extra Deck. During your opponent's Main Phase (Quick Effect): You can add 1 \"Magistus\" card from your GY or banishment to your hand. You can only use 1 \"Trinitas Magistus\" effect per turn, and only once that turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u5927\u3044\u306a\u308b\u4e09\u8ce2\u8005"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "monsterCardTypes": [
+    "link"
+  ],
+  "type": "spellcaster",
+  "classifications": [
+    "effect"
+  ],
+  "atk": 2500,
+  "linkArrows": [
+    "bottomleft",
+    "bottomright",
+    "topcenter"
+  ],
+  "passwords": [],
+  "images": [
+    {
+      "id": "e285f997-dbc6-4ba0-9750-99922f429aed",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100462001.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100462001.jpg"
+    }
+  ],
+  "sets": [
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Trinitas Magistus",
+        "id": 1233931
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100462001,
+      "name": "trinitas-magistus-16015"
+    }
+  },
+  "series": [
+    "240aca65-2a8b-48d4-9892-ecc341224c04"
+  ]
+}

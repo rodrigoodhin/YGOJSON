@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "8c6fc9c1-48b0-4183-b76f-7097b4527c30",
+  "name": {
+    "en": "Tokyo Game Show 2026 promotional cards",
+    "ja": "\uff34\uff2f\uff2b\uff39\uff2f \uff27\uff21\uff2d\uff25 \uff33\uff28\uff2f\uff37 \uff12\uff10\uff12\uff16"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "TFGX-JP",
+      "date": "2026-09-17",
+      "image": "https://img.yugipedia.com/f/f2/TokyoGameShow2026-PromoJP.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/f/f2/TokyoGameShow2026-PromoJP.png",
+      "cards": [
+        {
+          "id": "c5c85da6-9c44-4ce8-a959-ac48c90171ab",
+          "card": "873fa8ec-6cdd-4c81-8f52-c30cda92f5d7",
+          "suffix": "004",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "84cf21c2-bd82-4368-b049-a44d8a6cd1b9",
+          "card": "2d20c24b-280e-4671-8275-a84e5ad517c0",
+          "suffix": "005",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "eb08d28d-6520-4877-ae5e-9d6de4735d04",
+          "card": "d4e2d317-c075-4fce-97cd-6f217f1be39a",
+          "suffix": "007",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Tokyo Game Show 2026 promotional cards",
+      "id": 1225576
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "0c43d03f-6a18-44dc-9a90-d7aa02ef24e1",
+  "name": {
+    "en": "Duelist King Cup July 2026 prize card",
+    "ja": "\uff24\uff35\uff25\uff2c\uff29\uff33\uff34 \uff2b\uff29\uff2e\uff27 \uff23\uff35\uff30 \u4e0a\u4f4d\u8cde \uff12\uff10\uff12\uff16\u5e74\uff17\u6708\uff5e"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "26YA-JP",
+      "date": "2026-07-04",
+      "image": "https://img.yugipedia.com/f/fc/DuelistKingCup.png",
+      "cardImages": {
+        "unlimited": {
+          "d25dd3f1-be7c-4ddb-98c1-28402485a204": "https://img.yugipedia.com/4/49/WitchoftheBlackForest-26YA-JP-PScR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "d25dd3f1-be7c-4ddb-98c1-28402485a204": {
+            "image": "https://img.yugipedia.com/4/49/WitchoftheBlackForest-26YA-JP-PScR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/f/fc/DuelistKingCup.png",
+      "cards": [
+        {
+          "id": "d25dd3f1-be7c-4ddb-98c1-28402485a204",
+          "card": "c68337e1-a9a5-486b-aca5-b7565c571643",
+          "suffix": "002",
+          "rarity": "prismaticsecret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Duelist King Cup July 2026 prize card",
+      "id": 1200571
+    }
+  }
+}

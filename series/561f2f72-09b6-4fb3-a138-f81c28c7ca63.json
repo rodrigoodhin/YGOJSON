@@ -1,0 +1,25 @@
+{
+  "id": "561f2f72-09b6-4fb3-a138-f81c28c7ca63",
+  "name": {
+    "en": "Zenet",
+    "ja": "\u30bb\u30cd\u30c8",
+    "zh-CN": "\u585e\u5c3c\u7279",
+    "fr": "Z\u00e9net",
+    "de": "Zenet",
+    "it": "Zenet",
+    "pt": "Zenet",
+    "es": "Zenet"
+  },
+  "archetype": true,
+  "members": [
+    "6e10515d-9a09-4bd1-8aff-5c0c4f42e556",
+    "94e3f818-01d1-4b24-a8f8-9c7c07a7e7d8",
+    "adeb2860-3266-45cd-9859-e58e4f8f4164"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Zenet",
+      "id": 1206891
+    }
+  }
+}

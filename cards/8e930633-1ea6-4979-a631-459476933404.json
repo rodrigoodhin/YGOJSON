@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "8e930633-1ea6-4979-a631-459476933404",
+  "text": {
+    "en": {
+      "name": "Ghostrick Garden",
+      "effect": "Once while face-up on the field, during your Main Phase: You can add 1 \"Ghostrick\" monster from your Deck to your hand. If a monster(s) is sent to the GY by an opponent's card effect (except during the Damage Step): You can activate 1 of these effects;\n\u25cf Change 1 face-up or face-down \"Ghostrick\" monster you control to face-up or face-down Defense Position.\n\u25cf Attach the top card of your Deck to 1 \"Ghostrick\" Xyz Monster you control.\nYou can only activate 1 \"Ghostrick Garden\" per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30b4\u30fc\u30b9\u30c8\u30ea\u30c3\u30af\u30fb\u30ac\u30fc\u30c7\u30f3",
+      "effect": "\u3053\u306e\u30ab\u30fc\u30c9\u540d\u306e\u30ab\u30fc\u30c9\u306f\uff11\u30bf\u30fc\u30f3\u306b\uff11\u679a\u3057\u304b\u767a\u52d5\u3067\u304d\u306a\u3044\u3002\u2460\uff1a\u3053\u306e\u30ab\u30fc\u30c9\u304c\u8868\u5074\u8868\u793a\u3067\u5b58\u5728\u3059\u308b\u9650\u308a\uff11\u5ea6\u3060\u3051\u3001\u81ea\u5206\u30e1\u30a4\u30f3\u30d5\u30a7\u30a4\u30ba\u306b\u767a\u52d5\u3067\u304d\u308b\u3002\u30c7\u30c3\u30ad\u304b\u3089\u300c\u30b4\u30fc\u30b9\u30c8\u30ea\u30c3\u30af\u300d\u30e2\u30f3\u30b9\u30bf\u30fc\uff11\u4f53\u3092\u624b\u672d\u306b\u52a0\u3048\u308b\u3002\u2461\uff1a\u30e2\u30f3\u30b9\u30bf\u30fc\u304c\u76f8\u624b\u306e\u52b9\u679c\u3067\u5893\u5730\u3078\u9001\u3089\u308c\u305f\u5834\u5408\u3001\u4ee5\u4e0b\u306e\u52b9\u679c\u304b\u3089\uff11\u3064\u3092\u9078\u629e\u3057\u3066\u767a\u52d5\u3067\u304d\u308b\u3002\n\u25cf\u81ea\u5206\u30d5\u30a3\u30fc\u30eb\u30c9\u306e\u8868\u5074\u8868\u793a\u304b\u88cf\u5074\u5b88\u5099\u8868\u793a\u306e\u300c\u30b4\u30fc\u30b9\u30c8\u30ea\u30c3\u30af\u300d\u30e2\u30f3\u30b9\u30bf\u30fc\uff11\u4f53\u3092\u8868\u5074\u5b88\u5099\u8868\u793a\u304b\u88cf\u5074\u5b88\u5099\u8868\u793a\u306b\u3059\u308b\u3002\n\u25cf\u81ea\u5206\u306e\u30c7\u30c3\u30ad\u306e\u4e00\u756a\u4e0a\u306e\u30ab\u30fc\u30c9\u3092\u81ea\u5206\u30d5\u30a3\u30fc\u30eb\u30c9\u306e\u300c\u30b4\u30fc\u30b9\u30c8\u30ea\u30c3\u30af\u300d\uff38\u30e2\u30f3\u30b9\u30bf\u30fc\uff11\u4f53\u306e\uff38\u7d20\u6750\u306b\u3059\u308b\u3002"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "field",
+  "passwords": [
+    "91488070"
+  ],
+  "images": [
+    {
+      "id": "64e00628-c245-46b1-9b76-2c31b7341ce1",
+      "password": "91488070",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/91488070.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/91488070.jpg"
+    }
+  ],
+  "sets": [
+    "c388e9bd-7685-40c1-a19f-cec437a15528",
+    "c388e9bd-7685-40c1-a19f-cec437a15528",
+    "c388e9bd-7685-40c1-a19f-cec437a15528",
+    "c388e9bd-7685-40c1-a19f-cec437a15528",
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Ghostrick Garden",
+        "id": 1237830
+      }
+    ],
+    "dbID": 24026,
+    "ygoprodeck": {
+      "id": 91488070,
+      "name": "ghostrick-garden-16051"
+    }
+  },
+  "series": [
+    "7b91f89f-fd17-471e-a6fd-c4d5163316a9"
+  ]
+}

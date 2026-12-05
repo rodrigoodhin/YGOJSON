@@ -1,0 +1,343 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "89bc2b1f-544f-431c-b236-2dc8e6f05079",
+  "name": {
+    "en": "Weekly Sh\u014dnen Jump",
+    "ja": "\u9031\u520a\u5c11\u5e74\u30b8\u30e3\u30f3\u30d7 \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "WJMP-JP",
+      "image": "https://img.yugipedia.com/e/e3/WJMP-PromoJP.jpg",
+      "cardImages": {
+        "unlimited": {
+          "12f6ed31-61fe-46c6-920f-6ed76ecdd852": "https://img.yugipedia.com/c/c3/ArchfiendofGilfer-WJ-JP-UR.jpg",
+          "89e82841-9f7e-446d-8422-c6fef3ea8278": "https://img.yugipedia.com/e/e1/AmazonessChainMaster-WJ-JP-UR.jpg",
+          "466ac927-ff84-4bfe-94a9-8cea35543465": "https://img.yugipedia.com/4/48/EmbodimentofApophis-WJ-JP-UR.jpg",
+          "2766fddc-4acb-46da-85bf-b7392c1a8f0f": "https://img.yugipedia.com/9/93/ExchangeoftheSpirit-WJ-JP-UR.jpg",
+          "799a3150-6c5b-4b71-975f-d0bc60946bf2": "https://img.yugipedia.com/5/5e/ElementalHERONeos-WJC-JP-UR.jpg",
+          "79122758-5807-4ef8-bad5-0c3d0434cda2": "https://img.yugipedia.com/0/06/ElementalHEROOcean-WJMP-JP-UR.jpg",
+          "07c9d6ef-fbf7-4e58-928d-73090c0babc8": "https://img.yugipedia.com/c/c4/MosaicManticore-WJMP-JP-UR.jpg",
+          "c473ffd2-78b4-482d-b8f7-673b9bb9b21c": "https://img.yugipedia.com/3/3f/ExodiustheUltimateForbiddenLord-WJMP-JP-UR.jpg",
+          "5732cfc1-9b2e-4405-b2c0-c3eda04cf548": "https://img.yugipedia.com/1/15/EmperorSem-WJMP-JP-UR.jpg",
+          "271a234a-1560-434c-bc54-03d319990186": "https://img.yugipedia.com/b/bc/RedDragonArchfiend-WJMP-JP-ScR.jpg",
+          "38cca44a-5905-43b7-937e-f2b6563a6145": "https://img.yugipedia.com/6/63/Victoria-WJMP-JP-UR.jpg",
+          "c09cbafd-ac21-4bca-92ce-1e4033332955": "https://img.yugipedia.com/2/28/DarkMagician-WJMP-JP-UR.jpg",
+          "c4537086-1efa-4c95-b992-dbe017406ddd": "https://img.yugipedia.com/7/77/HundredEyesDragon-WJMP-JP-UR.png",
+          "6f19e872-9a78-40c1-abb2-474c93a57cfd": "https://img.yugipedia.com/b/b6/MaleficBlueEyesWhiteDragon-WJMP-JP-UR.jpg",
+          "df65d577-ea59-4924-acaa-c731391ee3d8": "https://img.yugipedia.com/7/7f/MeklordEmperorWisel-WJMP-JP-UR.jpg",
+          "9e6702dd-cd90-4ced-8f13-8ec489ef7bf7": "https://img.yugipedia.com/8/8e/TGHyperLibrarian-WJMP-JP-UR.jpg",
+          "85592b46-29e7-44b2-97f6-e3bd2bd643d6": "https://img.yugipedia.com/3/38/Number56GoldRat-WJMP-JP-UR.png",
+          "726b7c01-74b9-4c3b-b903-2c8c1281bc2a": "https://img.yugipedia.com/7/77/MagiMagiMagicianGal-WJMP-JP-UR.png",
+          "2ae39a6d-bbc9-4249-8d14-dfc02fbd7458": "https://img.yugipedia.com/3/3e/BrotherhoodoftheFireFistSpirit-WJMP-JP-GUR.png",
+          "c5708a38-d0ef-45b7-ad37-1f01ee5b6be3": "https://img.yugipedia.com/e/ea/DododoBuster-WJMP-JP-UR.png",
+          "9c572192-6cc4-43ba-9de0-7e39d7f2d64a": "https://img.yugipedia.com/4/4b/ZWSleipnirMail-WJMP-JP-UR.png",
+          "4e60970e-a045-48b8-86cf-8211f6d5c378": "https://img.yugipedia.com/4/41/Number58BurnerVisor-WJMP-JP-UR.png",
+          "655076fb-64b6-4fa7-8374-0b59afe4d5ce": "https://img.yugipedia.com/4/40/DDCerberus-WJMP-JP-UR.png",
+          "34c5fe7d-8060-4a4d-9f9d-18867ef94bd4": "https://img.yugipedia.com/7/70/HiSpeedroidKendama-WJMP-JP-UR.png",
+          "43b72883-6e46-449e-b1b7-856038d14821": "https://img.yugipedia.com/4/4f/BlackLusterSoldierSacredSoldier-WJMP-JP-MLR.png",
+          "37e8ebdc-e12a-48fe-aa40-3e2579360f4f": "https://img.yugipedia.com/7/75/DuzatheMeteorCubicVessel-WJMP-JP-KCC.png",
+          "d7af8cad-573b-4206-87b9-b429343d05f2": "https://img.yugipedia.com/4/4a/FirewallDragon-WJMP-JP-NPR.png",
+          "75565d7d-07c4-4813-ad21-ec251cab3f3f": "https://img.yugipedia.com/0/0c/RelinquishedAnima-WJMP-JP-NPR.png",
+          "b04a395d-97d3-40a9-bef2-c40e0b2c0fbf": "https://img.yugipedia.com/0/0f/Rasterliger-WJMP-JP-NPR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "2ae39a6d-bbc9-4249-8d14-dfc02fbd7458": {
+            "image": "https://img.yugipedia.com/3/3e/BrotherhoodoftheFireFistSpirit-WJMP-JP-GUR.png"
+          },
+          "c5708a38-d0ef-45b7-ad37-1f01ee5b6be3": {
+            "image": "https://img.yugipedia.com/e/ea/DododoBuster-WJMP-JP-UR.png"
+          },
+          "9c572192-6cc4-43ba-9de0-7e39d7f2d64a": {
+            "image": "https://img.yugipedia.com/4/4b/ZWSleipnirMail-WJMP-JP-UR.png"
+          },
+          "12f6ed31-61fe-46c6-920f-6ed76ecdd852": {
+            "image": "https://img.yugipedia.com/c/c3/ArchfiendofGilfer-WJ-JP-UR.jpg"
+          },
+          "4e60970e-a045-48b8-86cf-8211f6d5c378": {
+            "image": "https://img.yugipedia.com/4/41/Number58BurnerVisor-WJMP-JP-UR.png"
+          },
+          "89e82841-9f7e-446d-8422-c6fef3ea8278": {
+            "image": "https://img.yugipedia.com/e/e1/AmazonessChainMaster-WJ-JP-UR.jpg"
+          },
+          "655076fb-64b6-4fa7-8374-0b59afe4d5ce": {
+            "image": "https://img.yugipedia.com/4/40/DDCerberus-WJMP-JP-UR.png"
+          },
+          "466ac927-ff84-4bfe-94a9-8cea35543465": {
+            "image": "https://img.yugipedia.com/4/48/EmbodimentofApophis-WJ-JP-UR.jpg"
+          },
+          "34c5fe7d-8060-4a4d-9f9d-18867ef94bd4": {
+            "image": "https://img.yugipedia.com/7/70/HiSpeedroidKendama-WJMP-JP-UR.png"
+          },
+          "2766fddc-4acb-46da-85bf-b7392c1a8f0f": {
+            "image": "https://img.yugipedia.com/9/93/ExchangeoftheSpirit-WJ-JP-UR.jpg"
+          },
+          "43b72883-6e46-449e-b1b7-856038d14821": {
+            "image": "https://img.yugipedia.com/4/4f/BlackLusterSoldierSacredSoldier-WJMP-JP-MLR.png"
+          },
+          "799a3150-6c5b-4b71-975f-d0bc60946bf2": {
+            "image": "https://img.yugipedia.com/5/5e/ElementalHERONeos-WJC-JP-UR.jpg"
+          },
+          "37e8ebdc-e12a-48fe-aa40-3e2579360f4f": {
+            "image": "https://img.yugipedia.com/7/75/DuzatheMeteorCubicVessel-WJMP-JP-KCC.png"
+          },
+          "79122758-5807-4ef8-bad5-0c3d0434cda2": {
+            "image": "https://img.yugipedia.com/0/06/ElementalHEROOcean-WJMP-JP-UR.jpg"
+          },
+          "d7af8cad-573b-4206-87b9-b429343d05f2": {
+            "image": "https://img.yugipedia.com/4/4a/FirewallDragon-WJMP-JP-NPR.png"
+          },
+          "07c9d6ef-fbf7-4e58-928d-73090c0babc8": {
+            "image": "https://img.yugipedia.com/c/c4/MosaicManticore-WJMP-JP-UR.jpg"
+          },
+          "75565d7d-07c4-4813-ad21-ec251cab3f3f": {
+            "image": "https://img.yugipedia.com/0/0c/RelinquishedAnima-WJMP-JP-NPR.png"
+          },
+          "c473ffd2-78b4-482d-b8f7-673b9bb9b21c": {
+            "image": "https://img.yugipedia.com/3/3f/ExodiustheUltimateForbiddenLord-WJMP-JP-UR.jpg"
+          },
+          "b04a395d-97d3-40a9-bef2-c40e0b2c0fbf": {
+            "image": "https://img.yugipedia.com/0/0f/Rasterliger-WJMP-JP-NPR.png"
+          },
+          "5732cfc1-9b2e-4405-b2c0-c3eda04cf548": {
+            "image": "https://img.yugipedia.com/1/15/EmperorSem-WJMP-JP-UR.jpg"
+          },
+          "271a234a-1560-434c-bc54-03d319990186": {
+            "image": "https://img.yugipedia.com/b/bc/RedDragonArchfiend-WJMP-JP-ScR.jpg"
+          },
+          "38cca44a-5905-43b7-937e-f2b6563a6145": {
+            "image": "https://img.yugipedia.com/6/63/Victoria-WJMP-JP-UR.jpg"
+          },
+          "c09cbafd-ac21-4bca-92ce-1e4033332955": {
+            "image": "https://img.yugipedia.com/2/28/DarkMagician-WJMP-JP-UR.jpg"
+          },
+          "c4537086-1efa-4c95-b992-dbe017406ddd": {
+            "image": "https://img.yugipedia.com/7/77/HundredEyesDragon-WJMP-JP-UR.png"
+          },
+          "6f19e872-9a78-40c1-abb2-474c93a57cfd": {
+            "image": "https://img.yugipedia.com/b/b6/MaleficBlueEyesWhiteDragon-WJMP-JP-UR.jpg"
+          },
+          "df65d577-ea59-4924-acaa-c731391ee3d8": {
+            "image": "https://img.yugipedia.com/7/7f/MeklordEmperorWisel-WJMP-JP-UR.jpg"
+          },
+          "9e6702dd-cd90-4ced-8f13-8ec489ef7bf7": {
+            "image": "https://img.yugipedia.com/8/8e/TGHyperLibrarian-WJMP-JP-UR.jpg"
+          },
+          "85592b46-29e7-44b2-97f6-e3bd2bd643d6": {
+            "image": "https://img.yugipedia.com/3/38/Number56GoldRat-WJMP-JP-UR.png"
+          },
+          "726b7c01-74b9-4c3b-b903-2c8c1281bc2a": {
+            "image": "https://img.yugipedia.com/7/77/MagiMagiMagicianGal-WJMP-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/e/e3/WJMP-PromoJP.jpg",
+      "cards": [
+        {
+          "id": "12f6ed31-61fe-46c6-920f-6ed76ecdd852",
+          "card": "b27233aa-4c52-40e6-a8cc-16fa6bbcb2c9",
+          "suffix": "01",
+          "rarity": "ultra"
+        },
+        {
+          "id": "89e82841-9f7e-446d-8422-c6fef3ea8278",
+          "card": "e09d1bf3-9eb8-4279-b20b-7a10a103d33e",
+          "suffix": "02",
+          "rarity": "ultra"
+        },
+        {
+          "id": "466ac927-ff84-4bfe-94a9-8cea35543465",
+          "card": "873193f6-359b-40b6-b1ef-38a59036ad3a",
+          "suffix": "03",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2766fddc-4acb-46da-85bf-b7392c1a8f0f",
+          "card": "e4318473-5373-46d3-9ca7-09a3392e8df4",
+          "suffix": "04",
+          "rarity": "ultra"
+        },
+        {
+          "id": "799a3150-6c5b-4b71-975f-d0bc60946bf2",
+          "card": "bda59be9-3aaa-44e9-8aa6-11e06c1bfffa",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "79122758-5807-4ef8-bad5-0c3d0434cda2",
+          "card": "567d817e-4673-4334-b2a1-a6560b29b75b",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "07c9d6ef-fbf7-4e58-928d-73090c0babc8",
+          "card": "1160704f-8fa1-443c-a518-2f9d8eebe104",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c473ffd2-78b4-482d-b8f7-673b9bb9b21c",
+          "card": "70b4f9e8-eda6-4b2a-af0a-f809e58be2a8",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5732cfc1-9b2e-4405-b2c0-c3eda04cf548",
+          "card": "54af8bff-eb7a-4c27-a650-9c24d228263a",
+          "suffix": "009",
+          "rarity": "ultra"
+        },
+        {
+          "id": "271a234a-1560-434c-bc54-03d319990186",
+          "card": "1dd6966d-d8aa-472b-927d-132e69208f60",
+          "suffix": "010",
+          "rarity": "secret"
+        },
+        {
+          "id": "38cca44a-5905-43b7-937e-f2b6563a6145",
+          "card": "cdb98605-1044-4b83-8d92-d938b32a3aef",
+          "suffix": "011",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c09cbafd-ac21-4bca-92ce-1e4033332955",
+          "card": "c0285d04-cadd-402d-a865-799a182d7510",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c4537086-1efa-4c95-b992-dbe017406ddd",
+          "card": "7339fa6c-fb88-4781-b60c-d23c6b48246d",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "6f19e872-9a78-40c1-abb2-474c93a57cfd",
+          "card": "ae0e8402-87e6-44b3-a73f-46a800a8651d",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "df65d577-ea59-4924-acaa-c731391ee3d8",
+          "card": "cc954066-e319-4b89-a17b-f347b05173ff",
+          "suffix": "015",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9e6702dd-cd90-4ced-8f13-8ec489ef7bf7",
+          "card": "6645ed51-d969-420b-903a-6e99ead7bf2d",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "85592b46-29e7-44b2-97f6-e3bd2bd643d6",
+          "card": "3b8870a3-483a-4fde-ac4a-71877692f273",
+          "suffix": "017",
+          "rarity": "ultra"
+        },
+        {
+          "id": "726b7c01-74b9-4c3b-b903-2c8c1281bc2a",
+          "card": "e9b71867-a68c-4f62-968b-a0a8abfefed6",
+          "suffix": "018",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2ae39a6d-bbc9-4249-8d14-dfc02fbd7458",
+          "card": "5fb3800c-817e-48fa-a36f-3e88a7db3c76",
+          "suffix": "019",
+          "rarity": "gold"
+        },
+        {
+          "id": "c5708a38-d0ef-45b7-ad37-1f01ee5b6be3",
+          "card": "946ff997-5ff7-4ac2-93d0-6439bc34cb11",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9c572192-6cc4-43ba-9de0-7e39d7f2d64a",
+          "card": "b6ebd9ca-a1aa-4033-a30f-108ce31c762f",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4e60970e-a045-48b8-86cf-8211f6d5c378",
+          "card": "0b85c987-8865-450c-89dd-819cf4011f6a",
+          "suffix": "022",
+          "rarity": "ultra"
+        },
+        {
+          "id": "655076fb-64b6-4fa7-8374-0b59afe4d5ce",
+          "card": "38db1df1-a3ca-4259-b8ff-30c64f5fac69",
+          "suffix": "023",
+          "rarity": "ultra"
+        },
+        {
+          "id": "34c5fe7d-8060-4a4d-9f9d-18867ef94bd4",
+          "card": "d0ec0620-7896-4783-9647-6ce8e96a965b",
+          "suffix": "024",
+          "rarity": "ultra"
+        },
+        {
+          "id": "43b72883-6e46-449e-b1b7-856038d14821",
+          "card": "ccbf07d9-3b4f-444d-8bf6-0baa9f9d9155",
+          "suffix": "025",
+          "rarity": "millenium"
+        },
+        {
+          "id": "37e8ebdc-e12a-48fe-aa40-3e2579360f4f",
+          "card": "17267d37-08f4-406b-836f-7301a3d67b5d",
+          "suffix": "026",
+          "rarity": "kccommon"
+        },
+        {
+          "id": "d7af8cad-573b-4206-87b9-b429343d05f2",
+          "card": "763780ea-9b96-4a48-a5c5-21a48b1c1e2c",
+          "suffix": "027",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "75565d7d-07c4-4813-ad21-ec251cab3f3f",
+          "card": "791ca4c7-491b-4b1b-ac30-502013a399bd",
+          "suffix": "028",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "b04a395d-97d3-40a9-bef2-c40e0b2c0fbf",
+          "card": "eac6a4a0-5418-4710-97de-0f1e2b0e146e",
+          "suffix": "029",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Weekly Sh\u014dnen Jump promotional cards",
+      "id": 18873
+    }
+  }
+}

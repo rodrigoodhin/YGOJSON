@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "9a54a960-11d1-447a-a20c-58704a844e33",
+  "date": "2026-06-04",
+  "name": {
+    "en": "Haunted Treasure Trove"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/5/5d/Haunted_Treasure_Trove-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "444c4588-cd2d-4be5-826e-4dca08c380ee",
+          "card": "16f9e66f-7794-4764-be66-09591b5eb90d"
+        },
+        {
+          "id": "f326cb6c-4c65-4254-bb73-b16d5c885b44",
+          "card": "4c24f3f2-c58f-4f1e-b76f-027e46659bcd"
+        },
+        {
+          "id": "0f69aea5-af5a-4272-a48f-74a61ddaf3f5",
+          "card": "887ccc8f-105e-4118-9e14-0895b5528b67"
+        },
+        {
+          "id": "8623893a-3ea3-4e70-95e4-84e52a69a251",
+          "card": "001d9aa2-4dde-4fc3-9d29-f50cf3d87302"
+        },
+        {
+          "id": "ebce06e9-2ac0-4417-90bd-bb6f83b71b02",
+          "card": "2e8a8a2b-929f-4647-9cbc-270528b0ec19"
+        },
+        {
+          "id": "e181819c-a3a8-4d2d-90f6-639e66eb4fdd",
+          "card": "c4a0923a-914c-4b78-85d4-725ebb2632aa"
+        },
+        {
+          "id": "f1b4a8df-6644-4ae7-8bd2-3b5e628476cc",
+          "card": "f5959f04-e2c9-448c-99ab-2a884abb80b4"
+        },
+        {
+          "id": "3c6d7e33-ee2d-4539-92dd-50699033e0b9",
+          "card": "aebbd582-54d4-4fd4-8a09-bb0257f5977e"
+        },
+        {
+          "id": "1c215f2d-8802-4e87-916a-821be264a67d",
+          "card": "f8f8b26b-dd14-4594-90bc-883a2984747f"
+        },
+        {
+          "id": "c8349529-4ecb-4bda-9626-922421852074",
+          "card": "d946edf7-bc77-4d7d-8c17-da46deb8bce0"
+        },
+        {
+          "id": "de274342-c562-4e2d-81d6-fa3b8a81789e",
+          "card": "efe4c0b1-b74a-4738-a143-278f9d40b370"
+        },
+        {
+          "id": "f477b69a-c625-4173-9259-a141f7e6f5af",
+          "card": "5f670cd3-0c2d-4574-83d4-df73f88fba90"
+        },
+        {
+          "id": "1a8e3552-d1f6-4b08-a800-ee11bb39c485",
+          "card": "c4e2efde-bce6-40a1-bf4f-bd470c9fba4e"
+        },
+        {
+          "id": "3f8d2bf0-ddec-4c22-940a-7fe82c559f85",
+          "card": "e5b78a7c-9da6-4ba7-87de-20749dd8ff2c"
+        },
+        {
+          "id": "34194a08-38d4-4c6c-ab52-44a21e53fe88",
+          "card": "00c7ea79-456d-410b-a1ff-cadb2ea4b218"
+        },
+        {
+          "id": "4bfbddea-94b9-4005-bb40-80fb4f08d42e",
+          "card": "6f749590-7131-449d-8081-709a472a46a5"
+        },
+        {
+          "id": "b9bd9f4c-cb0c-4b61-a13a-489e6d181a24",
+          "card": "f85a2e18-f88d-46a5-b6aa-32728f270d45"
+        },
+        {
+          "id": "b748b4ac-227f-45f5-8e43-95e54c06fa8b",
+          "card": "8528ef7c-cc10-4b38-b3ca-d5a1b9ad41fb"
+        },
+        {
+          "id": "677d8589-ffa5-4937-9615-5954ead5d4b5",
+          "card": "37e1720b-2294-41ba-bdb8-0cd7a6845006"
+        },
+        {
+          "id": "d3fe9f55-b16f-426e-b7c1-941c670dcccb",
+          "card": "07048436-5115-4714-94ca-976c17138e81"
+        },
+        {
+          "id": "5a291a2c-f209-4b19-9206-8d297eb31efa",
+          "card": "2abf6aaa-531e-40ec-985a-fd78b7ce8f7c"
+        },
+        {
+          "id": "bd9f0a04-fa81-4f93-9057-8aeb2cf093bf",
+          "card": "8964d947-1deb-4b51-9097-fe0fe78966cd"
+        },
+        {
+          "id": "8e8b7fd6-466e-4658-8791-973c1a76e63d",
+          "card": "77ebc90c-3df9-4ce0-b885-56379d56dbee"
+        },
+        {
+          "id": "26d18434-c2b9-40ae-a37a-15ffe67aac07",
+          "card": "7b715064-6630-41d8-b93c-4fd3065f88ea"
+        },
+        {
+          "id": "3fa0e441-86e6-4f4a-bccb-3b7a22a2f7dc",
+          "card": "fbf0f1bf-cc16-4336-9d6a-89c4ca8b0edf"
+        },
+        {
+          "id": "56e87faa-74e9-4ac3-8839-54588b761280",
+          "card": "92a2dc9c-fbd4-4117-bd89-edf0c287981c"
+        },
+        {
+          "id": "07b1c008-9aa2-4e97-b90b-6c03cda97274",
+          "card": "cb6f9b64-9ab5-451b-a39e-37299d806cc4"
+        },
+        {
+          "id": "ddc083f9-ce16-4139-8c09-4324b9a096c9",
+          "card": "e51c6219-8ee3-4617-aa49-e652da77bd11"
+        },
+        {
+          "id": "73298864-2a47-4e3e-b138-11c0e2cd960d",
+          "card": "9c2542db-0ff2-4a4d-9310-5f59fe7d9538"
+        },
+        {
+          "id": "cb0e592c-826e-4b27-bc12-4ffb8e487ff2",
+          "card": "2aa06e90-2497-459c-9dd2-cc79617d289b"
+        },
+        {
+          "id": "f29047ad-0ced-4dcd-b883-d85869da4179",
+          "card": "d3698756-2fc5-4fcb-811f-ba8c3e28b15f"
+        },
+        {
+          "id": "78f4b76f-6b53-4c64-8a59-4dd71e0ea6bc",
+          "card": "5638e233-3a0e-4040-a2a2-45c4764709b1"
+        },
+        {
+          "id": "c224e8df-9b37-4b1d-8400-b6157801318d",
+          "card": "19cdc239-2e91-4af6-9121-fd507652bc5b"
+        },
+        {
+          "id": "2c8f25ef-04ca-46fd-912b-dca531332145",
+          "card": "8f52e6ff-4c56-4498-be2b-a965f84442e1"
+        },
+        {
+          "id": "5f69abd5-c035-46e8-bd70-b3048200272a",
+          "card": "e44f52e3-4e66-460b-acfa-59c48dd3ba9a"
+        },
+        {
+          "id": "01f831d8-93a2-4313-bb88-a4a7ae89a90f",
+          "card": "519be3b3-2364-428c-98ab-b79287a0da84"
+        },
+        {
+          "id": "75ef7c2b-0ec4-4718-8e50-a55f00be9a04",
+          "card": "1677ac2c-c0e5-45bc-a852-da3abd24799e"
+        },
+        {
+          "id": "422c0110-88ae-4c83-a9db-e934aee6891b",
+          "card": "d4614961-d66d-4d97-b22e-86f062b4c14c"
+        },
+        {
+          "id": "438674d7-b19d-448a-b5ee-dc7457728bec",
+          "card": "3aff7162-a488-47c5-ac82-009df8a9d82b"
+        },
+        {
+          "id": "2f5b52b5-afa1-4eda-863d-0b14fd89b270",
+          "card": "c02dda82-4f0c-4bc9-ac92-6de5d635ae81"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Haunted Treasure Trove",
+      "id": 1199871
+    }
+  }
+}

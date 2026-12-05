@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "a2828e05-bf92-41f6-bffe-332ff7af7f95",
+  "text": {
+    "en": {
+      "name": "Apprentice Magician of the Lamp",
+      "effect": "(This card is always treated as a \"Magistus\" card.)\r\nIf you have a banished Spellcaster monster or Fusion Monster, you can Special Summon this card (from your hand). You can only Special Summon \"Apprentice Magician of the Lamp\" once per turn this way. If another Spellcaster monster(s) or Fusion Monster(s) you control would be destroyed by battle or card effect, you can send 1 Spell from your hand or face-up field to the GY instead. You can only use this effect of \"Apprentice Magician of the Lamp\" once per turn."
+    }
+  },
+  "cardType": "monster",
+  "attribute": "fire",
+  "type": "spellcaster",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 200,
+  "def": 200,
+  "passwords": [],
+  "images": [
+    {
+      "id": "181552fa-4b97-4825-932f-f5a50f7a352e",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100462101.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100462101.jpg"
+    }
+  ],
+  "sets": [],
+  "legality": {},
+  "externalIDs": {
+    "ygoprodeck": {
+      "id": 100462101,
+      "name": "apprentice-magician-of-the-lamp-16113"
+    }
+  },
+  "series": []
+}

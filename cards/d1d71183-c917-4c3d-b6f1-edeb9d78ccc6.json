@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "d1d71183-c917-4c3d-b6f1-edeb9d78ccc6",
+  "text": {
+    "en": {
+      "name": "Gandora-X the Blackmetal Rampaging Dragon",
+      "effect": "If this card is added from the Deck to your hand, except by drawing it: You can Special Summon it. If this card is Special Summoned: You can pay half your LP; destroy as many other monsters on the field as possible, and if you do, inflict damage to your opponent equal to the highest ATK on the field among the destroyed face-up monsters they own, and if you do that, this card gains that much ATK. If this card is destroyed: You can add 1 \"Final Geas\" from your Deck to your hand. You can only use each effect of \"Gandora-X the Blackmetal Rampaging Dragon\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u9ed2\u91d1\u306e\u66b4\u7adc\u30ac\u30f3\u30c9\u30e9\uff38"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 0,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "73d28fd0-456f-4a59-a767-5e098abad04f",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100463002.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100463002.jpg"
+    }
+  ],
+  "sets": [
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6",
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Gandora-X the Blackmetal Rampaging Dragon",
+        "id": 1234309
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100463002,
+      "name": "gandora-x-the-blackmetal-rampaging-dragon-16020"
+    }
+  },
+  "series": []
+}

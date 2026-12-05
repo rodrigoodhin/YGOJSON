@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "ad26b4dd-5aa7-4d5a-928e-c981359c93c1",
+  "name": {
+    "en": "Korea Championship 2025 Card Shop Qualifiers participation card",
+    "ko": "KCS2025 \uce74\ub4dc\uc0f5 \ub300\ud45c \uc120\ubc1c\uc804"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "25YC-KRTK",
+      "date": "2025-10-18",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "87ae1aee-fdc7-4118-8e35-996822696b77",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "1",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Korea Championship 2025 Card Shop Qualifiers participation card",
+      "id": 1243539
+    }
+  }
+}

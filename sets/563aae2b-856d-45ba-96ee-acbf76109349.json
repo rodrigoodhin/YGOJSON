@@ -1,0 +1,85 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "563aae2b-856d-45ba-96ee-acbf76109349",
+  "date": "2026-02-11",
+  "name": {
+    "en": "Special Pack Vol.08"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/7/7c/SpecialPackVol08.png",
+      "cards": [
+        {
+          "id": "56d6a12e-1e74-41e3-9f10-1600a09a5d4e",
+          "card": "5fbc36da-e1cc-44d6-8b2b-4b8ccf1eb1ba"
+        },
+        {
+          "id": "416d04ab-95cb-4bb2-9869-0c77a6ebfc81",
+          "card": "7fc8d6af-ecd7-4451-917f-dee9ef3388a0"
+        },
+        {
+          "id": "8ddc4150-6e19-4f26-ac69-ad50d07a8fe5",
+          "card": "fe4e0fde-f224-49c5-8e87-24391a1d72ae"
+        },
+        {
+          "id": "03ff9ed4-d027-4269-961f-c6716dead820",
+          "card": "818cb4f5-e9e1-47b9-a80f-e4e7564dd9d4"
+        },
+        {
+          "id": "0ab194e4-5655-40ca-9ea5-280641d329d9",
+          "card": "9e7e4807-46e1-405c-b3e7-5fd8ec4ab626"
+        },
+        {
+          "id": "973f8ea3-7805-4e29-888f-7d3da6784aa4",
+          "card": "bfa93096-151d-46a4-adae-db0e1b00c31a"
+        },
+        {
+          "id": "d239be5b-12d0-4358-941a-26595582ea8f",
+          "card": "da122467-eb04-40f5-9fa9-67829de35149"
+        },
+        {
+          "id": "a6552435-7dfb-489a-9599-0bee034c6009",
+          "card": "2d9d0492-4b79-441f-8142-8d41d1614f1e"
+        },
+        {
+          "id": "0e9f1b82-3f5e-41a7-9bf8-fb64e15c5b85",
+          "card": "c4612ba9-6fbb-45d8-b9e8-d8f78103536b"
+        },
+        {
+          "id": "4ed6e751-838f-420c-87b7-90c61e77b449",
+          "card": "e194c7ca-4166-4c1c-9bd0-3ea624a90756"
+        },
+        {
+          "id": "49ce5910-6fdf-4e2d-a96a-f66fa9fbdcc5",
+          "card": "60c96379-238c-4d26-be35-a233c32d1b85"
+        },
+        {
+          "id": "a6dac342-c980-4164-8d34-615a68198b1d",
+          "card": "fe4e51c2-591b-4610-abf9-4ec292f3d97b"
+        },
+        {
+          "id": "886bb30f-8a09-4a48-99cd-046fe12e7411",
+          "card": "e09d1bf3-9eb8-4279-b20b-7a10a103d33e"
+        },
+        {
+          "id": "0ff27d53-3bbe-4e0b-8396-745f28ce4864",
+          "card": "74aa53b9-968c-486c-94d5-f86b6a486e62"
+        },
+        {
+          "id": "f4d68636-c2c4-4cbb-8225-c1d4878a64f4",
+          "card": "b82a98ea-f4e6-4561-9f40-e208981667af"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Special Pack Vol.08",
+      "id": 1192023
+    }
+  }
+}

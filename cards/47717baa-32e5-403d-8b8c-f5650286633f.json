@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "47717baa-32e5-403d-8b8c-f5650286633f",
+  "text": {
+    "en": {
+      "name": "Assault Slash Wyvern",
+      "effect": "If this card is Normal or Special Summoned: You can send to the GY, or banish, 1 \"Blue-Eyes\" monster from your Deck. If you have a banished \"Blue-Eyes\" monster: You can Tribute this card; Special Summon 1 \"Blue-Eyes White Dragon\" or 1 monster that mentions \"Endless Darkness\", except \"Assault Slash Wyvern\", from your Deck or GY. You can only use each effect of \"Assault Slash Wyvern\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a2\u30b5\u30eb\u30c8\u30fb\u30b9\u30e9\u30c3\u30b7\u30e5\u30fb\u30ef\u30a4\u30d0\u30fc\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 1800,
+  "def": 1000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "5af6b471-419d-4f25-b417-ab13df9282af",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404003.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404003.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Assault Slash Wyvern",
+        "id": 1240220
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404003,
+      "name": "assault-slash-wyvern-16078"
+    }
+  },
+  "series": []
+}

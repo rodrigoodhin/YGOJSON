@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "210f7a76-86e1-493f-b0ee-010eacee2c78",
+  "text": {
+    "en": {
+      "name": "Void Ogre Dragon Zero",
+      "effect": "1 DARK Tuner + 2+ non-Tuners\nCannot be destroyed by card effects while you have a DARK monster with 0 ATK or DEF in your GY. You can only use each of the following effects of \"Void Ogre Dragon Zero\" once per turn. If this card is Synchro Summoned: You can send 1 \"Infernity\" monster from your Deck to the GY. When your opponent activates a card or effect and you have no cards in your hand (Quick Effect): You can negate the activation, and if you do, destroy that card, and if you do that, this card gains 500 ATK.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u7149\u7344\u9f8d \u30aa\u30fc\u30ac\u30fb\u30c9\u30e9\u30b0\u30fc\u30f3\u30fb\u96f6\u5f0f"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "monsterCardTypes": [
+    "synchro"
+  ],
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 3000,
+  "def": 3000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "2c95bc94-5f00-4920-953b-b98885fcc7df",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465010.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465010.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Void Ogre Dragon Zero",
+        "id": 1242325
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465010,
+      "name": "void-ogre-dragon-zero-16090"
+    }
+  },
+  "series": []
+}

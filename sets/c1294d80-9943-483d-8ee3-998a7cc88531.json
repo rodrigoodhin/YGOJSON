@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "c1294d80-9943-483d-8ee3-998a7cc88531",
+  "date": "2026-09-21",
+  "name": {
+    "en": "Deck Build Box: Resonating Omega Effect"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/e/eb/DeckBuildBoxResonatingOmegaEffect.png",
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Deck Build Box: Resonating Omega Effect",
+      "id": 1228904
+    }
+  }
+}

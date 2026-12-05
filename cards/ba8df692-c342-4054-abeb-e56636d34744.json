@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "ba8df692-c342-4054-abeb-e56636d34744",
+  "text": {
+    "en": {
+      "name": "Chomplush",
+      "effect": "",
+      "official": false
+    }
+  },
+  "cardType": "monster",
+  "classifications": [
+    "effect"
+  ],
+  "passwords": [],
+  "images": [
+    {
+      "id": "10bd36c2-1300-4667-ba15-77a3270486c0",
+      "card": "https://img.yugipedia.com/4/45/Chomplush-OW.png"
+    }
+  ],
+  "sets": [
+    "8e842bb7-a2c2-4082-8334-73191e1aa0c9"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Chomplush",
+        "id": 1228862
+      }
+    ]
+  },
+  "series": []
+}

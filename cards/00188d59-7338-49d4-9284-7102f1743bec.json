@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "00188d59-7338-49d4-9284-7102f1743bec",
+  "text": {
+    "en": {
+      "name": "Dunamis Magistus",
+      "effect": "Target 1 Fusion, Synchro, Xyz, or Link Monster Card you control; return it to the Extra Deck, then you can Special Summon 1 \"Magistus\" monster of the same type (Fusion, Synchro, Xyz, Link) from your Extra Deck. During your Main Phase: You can banish this card from your GY, then target 1 Xyz Monster you control; attach 1 \"Magistus\" monster from your Deck to it. You can only use each effect of \"Dunamis Magistus\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u795e\u970a\u306e\u6765\u81e8"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "quickplay",
+  "passwords": [],
+  "images": [
+    {
+      "id": "a382e37a-848e-41a8-8a97-635ab5d38a21",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100462028.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100462028.jpg"
+    }
+  ],
+  "sets": [
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Dunamis Magistus",
+        "id": 1239863
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100462028,
+      "name": "dunamis-magistus-16065"
+    }
+  },
+  "series": []
+}

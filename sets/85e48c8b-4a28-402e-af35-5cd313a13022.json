@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "85e48c8b-4a28-402e-af35-5cd313a13022",
+  "name": {
+    "en": "Yu-Gi-Oh! World Championship 2026 attendance cards",
+    "ja": "\uff39\uff55\uff0d\uff27\uff49\uff0d\uff2f\uff48\uff01 \uff37\uff2f\uff32\uff2c\uff24 \uff23\uff28\uff21\uff2d\uff30\uff29\uff2f\uff2e\uff33\uff28\uff29\uff30 \uff12\uff10\uff12\uff16 \u6765\u5834\u8a18\u5ff5\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "2026-JPP",
+      "date": "2026-08-29",
+      "image": "https://img.yugipedia.com/0/06/2026-PromoJP.png",
+      "cardImages": {
+        "unlimited": {
+          "0845e81e-59d8-4002-bed3-23685a44d654": "https://img.yugipedia.com/1/10/BlueEyesUltimateDragon-2026-JP-ScR.png",
+          "bd9cf9ac-de71-4a5d-8224-fbbf12100e4b": "https://img.yugipedia.com/9/9f/Polymerization-2026-JP-ScR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "bd9cf9ac-de71-4a5d-8224-fbbf12100e4b": {
+            "image": "https://img.yugipedia.com/9/9f/Polymerization-2026-JP-ScR.png"
+          },
+          "0845e81e-59d8-4002-bed3-23685a44d654": {
+            "image": "https://img.yugipedia.com/1/10/BlueEyesUltimateDragon-2026-JP-ScR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/0/06/2026-PromoJP.png",
+      "cards": [
+        {
+          "id": "0845e81e-59d8-4002-bed3-23685a44d654",
+          "card": "0405e64c-8e65-4dd9-bbd0-dd11d8fe6f94",
+          "suffix": "01",
+          "rarity": "secret"
+        },
+        {
+          "id": "bd9cf9ac-de71-4a5d-8224-fbbf12100e4b",
+          "card": "6e2e39c1-e5b2-4070-aff4-ee935a14a83e",
+          "suffix": "02",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! World Championship 2026 attendance cards",
+      "id": 1201223
+    }
+  }
+}

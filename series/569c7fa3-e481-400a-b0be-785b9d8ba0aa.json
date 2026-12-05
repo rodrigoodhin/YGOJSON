@@ -1,0 +1,17 @@
+{
+  "id": "569c7fa3-e481-400a-b0be-785b9d8ba0aa",
+  "name": {
+    "en": "Type Destroyer"
+  },
+  "archetype": false,
+  "members": [
+    "1682470e-c4a1-4b92-841e-17d81f5718c2",
+    "e4cc35a3-b445-4a5c-875b-89fa885ca378"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Type Destroyer",
+      "id": 1204354
+    }
+  }
+}

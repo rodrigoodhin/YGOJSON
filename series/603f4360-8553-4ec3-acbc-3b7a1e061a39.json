@@ -1,0 +1,26 @@
+{
+  "id": "603f4360-8553-4ec3-acbc-3b7a1e061a39",
+  "name": {
+    "en": "Swamp",
+    "fr": "Marais",
+    "de": "Sumpfe",
+    "it": "Paludi",
+    "pt": "P\u00e2ntano",
+    "es": "Pantano",
+    "ja": "\u6cbc\u5730",
+    "ko": "\ub2aa\uc9c0",
+    "zh-CN": "\u6cbc\u5730"
+  },
+  "archetype": false,
+  "members": [
+    "b447d39f-34d5-47f5-ad29-3c716e1b9f2a",
+    "f03a13bd-bd77-42bd-81d1-b0b3197d1426",
+    "f6c3f101-d862-4f12-add1-a3e3cf9ff1e6"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Swamp",
+      "id": 1185191
+    }
+  }
+}

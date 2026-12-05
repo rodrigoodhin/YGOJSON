@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "bbcc9308-f807-4bb6-b882-aa7e0eeff795",
+  "date": "2026-07-09",
+  "name": {
+    "en": "Ravenous Invasive Flora"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/a/a1/Ravenous_Invasive_Flora-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "98d05f58-3540-4ed1-9b9c-e4cfd6ced51e",
+          "card": "d0d85414-7d6f-43d3-b8f3-97eaa521b4ae"
+        },
+        {
+          "id": "eb00bd2c-3d64-412e-9aa8-30d0f4b100d4",
+          "card": "e3b2253d-82b7-4790-a150-8bf98489aefe"
+        },
+        {
+          "id": "d53989ac-b1b9-450c-81eb-5523fc4abdcd",
+          "card": "c5393fb9-bd5a-458c-a2df-e705f6b1ce56"
+        },
+        {
+          "id": "d335b4c7-56c5-447a-b620-b175b372600e",
+          "card": "4999f9fc-79d6-4f29-b46f-d4d8ce6bd229"
+        },
+        {
+          "id": "ec31d81a-2f29-4c7a-b31a-052d4f429934",
+          "card": "9362dda3-c055-420a-919e-5f449feea5f2"
+        },
+        {
+          "id": "f0a904eb-b811-45e5-a315-34603f7d4fe1",
+          "card": "8f199da6-6fe3-4270-9748-fda269b79604"
+        },
+        {
+          "id": "d179ba1b-863d-4589-abfe-2e38e261c6f2",
+          "card": "c2013e53-a5c0-467d-8d97-03b1635b20a5"
+        },
+        {
+          "id": "22dde2a2-d5d0-4ade-ae46-427819fca916",
+          "card": "4b609dbb-5629-4a96-bbab-a2c43c7b706b"
+        },
+        {
+          "id": "f55a603d-1df4-44d2-a2bb-5693ae5fd7c2",
+          "card": "57fb869f-bff1-4285-bfae-2d1d966af8c3"
+        },
+        {
+          "id": "6e455357-ef9d-4749-91c1-26a945d60995",
+          "card": "c354206d-f39f-4241-81e3-bd01f4e6ac84"
+        },
+        {
+          "id": "ad594d2f-277a-484d-b147-fa61bc644fcb",
+          "card": "c4a2a5c5-e8d6-4e1d-9941-24f44b2a7238"
+        },
+        {
+          "id": "e041ddf2-6178-46d5-9e2f-f7e08fa3629d",
+          "card": "2549f890-55be-4ae6-92b4-c38182755bb5"
+        },
+        {
+          "id": "71aa800e-4a48-4c86-9cd2-5363d7f96743",
+          "card": "a020862d-fef1-4281-af5a-d813bff8495b"
+        },
+        {
+          "id": "246f420c-fe8e-46e9-bdef-d5e9f3efab14",
+          "card": "54be2e2a-ba5f-4d04-9f7b-7ba3cca21000"
+        },
+        {
+          "id": "4664cee9-cbc0-45d1-95f6-3f529a55fc85",
+          "card": "b95e17ac-1f4d-4510-80ad-9efce2853c42"
+        },
+        {
+          "id": "49c49f9a-8e6d-4540-951f-fcccd6938b3d",
+          "card": "9256d64a-9055-468a-b869-83f55802c8ad"
+        },
+        {
+          "id": "9f286f30-9098-417e-8110-dced39ecb981",
+          "card": "d80e6118-b672-4033-8874-954d316f4add"
+        },
+        {
+          "id": "839fb392-2868-40a2-8d81-e9ca68caf62c",
+          "card": "e51b4d4c-12e3-4481-ae1b-a22c86723cae"
+        },
+        {
+          "id": "2726d89b-31a1-4877-b2dc-fe51d8a6172b",
+          "card": "5ace3469-488b-43ef-99e3-0f5e4af7ffb3"
+        },
+        {
+          "id": "e9d5c90b-ff39-447a-83f1-4667f92a73af",
+          "card": "f381bbda-362c-4b83-adce-fee78f5fce45"
+        },
+        {
+          "id": "96202de0-613e-4c56-bf89-df7de22de135",
+          "card": "52bfbcd0-db48-48cb-a045-788bd72822e0"
+        },
+        {
+          "id": "a27f68b7-1e8e-4ff7-ae7c-d709c01a2ee0",
+          "card": "9d605901-dcb9-4713-bd82-72887015cc21"
+        },
+        {
+          "id": "aefacee0-1c80-4b65-8fcd-202943402fe6",
+          "card": "45b1e493-c0f6-45bb-8be4-530d3785dfa4"
+        },
+        {
+          "id": "5fa41161-28fd-4a6f-90c1-165fb6578d69",
+          "card": "ae55eba3-7bad-48f3-9814-b7bf670574bd"
+        },
+        {
+          "id": "e9ae2808-e086-4f1b-8703-2d515be7ab5b",
+          "card": "92180f6b-b901-44bd-a49c-2bb35ccc5b21"
+        },
+        {
+          "id": "94c574ec-0c53-43da-8e33-8dc34e6de1e5",
+          "card": "819a8093-8348-4fe7-9287-b59c50e6b360"
+        },
+        {
+          "id": "64b64678-6a30-4afe-a99b-f3fde6186a05",
+          "card": "bdd343b6-c54c-443c-bbcc-3f29d3459a11"
+        },
+        {
+          "id": "93bf6529-beb9-4d66-86ea-2b6d0b991754",
+          "card": "9557e921-dec0-4f91-848f-3627622b6dd6"
+        },
+        {
+          "id": "d2cb6205-2988-43c5-a7fd-881a194b7d6e",
+          "card": "54990807-61b9-475e-8853-2e50d7fea32b"
+        },
+        {
+          "id": "cf3445e1-7a77-42be-a535-7d94469655bc",
+          "card": "319313ef-9616-4e90-82ae-edaa987579be"
+        },
+        {
+          "id": "46f88d19-702f-413a-8b42-19313a759210",
+          "card": "f3823b9a-dcfb-4174-a076-dba602f7baec"
+        },
+        {
+          "id": "b81e8f66-5b68-4704-a1af-89c7469902fd",
+          "card": "5006cd6e-df8e-42e4-a76f-959d23432581"
+        },
+        {
+          "id": "2cb1e4bf-46c9-45c2-bef6-86aeecd6581d",
+          "card": "361b05c3-b24c-4eca-9bc6-04a2e1f9eade"
+        },
+        {
+          "id": "c8e1ac0a-f4a4-460a-b5a9-15b1652f0922",
+          "card": "593720d7-c22b-451d-a2c5-7ed4fbe0b7e9"
+        },
+        {
+          "id": "44f2dde1-65e6-4e00-b788-2c9b5ef9fdf1",
+          "card": "57f7c37c-2488-4ade-a302-625b5fa4b5eb"
+        },
+        {
+          "id": "d7261812-1a6e-42d9-b526-f225283fd303",
+          "card": "50bb8c2a-a4b8-4a6c-b5d8-a196963dcd13"
+        },
+        {
+          "id": "466ad11f-a663-4e81-bae0-bd43468adbf1",
+          "card": "d12b0e6a-b51e-4bb3-bc16-a65bc27670cf"
+        },
+        {
+          "id": "51871778-5f93-4d03-bc77-7fa1fe03aa30",
+          "card": "d9fee886-d06c-4b82-ab77-5d58efc39ef6"
+        },
+        {
+          "id": "509a2cdd-35fa-4311-9c25-327f4e07fd49",
+          "card": "cfbeaa67-91d9-4dab-aa02-b03ff438e730"
+        },
+        {
+          "id": "6668c4f4-24a6-4589-82b4-5b30542cd328",
+          "card": "3669e6e1-b4ec-4043-a049-bf7fd357caff"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Ravenous Invasive Flora",
+      "id": 1205470
+    }
+  }
+}

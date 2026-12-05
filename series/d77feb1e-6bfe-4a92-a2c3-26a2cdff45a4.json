@@ -1,0 +1,18 @@
+{
+  "id": "d77feb1e-6bfe-4a92-a2c3-26a2cdff45a4",
+  "name": {
+    "en": "Bunnillin",
+    "ja": "\u30d0\u30cb\u30ea\u30f3",
+    "zh-CN": "\u9999\u5170\u5154"
+  },
+  "archetype": true,
+  "members": [
+    "a9d437e5-46e2-48d6-82f5-78e66ed0aff6"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Bunnillin",
+      "id": 1230984
+    }
+  }
+}

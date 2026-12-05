@@ -1,0 +1,20 @@
+{
+  "id": "f34fcefe-5699-4c21-a603-cadfc9b17845",
+  "name": {
+    "en": "Fiend's",
+    "fr": "du D\u00e9mon",
+    "de": "des Unterweltlers",
+    "it": "del Demone Bestiale",
+    "es": "Demon\u00edaco",
+    "ja": "\u30c7\u30d3\u30eb\u30ba",
+    "ko": "\ub370\ube14\uc988"
+  },
+  "archetype": false,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Fiend's",
+      "id": 1192458
+    }
+  }
+}

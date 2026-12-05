@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "c18ad242-2c20-451f-a33b-58b4e44c9675",
+  "text": {
+    "en": {
+      "name": "Time Chain",
+      "effect": "Destroy this card during your opponent's 2nd Standby Phase after activation. Activate this card when your monster is targeted for an attack: Neither battling monster can be destroyed by that battle, also banish them after damage calculation until their controller's 2nd Standby Phase. Negate the activated effects of monsters with the same original name as monsters that are currently banished by this card's effect. During your Draw Phase, before you draw: You can give up your normal draw this turn, and if you do, add 1 monster from your Deck to your hand.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u6642\u7a7a\u9396"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "continuous",
+  "passwords": [],
+  "images": [
+    {
+      "id": "10386053-496d-4fa8-9a0f-1111098a04e0",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100463005.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100463005.jpg"
+    }
+  ],
+  "sets": [
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Time Chain",
+        "id": 1234313
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100463005,
+      "name": "time-chain-16018"
+    }
+  },
+  "series": []
+}

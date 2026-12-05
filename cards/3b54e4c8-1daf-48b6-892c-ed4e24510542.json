@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "3b54e4c8-1daf-48b6-892c-ed4e24510542",
+  "text": {
+    "en": {
+      "name": "Blue-Eyes Alternative White Dragon, the Guided Phantom Beast",
+      "effect": "If this card is in your hand: You can banish 1 \"Blue-Eyes White Dragon\" from your hand or Deck; Special Summon this card, then you can place 1 \"Endless Darkness\" from your hand, Deck, or GY, face-up in your Field Zone. If you have a banished \"Blue-Eyes\" monster: You can target 1 card your opponent controls; banish it, also this card cannot attack this turn. You can only use each effect of \"Blue-Eyes Alternative White Dragon, the Guided Phantom Beast\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u5c0e\u304b\u308c\u3057\u5e7b\u7363\uff0d\u9752\u773c\u306e\u4e9c\u767d\u9f8d"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 3000,
+  "def": 2500,
+  "passwords": [],
+  "images": [
+    {
+      "id": "86d1dd11-3213-4230-938d-ff273dab4f72",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404001.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404001.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Blue-Eyes Alternative White Dragon, the Guided Phantom Beast",
+        "id": 1240218
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404001,
+      "name": "blue-eyes-alternative-white-dragon-the-guided-phantom-beast-16079"
+    }
+  },
+  "series": [
+    "74e25a96-6542-4a0a-87c4-1e7f2dabe31c"
+  ]
+}

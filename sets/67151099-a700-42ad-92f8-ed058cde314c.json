@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "67151099-a700-42ad-92f8-ed058cde314c",
+  "date": "2026-12-01",
+  "name": {
+    "en": "Chaos Ritual Summon"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/f/f4/ChaosRitualSummon.png",
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Chaos Ritual Summon",
+      "id": 1245863
+    }
+  }
+}

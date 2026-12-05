@@ -1,0 +1,30 @@
+{
+  "id": "2477ff9c-03d6-4f6e-96db-456445ba77ec",
+  "name": {
+    "en": "Sun God",
+    "fr": "Dieu du Soleil",
+    "de": "Sonnengott",
+    "it": "Divinit\u00e0 del Sole",
+    "pt": "Deus Sol",
+    "es": "Dios Solar",
+    "ja": "\u592a\u967d\u795e",
+    "ko": "\ud0dc\uc591\uc2e0",
+    "zh-CN": "\u592a\u9633\u795e"
+  },
+  "archetype": true,
+  "members": [
+    "1582a9b2-d654-42a5-9de0-429cadca8821",
+    "298f2cb1-da81-4286-9929-c139ca21b6a6",
+    "39e51040-e665-43a8-809b-af02873e1b0b",
+    "486efdc8-dfe3-4393-a7c5-8a2011c77891",
+    "4eca427e-94e9-44dd-914b-817adb65c3ef",
+    "ccdadc92-2767-4fdd-b384-2884663b3beb",
+    "fc513689-9b8e-4b83-bd97-b5443f5a1c3b"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Sun God",
+      "id": 1211098
+    }
+  }
+}

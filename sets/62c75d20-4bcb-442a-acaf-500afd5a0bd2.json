@@ -1,0 +1,139 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "62c75d20-4bcb-442a-acaf-500afd5a0bd2",
+  "name": {
+    "en": "Yugi's Uncut Card Sheet promotion",
+    "ko": "\uc720\ud76c\uc655 \ube48 \ubd09\ud22c \ud329 \uc751\ubaa8 \uc774\ubca4\ud2b8"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "15AY-KRA",
+      "date": "2018-08-14",
+      "image": "https://img.yugipedia.com/2/2c/15AY-UncutPromoKR.png",
+      "cardImages": {
+        "unlimited": {
+          "bca511c1-3312-4fba-80ef-fda3256fe570": "https://img.yugipedia.com/8/8e/DarkMagician-15AY-KR-UR-UE.png",
+          "d4da610e-183f-4c09-9dd2-7400ac3df29b": "https://img.yugipedia.com/8/82/DarkMagicianGirl-15AY-KR-UR-UE.png",
+          "0e829b4b-e328-40f3-b533-f26495dbdf33": "https://img.yugipedia.com/1/17/ExodiatheForbiddenOne-15AY-KR-UR-UE.png",
+          "559f159c-7894-4d10-9df5-6fb4cd8392d7": "https://img.yugipedia.com/5/58/RightLegoftheForbiddenOne-15AY-KR-UR-UE.png",
+          "34e09e24-e823-46b6-bf74-6bae31af5dc7": "https://img.yugipedia.com/a/ab/LeftLegoftheForbiddenOne-15AY-KR-UR-UE.png",
+          "177ab7b3-5f0a-4396-b110-8c10bd70eac6": "https://img.yugipedia.com/d/d8/RightArmoftheForbiddenOne-15AY-KR-UR-UE.png",
+          "38f746f5-efdb-4ee0-9925-afd93058d8a9": "https://img.yugipedia.com/3/30/LeftArmoftheForbiddenOne-15AY-KR-UR-UE.png",
+          "2500a0a0-d47f-4adf-8ef7-e6e94c9d57d7": "https://img.yugipedia.com/8/86/Kuriboh-15AY-KR-UR-UE.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "177ab7b3-5f0a-4396-b110-8c10bd70eac6": {
+            "image": "https://img.yugipedia.com/d/d8/RightArmoftheForbiddenOne-15AY-KR-UR-UE.png"
+          },
+          "bca511c1-3312-4fba-80ef-fda3256fe570": {
+            "image": "https://img.yugipedia.com/8/8e/DarkMagician-15AY-KR-UR-UE.png"
+          },
+          "38f746f5-efdb-4ee0-9925-afd93058d8a9": {
+            "image": "https://img.yugipedia.com/3/30/LeftArmoftheForbiddenOne-15AY-KR-UR-UE.png"
+          },
+          "d4da610e-183f-4c09-9dd2-7400ac3df29b": {
+            "image": "https://img.yugipedia.com/8/82/DarkMagicianGirl-15AY-KR-UR-UE.png"
+          },
+          "2500a0a0-d47f-4adf-8ef7-e6e94c9d57d7": {
+            "image": "https://img.yugipedia.com/8/86/Kuriboh-15AY-KR-UR-UE.png"
+          },
+          "0e829b4b-e328-40f3-b533-f26495dbdf33": {
+            "image": "https://img.yugipedia.com/1/17/ExodiatheForbiddenOne-15AY-KR-UR-UE.png"
+          },
+          "559f159c-7894-4d10-9df5-6fb4cd8392d7": {
+            "image": "https://img.yugipedia.com/5/58/RightLegoftheForbiddenOne-15AY-KR-UR-UE.png"
+          },
+          "34e09e24-e823-46b6-bf74-6bae31af5dc7": {
+            "image": "https://img.yugipedia.com/a/ab/LeftLegoftheForbiddenOne-15AY-KR-UR-UE.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/2/2c/15AY-UncutPromoKR.png",
+      "cards": [
+        {
+          "id": "bca511c1-3312-4fba-80ef-fda3256fe570",
+          "card": "c0285d04-cadd-402d-a865-799a182d7510",
+          "suffix": "03",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d4da610e-183f-4c09-9dd2-7400ac3df29b",
+          "card": "6cb08e9f-e85c-464b-b3ec-71fe7790ceb7",
+          "suffix": "04",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0e829b4b-e328-40f3-b533-f26495dbdf33",
+          "card": "ae2ca47a-0068-458c-9fe7-8128dc63cad6",
+          "suffix": "17",
+          "rarity": "ultra"
+        },
+        {
+          "id": "559f159c-7894-4d10-9df5-6fb4cd8392d7",
+          "card": "04745c67-9635-4afd-8e4a-2a7e82ba5a88",
+          "suffix": "18",
+          "rarity": "ultra"
+        },
+        {
+          "id": "34e09e24-e823-46b6-bf74-6bae31af5dc7",
+          "card": "c4e52e88-f337-4500-9b9b-3ee95768bcaa",
+          "suffix": "19",
+          "rarity": "ultra"
+        },
+        {
+          "id": "177ab7b3-5f0a-4396-b110-8c10bd70eac6",
+          "card": "234972bf-3a2b-4af3-8862-a89257cd74d0",
+          "suffix": "20",
+          "rarity": "ultra"
+        },
+        {
+          "id": "38f746f5-efdb-4ee0-9925-afd93058d8a9",
+          "card": "d4ea8716-4bb6-4f13-86a4-22cb67fcd536",
+          "suffix": "21",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2500a0a0-d47f-4adf-8ef7-e6e94c9d57d7",
+          "card": "3313ba06-0fbd-49cd-bc18-62c8d8890c86",
+          "suffix": "22",
+          "rarity": "ultra"
+        },
+        {
+          "id": "6d4ae860-626a-45b9-9544-5c0fb5e0542b",
+          "card": "d440ca13-e0e4-4954-acb4-7777af33ff09",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yugi's Uncut Card Sheet promotion",
+      "id": 588120
+    }
+  }
+}

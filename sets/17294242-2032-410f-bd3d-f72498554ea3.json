@@ -1,0 +1,196 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "17294242-2032-410f-bd3d-f72498554ea3",
+  "name": {
+    "en": "The Lost Art Promotion Vol.4",
+    "ko": "\ub354 \ub85c\uc2a4\ud2b8 \uc544\ud2b8 \ud504\ub85c\ubaa8\uc158 Vol.4"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "LART-KR",
+      "date": "2026-06-06",
+      "image": "https://img.yugipedia.com/e/e5/LART-BoosterKR-Vol4-Event.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/e/e5/LART-BoosterKR-Vol4-Event.png",
+      "cards": [
+        {
+          "id": "e92fcc3b-970a-4f3a-a9c3-c1bcf5e4dccc",
+          "card": "f418e45d-2e6c-4495-b8c9-6d5edf362d7d",
+          "suffix": "037",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b476c310-ed38-4522-88ed-2385a4e7230b",
+          "card": "f418e45d-2e6c-4495-b8c9-6d5edf362d7d",
+          "suffix": "037",
+          "rarity": "secret"
+        },
+        {
+          "id": "f73666ad-ac68-431f-bf54-31d41dfc34f2",
+          "card": "f0f16cf3-7be1-4862-8e81-a298ee4ae199",
+          "suffix": "038",
+          "rarity": "ultra"
+        },
+        {
+          "id": "ab3f6cc4-e847-457b-902e-0a7b8ce2f2b9",
+          "card": "f0f16cf3-7be1-4862-8e81-a298ee4ae199",
+          "suffix": "038",
+          "rarity": "secret"
+        },
+        {
+          "id": "1d87b3ff-dec1-480e-8949-39eed417a162",
+          "card": "d497f3b4-d921-4bfc-bfae-fa9026a083c1",
+          "suffix": "039",
+          "rarity": "ultra"
+        },
+        {
+          "id": "16477367-5dcd-4ea2-b9f8-1a64dc2acbd6",
+          "card": "d497f3b4-d921-4bfc-bfae-fa9026a083c1",
+          "suffix": "039",
+          "rarity": "secret"
+        },
+        {
+          "id": "b48e82f8-e11d-45b5-a4aa-6bc2b9fa10bc",
+          "card": "519d9b85-f55e-4ca8-89ec-0c3bb227774f",
+          "suffix": "040",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8e98bc9f-58e3-44f5-9fbc-894ca3464281",
+          "card": "519d9b85-f55e-4ca8-89ec-0c3bb227774f",
+          "suffix": "040",
+          "rarity": "secret"
+        },
+        {
+          "id": "262e2777-83fe-41c0-9ac6-339bc7ef5eb7",
+          "card": "01a3d239-063a-40a0-9794-4e8d9df39800",
+          "suffix": "041",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2becd934-0d03-4cc0-98d9-ae5c946fbe7d",
+          "card": "01a3d239-063a-40a0-9794-4e8d9df39800",
+          "suffix": "041",
+          "rarity": "secret"
+        },
+        {
+          "id": "60f166f6-bd5c-40f9-8725-713012e37ddd",
+          "card": "d5c4ab8d-5bfb-43f4-937e-e67d2567d9cf",
+          "suffix": "042",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5633c530-00e1-4bd3-824a-d761a9256070",
+          "card": "d5c4ab8d-5bfb-43f4-937e-e67d2567d9cf",
+          "suffix": "042",
+          "rarity": "secret"
+        },
+        {
+          "id": "3bc1e621-f783-4538-8ddf-75683667441e",
+          "card": "360a4393-aa9c-46bc-8fbb-2667858f929b",
+          "suffix": "043",
+          "rarity": "ultra"
+        },
+        {
+          "id": "503139c3-032a-40f9-9141-dd744bf0d364",
+          "card": "360a4393-aa9c-46bc-8fbb-2667858f929b",
+          "suffix": "043",
+          "rarity": "secret"
+        },
+        {
+          "id": "da0d1ed6-f1a6-4f59-a399-6ae34fe8a3f8",
+          "card": "59341e97-163c-43c8-a399-1fbfc72e0f71",
+          "suffix": "044",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2b4c6979-996a-4d31-b653-63152d5e0ec8",
+          "card": "59341e97-163c-43c8-a399-1fbfc72e0f71",
+          "suffix": "044",
+          "rarity": "secret"
+        },
+        {
+          "id": "aaac20d2-939b-4c20-91d8-7809f85a142d",
+          "card": "ab802e8f-544c-4ee6-8d43-f3f7276df328",
+          "suffix": "045",
+          "rarity": "ultra"
+        },
+        {
+          "id": "f969baf5-8d0f-4f8a-9bde-0e8b3e4361c7",
+          "card": "ab802e8f-544c-4ee6-8d43-f3f7276df328",
+          "suffix": "045",
+          "rarity": "secret"
+        },
+        {
+          "id": "038c2393-1b9b-4c30-849d-25a24d2916f2",
+          "card": "feb59a85-c0a1-445c-a01e-2022743d281b",
+          "suffix": "046",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9224c497-44f8-4c5c-adf8-57dc80261fa2",
+          "card": "feb59a85-c0a1-445c-a01e-2022743d281b",
+          "suffix": "046",
+          "rarity": "secret"
+        },
+        {
+          "id": "890a739a-e442-4eba-9ad8-fdf521836b78",
+          "card": "19133fce-c424-4bdd-9d7b-0ec70245377d",
+          "suffix": "047",
+          "rarity": "ultra"
+        },
+        {
+          "id": "99eeda9b-cadb-44a8-b099-c3c97eb07130",
+          "card": "19133fce-c424-4bdd-9d7b-0ec70245377d",
+          "suffix": "047",
+          "rarity": "secret"
+        },
+        {
+          "id": "862b0a76-f1d3-4f5a-81d5-c077adcdff0d",
+          "card": "70cc183d-5cde-4ba1-a2e8-748a89650980",
+          "suffix": "048",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d9f3d99d-7d73-469b-a18f-bdda88f31ded",
+          "card": "70cc183d-5cde-4ba1-a2e8-748a89650980",
+          "suffix": "048",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Lost Art Promotion Vol.4",
+      "id": 1198694
+    }
+  }
+}

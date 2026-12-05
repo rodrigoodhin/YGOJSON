@@ -1,0 +1,137 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "d18ed154-375b-4640-80b7-9a07370ba518",
+  "date": "2026-08-05",
+  "name": {
+    "en": "Cyber Kaiser"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/a/ae/Cyber_Kaiser-Card_Case-Master_Duel.png",
+      "cards": [
+        {
+          "id": "e5db19a1-8e57-4cff-83a6-6ab39add26ec",
+          "card": "1d098d22-d405-4881-90b3-64fd7ba04404"
+        },
+        {
+          "id": "e7eaa592-1bed-4a8e-9008-18cff8ee5489",
+          "card": "42f3ae5a-03dd-4559-8e7f-0826df3f9c12"
+        },
+        {
+          "id": "69b5e68b-05c7-4b95-84fa-d2b257d08ef7",
+          "card": "6505add1-e2e5-440c-b932-e7be5dc29647"
+        },
+        {
+          "id": "9a752283-5d24-4559-a9ea-c695ca9c85ec",
+          "card": "88da3ebe-30fd-49fd-aec8-7d080938ab5e"
+        },
+        {
+          "id": "ae0ab505-75e8-468c-a63f-01d408fdb534",
+          "card": "e50d20f9-6c06-4e99-aa43-377d175a33a8"
+        },
+        {
+          "id": "1b18882c-fb34-4feb-a0f6-1598cef14c4c",
+          "card": "77bc0807-d7fc-461d-98dc-ea23a2acc6fa"
+        },
+        {
+          "id": "1364d760-c85c-49bd-9f5e-0fb8a9a3a0d7",
+          "card": "47609fbc-eddb-46df-adfa-3137a318f579"
+        },
+        {
+          "id": "d99ce6bc-e018-44cc-9fba-8feb00441c7a",
+          "card": "a8dd6355-ed37-4f1c-95f5-f4d0f884f186"
+        },
+        {
+          "id": "69c76029-4fc0-4b0b-8094-aa1a79c37d92",
+          "card": "df084ba1-cd4f-494f-9fb4-07c089783dfe"
+        },
+        {
+          "id": "1cb43fca-9839-4db4-95cf-a2dcf9c24e6f",
+          "card": "c961c3cb-ad2c-4327-87a7-3fc0f6955ede"
+        },
+        {
+          "id": "74e7a389-1f1f-4849-a62c-486da48508aa",
+          "card": "2c59d0fb-537e-4662-a134-c7a5547d4836"
+        },
+        {
+          "id": "d82bfe91-5113-40a8-b711-48715ed390da",
+          "card": "fd7fdae3-af46-40ae-b5f8-c59229c51535"
+        },
+        {
+          "id": "278cd0da-d265-433f-b5bb-9af634dc884f",
+          "card": "56515f65-b31f-4ad1-bae8-987b33356ce1"
+        },
+        {
+          "id": "7dec1b86-e3d9-4c94-84ff-8d3ad0447b7d",
+          "card": "7075e59c-08d4-4d1c-98ae-2a6cb4c62e74"
+        },
+        {
+          "id": "8c85b121-c29c-4557-b4c2-aa29a3555f9c",
+          "card": "f8040a36-6bc6-4b1b-8364-645553002c62"
+        },
+        {
+          "id": "a76c8134-a992-4090-8f66-020086c96476",
+          "card": "75e628aa-f1ed-4958-a24e-3a5b1fc7d90e"
+        },
+        {
+          "id": "e21ea5ef-50dd-4842-bbfa-0b1fc13a6f30",
+          "card": "2287a840-e23e-4f91-8494-ed8b72d1f6e8"
+        },
+        {
+          "id": "92bb89b0-4203-49a1-a396-16a46ea8a559",
+          "card": "53efdd13-5828-4492-96af-65485f22a408"
+        },
+        {
+          "id": "47cceb4b-cae6-4c49-bb78-afdf4c2450d9",
+          "card": "916e956b-b23d-4c6f-988e-076d58d663ad"
+        },
+        {
+          "id": "d961da34-1ba6-4d21-850f-8d57991345b9",
+          "card": "6e2e39c1-e5b2-4070-aff4-ee935a14a83e"
+        },
+        {
+          "id": "bef91ae2-96af-49f2-9e5e-5864b94aa843",
+          "card": "4d10fc5f-70c0-47f7-8731-a7b958b2de44"
+        },
+        {
+          "id": "cef8463f-9f4f-48f0-ab54-d32a4629cd1d",
+          "card": "90ea4c0a-426b-4568-9b44-54b1c206ebe6"
+        },
+        {
+          "id": "16481ecc-b0d7-4abc-9e00-78527d56d3ec",
+          "card": "e3e0e1bd-b78f-46cd-9185-7951d3b8b76c"
+        },
+        {
+          "id": "602aa5ef-a073-4940-a86a-aa2d7fd4d57c",
+          "card": "882e6a13-be66-4abd-8bfc-6d47ad58960b"
+        },
+        {
+          "id": "75150dc4-b4ab-4711-8cac-f589e30ba7a8",
+          "card": "aa97e07a-b6e5-466e-a4ce-5f983be340eb"
+        },
+        {
+          "id": "54c2bdac-9c3b-4e0c-8a8d-a93d629f9a75",
+          "card": "c2639f29-2d22-4c4c-99a5-e4b5128ed30a"
+        },
+        {
+          "id": "67360ffa-db85-4368-9748-c703be177a57",
+          "card": "ca5bc8b5-c4f1-413e-ab45-9ee20e082f03"
+        },
+        {
+          "id": "06f18f69-e2b3-4b4a-b8c0-d5d3c5127d5f",
+          "card": "bdae59bd-756a-4c6b-b951-ef77d4f6acf0"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Cyber Kaiser",
+      "id": 1209602
+    }
+  }
+}

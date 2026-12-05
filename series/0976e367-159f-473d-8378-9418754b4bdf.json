@@ -1,0 +1,25 @@
+{
+  "id": "0976e367-159f-473d-8378-9418754b4bdf",
+  "name": {
+    "en": "Raise Moon",
+    "ja": "\u30ec\u30a4\u30ba\u30fb\u30e0\u30fc\u30f3",
+    "zh-CN": "\u76c8\u5f69\u6708\u591c",
+    "fr": "Raise Moon",
+    "de": "Raise Moon",
+    "it": "Raise Moon",
+    "pt": "Raise Moon",
+    "es": "Raise Moon"
+  },
+  "archetype": true,
+  "members": [
+    "3cbb4d04-272b-46fb-8169-3046a7f5d2b3",
+    "60b2bd39-190c-4df4-b060-4e611ceca16a",
+    "d513ec04-8ad7-4af9-b51c-7f87c4602997"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Raise Moon",
+      "id": 1210606
+    }
+  }
+}

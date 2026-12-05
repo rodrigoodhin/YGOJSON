@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "a45084b5-2540-4635-a739-fbb1b44587db",
+  "text": {
+    "en": {
+      "name": "Cyber Struve",
+      "effect": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 \"Cyber\" Spell/Trap from your GY. If this card is Special Summoned: You can add 1 of these cards from your Deck to your hand.\n\u25cf Machine \"Cyber\" monster, except a Level 6 monster\n\u25cf Spell/Trap that mentions \"Cyber Dragon\"\nYou cannot activate monster effects the turn you activate this effect, except Machine \"Cyber\" monsters'. You can only use this effect of \"Cyber Struve\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30b5\u30a4\u30d0\u30fc\u30fb\u30b7\u30e5\u30fc\u30c8\u30eb\u30fc\u30d5\u30a7"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "machine",
+  "classifications": [
+    "effect"
+  ],
+  "level": 6,
+  "atk": 2400,
+  "def": 2100,
+  "passwords": [],
+  "images": [
+    {
+      "id": "dbb95326-08f9-47ac-80a8-0c07b81667e7",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465004.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465004.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Cyber Struve",
+        "id": 1235906
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465004,
+      "name": "cyber-struve-16105"
+    }
+  },
+  "series": []
+}

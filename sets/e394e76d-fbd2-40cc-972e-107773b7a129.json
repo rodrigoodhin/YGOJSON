@@ -1,0 +1,669 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "e394e76d-fbd2-40cc-972e-107773b7a129",
+  "name": {
+    "en": "Deluxe Duel Set: Sky Striker Ace",
+    "ja": "\u30c7\u30e9\u30c3\u30af\u30b9\u30c7\u30e5\u30a8\u30eb\u30bb\u30c3\u30c8 \u9583\u5200\u59eb",
+    "ko": "\ub514\ub7ed\uc2a4 \ub4c0\uc5bc \uc138\ud2b8 \uc12c\ub3c4\ud76c"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "DDS2-JP",
+      "date": "2026-08-22",
+      "image": "https://img.yugipedia.com/7/7d/DDS2-PromoJP.png",
+      "cardImages": {
+        "unlimited": {
+          "c89d35bf-0da3-43be-bcb8-dbdc9034d8c5": "https://img.yugipedia.com/c/c8/SkyStrikerMechaWidowAnchor-DDS2-JP-PScR.png",
+          "e1b1e431-8d1f-46e5-9e57-aed74890f5bf": "https://img.yugipedia.com/1/1a/SkyStrikerMobilizeLinkage-DDS2-JP-PScR.png",
+          "cc631b6b-6020-400b-b844-f597470ebe7a": "https://img.yugipedia.com/b/b4/SkyStrikerAceRaye-DDS2-JP-UR.png",
+          "940dae9d-c97b-4a1c-9a2b-46092e4ef20d": "https://img.yugipedia.com/e/ef/SkyStrikerAceRoze-DDS2-JP-UR.png",
+          "024fccce-3119-46ae-8b03-accbeaf3d8f6": "https://img.yugipedia.com/8/86/SurgicalStrikerHAMP-DDS2-JP-UR.png",
+          "03fc20af-84ef-4982-8cf2-f254ecee409c": "https://img.yugipedia.com/d/db/Aileron-DDS2-JP-UR.png",
+          "61327ccf-0d42-409a-bc74-1e071d648218": "https://img.yugipedia.com/1/17/SageofStrengthAkash-DDS2-JP-UR.png",
+          "685c7eeb-00fd-48cc-ad6f-af66dfed1a7c": "https://img.yugipedia.com/d/db/SageofWisdomHimmel-DDS2-JP-UR.png",
+          "1b44e7ef-f7b0-4945-837f-05843f930697": "https://img.yugipedia.com/6/6b/PillaroftheFutureCyanos-DDS2-JP-UR.png",
+          "b3acac4b-0171-4dd9-a51d-1251ada6ae08": "https://img.yugipedia.com/f/f8/SkyStrikerMechaAdilSaber-DDS2-JP-UR.png",
+          "07d14204-51dc-475d-9937-831a58709b9a": "https://img.yugipedia.com/b/b2/SkyStrikerAceKagari-DDS2-JP-UR.png",
+          "1814c198-8821-4d9b-bbbb-0597884cd54f": "https://img.yugipedia.com/f/f3/SkyStrikerAceShizuku-DDS2-JP-UR.png",
+          "4ae61a2c-bbac-4c9d-ae4f-e1101fdd9c66": "https://img.yugipedia.com/b/b7/SkyStrikerAceHayate-DDS2-JP-UR.png",
+          "90a3af03-1e3e-4a97-87c1-ff87e834741f": "https://img.yugipedia.com/d/d2/SkyStrikerAceKaina-DDS2-JP-UR.png",
+          "b013c161-aaa8-403a-b76c-93aaab739fcc": "https://img.yugipedia.com/0/01/SkyStrikerAceZeke-DDS2-JP-UR.png",
+          "d013af2f-37b0-45c8-a869-dcc66aaed5a6": "https://img.yugipedia.com/5/51/SkyStrikerAceZero-DDS2-JP-UR.png",
+          "9b9cb515-66ba-4aa6-aff0-b29157b77395": "https://img.yugipedia.com/a/a6/SkyStrikerAceAzalea-DDS2-JP-UR.png",
+          "76dc3d74-0219-40fb-b475-68cd7f5a0e1d": "https://img.yugipedia.com/1/18/SkyStrikerAceAzaleaTemperance-DDS2-JP-UR.png",
+          "1438d842-7ba0-4231-84c3-d40d862bc25a": "https://img.yugipedia.com/a/ab/SurgicalStrikerSPECTRA-DDS2-JP-UR.png",
+          "a14556e6-9106-4080-afbd-84326549de8e": "https://img.yugipedia.com/0/02/SkyStrikerMobilizeEngage-DDS2-JP-UR.png",
+          "6e4f6c2e-1886-4ca7-9076-6d9c7f9a4c25": "https://img.yugipedia.com/f/f5/SkyStrikerManeuverAfterburners-DDS2-JP-UR.png",
+          "723bf020-c6af-4b7b-90e9-5fb74ad1f1a8": "https://img.yugipedia.com/8/8d/SkyStrikerManeuverJammingWaves-DDS2-JP-UR.png",
+          "539446b2-8754-412a-aec8-0390e574bc9e": "https://img.yugipedia.com/2/25/SkyStrikerMechaHornetDrones-DDS2-JP-UR.png",
+          "c75542dd-e764-43f3-a2ef-41c6c020c8cb": "https://img.yugipedia.com/4/4f/SkyStrikerMechaWidowAnchor-DDS2-JP-UR.png",
+          "00ca4655-29de-48cf-9a3e-382141ac4e27": "https://img.yugipedia.com/7/70/SkyStrikerMechaEagleBooster-DDS2-JP-UR.png",
+          "af1af6b3-149c-441e-9226-b30e77b35078": "https://img.yugipedia.com/6/63/SkyStrikerMechaSharkCannon-DDS2-JP-UR.png",
+          "4914cec1-8494-474a-85c8-24dee4c3d9d1": "https://img.yugipedia.com/8/82/SkyStrikerMecharmoryHerculesBase-DDS2-JP-UR.png",
+          "58f25f3a-f355-44ab-8870-308b25673e60": "https://img.yugipedia.com/3/37/SkyStrikerMechaModulesMultirole-DDS2-JP-UR.png",
+          "c22d3d94-fe77-45eb-ae57-1250bd4edc89": "https://img.yugipedia.com/1/18/SkyStrikerAirspaceAreaZero-DDS2-JP-UR.png",
+          "d8e95fd4-6e3f-46a5-8f32-db448320a9e8": "https://img.yugipedia.com/c/c3/SkyStrikerManeuverVectorBlast-DDS2-JP-UR.png",
+          "e2651b6d-1779-48fd-9f88-8a248152d1ee": "https://img.yugipedia.com/9/98/SkyStrikerManeuverScissorsCross-DDS2-JP-UR.png",
+          "b921b4a5-5b70-41db-8c3f-a89412ac8af7": "https://img.yugipedia.com/1/16/SkyStrikerMobilizeLinkage-DDS2-JP-UR.png",
+          "f7d390e8-0489-4403-8c7a-3f7f15f9b7b8": "https://img.yugipedia.com/d/d2/SkyStrikerSpecialManeuverLemnisgate-DDS2-JP-UR.png",
+          "37e8b406-82ce-4a2f-a051-37f6d4f7cf69": "https://img.yugipedia.com/b/b8/RedArrows-DDS2-JP-UR.png",
+          "284261fa-a7b3-4f26-9898-045153d42c26": "https://img.yugipedia.com/e/e1/SkyStrikerAceToken-DDS2-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "e2651b6d-1779-48fd-9f88-8a248152d1ee": {
+            "image": "https://img.yugipedia.com/9/98/SkyStrikerManeuverScissorsCross-DDS2-JP-UR.png"
+          },
+          "b3acac4b-0171-4dd9-a51d-1251ada6ae08": {
+            "image": "https://img.yugipedia.com/f/f8/SkyStrikerMechaAdilSaber-DDS2-JP-UR.png"
+          },
+          "b921b4a5-5b70-41db-8c3f-a89412ac8af7": {
+            "image": "https://img.yugipedia.com/1/16/SkyStrikerMobilizeLinkage-DDS2-JP-UR.png"
+          },
+          "07d14204-51dc-475d-9937-831a58709b9a": {
+            "image": "https://img.yugipedia.com/b/b2/SkyStrikerAceKagari-DDS2-JP-UR.png"
+          },
+          "f7d390e8-0489-4403-8c7a-3f7f15f9b7b8": {
+            "image": "https://img.yugipedia.com/d/d2/SkyStrikerSpecialManeuverLemnisgate-DDS2-JP-UR.png"
+          },
+          "1814c198-8821-4d9b-bbbb-0597884cd54f": {
+            "image": "https://img.yugipedia.com/f/f3/SkyStrikerAceShizuku-DDS2-JP-UR.png"
+          },
+          "37e8b406-82ce-4a2f-a051-37f6d4f7cf69": {
+            "image": "https://img.yugipedia.com/b/b8/RedArrows-DDS2-JP-UR.png"
+          },
+          "4ae61a2c-bbac-4c9d-ae4f-e1101fdd9c66": {
+            "image": "https://img.yugipedia.com/b/b7/SkyStrikerAceHayate-DDS2-JP-UR.png"
+          },
+          "284261fa-a7b3-4f26-9898-045153d42c26": {
+            "image": "https://img.yugipedia.com/e/e1/SkyStrikerAceToken-DDS2-JP-UR.png"
+          },
+          "90a3af03-1e3e-4a97-87c1-ff87e834741f": {
+            "image": "https://img.yugipedia.com/d/d2/SkyStrikerAceKaina-DDS2-JP-UR.png"
+          },
+          "b013c161-aaa8-403a-b76c-93aaab739fcc": {
+            "image": "https://img.yugipedia.com/0/01/SkyStrikerAceZeke-DDS2-JP-UR.png"
+          },
+          "d013af2f-37b0-45c8-a869-dcc66aaed5a6": {
+            "image": "https://img.yugipedia.com/5/51/SkyStrikerAceZero-DDS2-JP-UR.png"
+          },
+          "9b9cb515-66ba-4aa6-aff0-b29157b77395": {
+            "image": "https://img.yugipedia.com/a/a6/SkyStrikerAceAzalea-DDS2-JP-UR.png"
+          },
+          "76dc3d74-0219-40fb-b475-68cd7f5a0e1d": {
+            "image": "https://img.yugipedia.com/1/18/SkyStrikerAceAzaleaTemperance-DDS2-JP-UR.png"
+          },
+          "1438d842-7ba0-4231-84c3-d40d862bc25a": {
+            "image": "https://img.yugipedia.com/a/ab/SurgicalStrikerSPECTRA-DDS2-JP-UR.png"
+          },
+          "a14556e6-9106-4080-afbd-84326549de8e": {
+            "image": "https://img.yugipedia.com/0/02/SkyStrikerMobilizeEngage-DDS2-JP-UR.png"
+          },
+          "6e4f6c2e-1886-4ca7-9076-6d9c7f9a4c25": {
+            "image": "https://img.yugipedia.com/f/f5/SkyStrikerManeuverAfterburners-DDS2-JP-UR.png"
+          },
+          "723bf020-c6af-4b7b-90e9-5fb74ad1f1a8": {
+            "image": "https://img.yugipedia.com/8/8d/SkyStrikerManeuverJammingWaves-DDS2-JP-UR.png"
+          },
+          "c89d35bf-0da3-43be-bcb8-dbdc9034d8c5": {
+            "image": "https://img.yugipedia.com/c/c8/SkyStrikerMechaWidowAnchor-DDS2-JP-PScR.png"
+          },
+          "539446b2-8754-412a-aec8-0390e574bc9e": {
+            "image": "https://img.yugipedia.com/2/25/SkyStrikerMechaHornetDrones-DDS2-JP-UR.png"
+          },
+          "e1b1e431-8d1f-46e5-9e57-aed74890f5bf": {
+            "image": "https://img.yugipedia.com/1/1a/SkyStrikerMobilizeLinkage-DDS2-JP-PScR.png"
+          },
+          "c75542dd-e764-43f3-a2ef-41c6c020c8cb": {
+            "image": "https://img.yugipedia.com/4/4f/SkyStrikerMechaWidowAnchor-DDS2-JP-UR.png"
+          },
+          "cc631b6b-6020-400b-b844-f597470ebe7a": {
+            "image": "https://img.yugipedia.com/b/b4/SkyStrikerAceRaye-DDS2-JP-UR.png"
+          },
+          "00ca4655-29de-48cf-9a3e-382141ac4e27": {
+            "image": "https://img.yugipedia.com/7/70/SkyStrikerMechaEagleBooster-DDS2-JP-UR.png"
+          },
+          "940dae9d-c97b-4a1c-9a2b-46092e4ef20d": {
+            "image": "https://img.yugipedia.com/e/ef/SkyStrikerAceRoze-DDS2-JP-UR.png"
+          },
+          "af1af6b3-149c-441e-9226-b30e77b35078": {
+            "image": "https://img.yugipedia.com/6/63/SkyStrikerMechaSharkCannon-DDS2-JP-UR.png"
+          },
+          "024fccce-3119-46ae-8b03-accbeaf3d8f6": {
+            "image": "https://img.yugipedia.com/8/86/SurgicalStrikerHAMP-DDS2-JP-UR.png"
+          },
+          "4914cec1-8494-474a-85c8-24dee4c3d9d1": {
+            "image": "https://img.yugipedia.com/8/82/SkyStrikerMecharmoryHerculesBase-DDS2-JP-UR.png"
+          },
+          "03fc20af-84ef-4982-8cf2-f254ecee409c": {
+            "image": "https://img.yugipedia.com/d/db/Aileron-DDS2-JP-UR.png"
+          },
+          "58f25f3a-f355-44ab-8870-308b25673e60": {
+            "image": "https://img.yugipedia.com/3/37/SkyStrikerMechaModulesMultirole-DDS2-JP-UR.png"
+          },
+          "61327ccf-0d42-409a-bc74-1e071d648218": {
+            "image": "https://img.yugipedia.com/1/17/SageofStrengthAkash-DDS2-JP-UR.png"
+          },
+          "c22d3d94-fe77-45eb-ae57-1250bd4edc89": {
+            "image": "https://img.yugipedia.com/1/18/SkyStrikerAirspaceAreaZero-DDS2-JP-UR.png"
+          },
+          "685c7eeb-00fd-48cc-ad6f-af66dfed1a7c": {
+            "image": "https://img.yugipedia.com/d/db/SageofWisdomHimmel-DDS2-JP-UR.png"
+          },
+          "d8e95fd4-6e3f-46a5-8f32-db448320a9e8": {
+            "image": "https://img.yugipedia.com/c/c3/SkyStrikerManeuverVectorBlast-DDS2-JP-UR.png"
+          },
+          "1b44e7ef-f7b0-4945-837f-05843f930697": {
+            "image": "https://img.yugipedia.com/6/6b/PillaroftheFutureCyanos-DDS2-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009595000
+        ]
+      }
+    },
+    "kr": {
+      "language": "ko",
+      "prefix": "DDS1-KR",
+      "date": "2026-10-15",
+      "image": "https://img.yugipedia.com/9/97/DDS1-PromoKR.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1010001714000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/7/7d/DDS2-PromoJP.png",
+      "cards": [
+        {
+          "id": "c89d35bf-0da3-43be-bcb8-dbdc9034d8c5",
+          "card": "d9c7563b-e9f3-4fb5-a15a-284c0b017abf",
+          "suffix": "S01",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "e1b1e431-8d1f-46e5-9e57-aed74890f5bf",
+          "card": "4a1b6408-04d5-4971-b589-2276b6548568",
+          "suffix": "S02",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "cc631b6b-6020-400b-b844-f597470ebe7a",
+          "card": "6e922ffd-271c-42f6-a924-985fdb761495",
+          "suffix": "001",
+          "rarity": "ultra",
+          "qty": 3
+        },
+        {
+          "id": "940dae9d-c97b-4a1c-9a2b-46092e4ef20d",
+          "card": "2245ba0c-1967-4317-80cf-7cd88f76aebd",
+          "suffix": "002",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "024fccce-3119-46ae-8b03-accbeaf3d8f6",
+          "card": "31e2ed36-ae7d-4bfb-8770-f6fbd47cdcf1",
+          "suffix": "003",
+          "rarity": "ultra"
+        },
+        {
+          "id": "03fc20af-84ef-4982-8cf2-f254ecee409c",
+          "card": "fb6a663d-ae02-4aa9-bb54-9337342556e3",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "61327ccf-0d42-409a-bc74-1e071d648218",
+          "card": "c09feca2-9761-4610-b456-eb2b1957e60c",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "685c7eeb-00fd-48cc-ad6f-af66dfed1a7c",
+          "card": "4b761a94-05ed-4c6e-b0ce-c3d4337d1ba2",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1b44e7ef-f7b0-4945-837f-05843f930697",
+          "card": "0b6e8d04-c397-4913-8ecb-2d96dcc47dfa",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b3acac4b-0171-4dd9-a51d-1251ada6ae08",
+          "card": "6f46e809-1a58-4247-b319-eb03d6f5a8e6",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "07d14204-51dc-475d-9937-831a58709b9a",
+          "card": "5c2217d2-5f69-4acb-a631-65ca216135b6",
+          "suffix": "009",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "1814c198-8821-4d9b-bbbb-0597884cd54f",
+          "card": "57455972-2632-40f8-93f8-c5fcfaf8b1ba",
+          "suffix": "010",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "4ae61a2c-bbac-4c9d-ae4f-e1101fdd9c66",
+          "card": "8f87bda9-9dfd-4ea2-a5d8-46c68f250c19",
+          "suffix": "011",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "90a3af03-1e3e-4a97-87c1-ff87e834741f",
+          "card": "93a77141-a258-45e6-9953-6cdd0e2570fe",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b013c161-aaa8-403a-b76c-93aaab739fcc",
+          "card": "032fcbb2-d867-49c8-b806-92528e1c1c13",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d013af2f-37b0-45c8-a869-dcc66aaed5a6",
+          "card": "02277e4a-2d5e-48c7-af02-aca91fef3a3f",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9b9cb515-66ba-4aa6-aff0-b29157b77395",
+          "card": "05ff7c07-e115-435c-8314-c404a3eb2f19",
+          "suffix": "015",
+          "rarity": "ultra"
+        },
+        {
+          "id": "76dc3d74-0219-40fb-b475-68cd7f5a0e1d",
+          "card": "c1023c7c-7b96-4f4e-bb38-8c7f1c253a2b",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1438d842-7ba0-4231-84c3-d40d862bc25a",
+          "card": "0ec7218f-1997-4ba2-bbd4-f1d821923dbd",
+          "suffix": "017",
+          "rarity": "ultra"
+        },
+        {
+          "id": "a14556e6-9106-4080-afbd-84326549de8e",
+          "card": "6bab424c-6e6f-462a-b92e-41f329a6def9",
+          "suffix": "018",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "6e4f6c2e-1886-4ca7-9076-6d9c7f9a4c25",
+          "card": "3eeac981-edc3-4b8f-b9dc-38852c406f41",
+          "suffix": "019",
+          "rarity": "ultra"
+        },
+        {
+          "id": "723bf020-c6af-4b7b-90e9-5fb74ad1f1a8",
+          "card": "d39e816f-dcfa-4b21-9114-80f6605eca22",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "539446b2-8754-412a-aec8-0390e574bc9e",
+          "card": "1739608b-0489-4640-8c96-81625fe04f21",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c75542dd-e764-43f3-a2ef-41c6c020c8cb",
+          "card": "d9c7563b-e9f3-4fb5-a15a-284c0b017abf",
+          "suffix": "022",
+          "rarity": "ultra"
+        },
+        {
+          "id": "00ca4655-29de-48cf-9a3e-382141ac4e27",
+          "card": "169340fb-1882-458b-9bf1-85d2d50ed9e9",
+          "suffix": "023",
+          "rarity": "ultra"
+        },
+        {
+          "id": "af1af6b3-149c-441e-9226-b30e77b35078",
+          "card": "b1a05276-d3bf-46a1-8e92-b10874675d20",
+          "suffix": "024",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4914cec1-8494-474a-85c8-24dee4c3d9d1",
+          "card": "424ea929-167d-46ab-81bd-e15186f6bf2c",
+          "suffix": "025",
+          "rarity": "ultra"
+        },
+        {
+          "id": "58f25f3a-f355-44ab-8870-308b25673e60",
+          "card": "d66d1961-cef8-4bfa-b35d-0a295cced503",
+          "suffix": "026",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c22d3d94-fe77-45eb-ae57-1250bd4edc89",
+          "card": "6f68bf68-73e3-4538-80b5-427d4e3ef338",
+          "suffix": "027",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d8e95fd4-6e3f-46a5-8f32-db448320a9e8",
+          "card": "2fb18113-534b-4a2f-bc55-cf56feb3c24a",
+          "suffix": "028",
+          "rarity": "ultra"
+        },
+        {
+          "id": "e2651b6d-1779-48fd-9f88-8a248152d1ee",
+          "card": "387ffd13-d9bf-40e0-89f4-b7f0463d37e3",
+          "suffix": "029",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b921b4a5-5b70-41db-8c3f-a89412ac8af7",
+          "card": "4a1b6408-04d5-4971-b589-2276b6548568",
+          "suffix": "030",
+          "rarity": "ultra"
+        },
+        {
+          "id": "f7d390e8-0489-4403-8c7a-3f7f15f9b7b8",
+          "card": "849c059f-e177-4f91-a1db-222f95a6f9ae",
+          "suffix": "031",
+          "rarity": "ultra"
+        },
+        {
+          "id": "37e8b406-82ce-4a2f-a051-37f6d4f7cf69",
+          "card": "7e0afc6f-d57f-4980-b587-bb992d8f898b",
+          "suffix": "032",
+          "rarity": "ultra"
+        },
+        {
+          "id": "284261fa-a7b3-4f26-9898-045153d42c26",
+          "card": "e393b454-0d0f-47d1-8f85-a637791e0d81",
+          "suffix": "033",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/9/97/DDS1-PromoKR.png",
+      "cards": [
+        {
+          "id": "c89d35bf-0da3-43be-bcb8-dbdc9034d8c5",
+          "card": "d9c7563b-e9f3-4fb5-a15a-284c0b017abf",
+          "suffix": "S01",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "e1b1e431-8d1f-46e5-9e57-aed74890f5bf",
+          "card": "4a1b6408-04d5-4971-b589-2276b6548568",
+          "suffix": "S02",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "cc631b6b-6020-400b-b844-f597470ebe7a",
+          "card": "6e922ffd-271c-42f6-a924-985fdb761495",
+          "suffix": "001",
+          "rarity": "ultra",
+          "qty": 3
+        },
+        {
+          "id": "940dae9d-c97b-4a1c-9a2b-46092e4ef20d",
+          "card": "2245ba0c-1967-4317-80cf-7cd88f76aebd",
+          "suffix": "002",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "024fccce-3119-46ae-8b03-accbeaf3d8f6",
+          "card": "31e2ed36-ae7d-4bfb-8770-f6fbd47cdcf1",
+          "suffix": "003",
+          "rarity": "ultra"
+        },
+        {
+          "id": "03fc20af-84ef-4982-8cf2-f254ecee409c",
+          "card": "fb6a663d-ae02-4aa9-bb54-9337342556e3",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "61327ccf-0d42-409a-bc74-1e071d648218",
+          "card": "c09feca2-9761-4610-b456-eb2b1957e60c",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "685c7eeb-00fd-48cc-ad6f-af66dfed1a7c",
+          "card": "4b761a94-05ed-4c6e-b0ce-c3d4337d1ba2",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1b44e7ef-f7b0-4945-837f-05843f930697",
+          "card": "0b6e8d04-c397-4913-8ecb-2d96dcc47dfa",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b3acac4b-0171-4dd9-a51d-1251ada6ae08",
+          "card": "6f46e809-1a58-4247-b319-eb03d6f5a8e6",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "07d14204-51dc-475d-9937-831a58709b9a",
+          "card": "5c2217d2-5f69-4acb-a631-65ca216135b6",
+          "suffix": "009",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "1814c198-8821-4d9b-bbbb-0597884cd54f",
+          "card": "57455972-2632-40f8-93f8-c5fcfaf8b1ba",
+          "suffix": "010",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "4ae61a2c-bbac-4c9d-ae4f-e1101fdd9c66",
+          "card": "8f87bda9-9dfd-4ea2-a5d8-46c68f250c19",
+          "suffix": "011",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "90a3af03-1e3e-4a97-87c1-ff87e834741f",
+          "card": "93a77141-a258-45e6-9953-6cdd0e2570fe",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b013c161-aaa8-403a-b76c-93aaab739fcc",
+          "card": "032fcbb2-d867-49c8-b806-92528e1c1c13",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d013af2f-37b0-45c8-a869-dcc66aaed5a6",
+          "card": "02277e4a-2d5e-48c7-af02-aca91fef3a3f",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9b9cb515-66ba-4aa6-aff0-b29157b77395",
+          "card": "05ff7c07-e115-435c-8314-c404a3eb2f19",
+          "suffix": "015",
+          "rarity": "ultra"
+        },
+        {
+          "id": "76dc3d74-0219-40fb-b475-68cd7f5a0e1d",
+          "card": "c1023c7c-7b96-4f4e-bb38-8c7f1c253a2b",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1438d842-7ba0-4231-84c3-d40d862bc25a",
+          "card": "0ec7218f-1997-4ba2-bbd4-f1d821923dbd",
+          "suffix": "017",
+          "rarity": "ultra"
+        },
+        {
+          "id": "a14556e6-9106-4080-afbd-84326549de8e",
+          "card": "6bab424c-6e6f-462a-b92e-41f329a6def9",
+          "suffix": "018",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "6e4f6c2e-1886-4ca7-9076-6d9c7f9a4c25",
+          "card": "3eeac981-edc3-4b8f-b9dc-38852c406f41",
+          "suffix": "019",
+          "rarity": "ultra"
+        },
+        {
+          "id": "723bf020-c6af-4b7b-90e9-5fb74ad1f1a8",
+          "card": "d39e816f-dcfa-4b21-9114-80f6605eca22",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "539446b2-8754-412a-aec8-0390e574bc9e",
+          "card": "1739608b-0489-4640-8c96-81625fe04f21",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c75542dd-e764-43f3-a2ef-41c6c020c8cb",
+          "card": "d9c7563b-e9f3-4fb5-a15a-284c0b017abf",
+          "suffix": "022",
+          "rarity": "ultra"
+        },
+        {
+          "id": "00ca4655-29de-48cf-9a3e-382141ac4e27",
+          "card": "169340fb-1882-458b-9bf1-85d2d50ed9e9",
+          "suffix": "023",
+          "rarity": "ultra"
+        },
+        {
+          "id": "af1af6b3-149c-441e-9226-b30e77b35078",
+          "card": "b1a05276-d3bf-46a1-8e92-b10874675d20",
+          "suffix": "024",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4914cec1-8494-474a-85c8-24dee4c3d9d1",
+          "card": "424ea929-167d-46ab-81bd-e15186f6bf2c",
+          "suffix": "025",
+          "rarity": "ultra"
+        },
+        {
+          "id": "58f25f3a-f355-44ab-8870-308b25673e60",
+          "card": "d66d1961-cef8-4bfa-b35d-0a295cced503",
+          "suffix": "026",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c22d3d94-fe77-45eb-ae57-1250bd4edc89",
+          "card": "6f68bf68-73e3-4538-80b5-427d4e3ef338",
+          "suffix": "027",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d8e95fd4-6e3f-46a5-8f32-db448320a9e8",
+          "card": "2fb18113-534b-4a2f-bc55-cf56feb3c24a",
+          "suffix": "028",
+          "rarity": "ultra"
+        },
+        {
+          "id": "e2651b6d-1779-48fd-9f88-8a248152d1ee",
+          "card": "387ffd13-d9bf-40e0-89f4-b7f0463d37e3",
+          "suffix": "029",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b921b4a5-5b70-41db-8c3f-a89412ac8af7",
+          "card": "4a1b6408-04d5-4971-b589-2276b6548568",
+          "suffix": "030",
+          "rarity": "ultra"
+        },
+        {
+          "id": "f7d390e8-0489-4403-8c7a-3f7f15f9b7b8",
+          "card": "849c059f-e177-4f91-a1db-222f95a6f9ae",
+          "suffix": "031",
+          "rarity": "ultra"
+        },
+        {
+          "id": "37e8b406-82ce-4a2f-a051-37f6d4f7cf69",
+          "card": "7e0afc6f-d57f-4980-b587-bb992d8f898b",
+          "suffix": "032",
+          "rarity": "ultra"
+        },
+        {
+          "id": "284261fa-a7b3-4f26-9898-045153d42c26",
+          "card": "e393b454-0d0f-47d1-8f85-a637791e0d81",
+          "suffix": "033",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Deluxe Duel Set: Sky Striker Ace",
+      "id": 1177931
+    }
+  }
+}

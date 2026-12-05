@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "8f9312d0-1c37-4c97-b60e-5ed8afa9982c",
+  "text": {
+    "en": {
+      "name": "Endless Darkness",
+      "effect": "Monsters you control with 4000 or more original ATK cannot be destroyed by card effects, also your opponent cannot target them with card effects. You can only use each of the following effects of \"Endless Darkness\" once per turn. During your Main Phase: You can add 1 card that mentions \"Endless Darkness\" from your Deck to your hand, except \"Endless Darkness\", then banish 1 card from your hand. If this card in its owner's possession is destroyed by an opponent's card: You can add 1 Level 10 monster with 0 or 4000 ATK from your Deck to your hand.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u679c\u3066\u7121\u304d\u95c7"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "field",
+  "passwords": [],
+  "images": [
+    {
+      "id": "9baec291-acd3-40de-a7cf-171b9776988f",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404049.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404049.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Endless Darkness",
+        "id": 1240230
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404049,
+      "name": "endless-darkness-16071"
+    }
+  },
+  "series": [
+    "74e25a96-6542-4a0a-87c4-1e7f2dabe31c"
+  ]
+}

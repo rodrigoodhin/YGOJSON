@@ -1,0 +1,21 @@
+{
+  "id": "9becce1f-7fbc-4276-b81a-e29bf46511da",
+  "name": {
+    "en": "Reindsurm",
+    "ja": "\u30ea\u30a4\u30f3\u30bc\u30eb\u30e0",
+    "zh-CN": "\u8f6e\u56de\u866b\u9f99"
+  },
+  "archetype": true,
+  "members": [
+    "2b1881ca-f678-4479-9dba-9c5453abe930",
+    "635c4461-ddfe-487a-8218-231435eb6759",
+    "ca2fe8b9-714f-4a75-8c77-0e517fab1fed",
+    "d2ccd19c-84e8-44fa-ad27-2073849ce60d"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Reindsurm",
+      "id": 1223217
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "07626a77-7212-40e4-9076-ede8ec2df22a",
+  "text": {
+    "en": {
+      "name": "Arachno-Cannibalism",
+      "effect": "Tribute 1 Insect monster from your hand or field; increase the Levels of all Insect monsters you currently control by the Level the Tributed monster had, then you can add 1 Insect monster from your Deck to your hand with the same Level as an Insect monster you control. You can banish this card from your GY and Tribute 1 Insect monster; draw 1 card. You can only use each effect of \"Arachno-Cannibalism\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30b9\u30d1\u30a4\u30c0\u30fc\u30fb\u30a4\u30fc\u30c8\u30fb\u30b9\u30d1\u30a4\u30c0\u30fc"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "bfa6f87c-0ace-424d-81e3-202ad0415c0d",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465014.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465014.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Arachno-Cannibalism",
+        "id": 1242309
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465014,
+      "name": "arachno-cannibalism-16094"
+    }
+  },
+  "series": []
+}

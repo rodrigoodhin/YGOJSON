@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "fecd4300-6403-4475-ae26-285da30fd476",
+  "name": {
+    "en": "Japan Championship 2026 Finals prize card",
+    "ja": "\u65e5\u672c\u9078\u624b\u6a29\uff12\uff10\uff12\uff16"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "26YC-JP",
+      "date": "2026-07-19",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "db7b3efa-3312-4b20-a222-2b655d4d1a43",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "super"
+        },
+        {
+          "id": "9769227e-ba78-423c-bbf4-2fffdd6f85bf",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Japan Championship 2026 Finals prize card",
+      "id": 1206150
+    }
+  }
+}

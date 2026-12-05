@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "6e0c5d2a-4323-454f-951a-cb8d48c88b1b",
+  "text": {
+    "en": {
+      "name": "Spellbook Genius of Prophecy",
+      "effect": "If this card is added to your hand, except by drawing it: You can Special Summon it. If you have \"Regulus, the Prince of Endymion\" in your field or GY: You can banish 1 Spell from your GY; Special Summon 1 monster from your hand. During the Battle Phase (Quick Effect): You can banish 1 Spell from your GY, then target 1 face-up monster on the field; change it to face-down Defense Position. You can only use each effect of \"Spellbook Genius of Prophecy\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u9b54\u5c0e\u66f8\u306e\u8ce2\u624d\u30d0\u30c6\u30eb"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "water",
+  "type": "spellcaster",
+  "classifications": [
+    "effect"
+  ],
+  "level": 2,
+  "atk": 500,
+  "def": 400,
+  "passwords": [],
+  "images": [
+    {
+      "id": "d3ca8ad1-696f-4c44-b266-bccd8541146b",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100296303.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100296303.jpg"
+    }
+  ],
+  "sets": [
+    "35b4d5a9-99e9-410c-8747-22a080edc734"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Spellbook Genius of Prophecy",
+        "id": 1241619
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100296303,
+      "name": "spellbook-genius-of-prophecy-16082"
+    }
+  },
+  "series": [
+    "60e0adb6-2544-4d78-8e99-6695d3ca7489"
+  ]
+}

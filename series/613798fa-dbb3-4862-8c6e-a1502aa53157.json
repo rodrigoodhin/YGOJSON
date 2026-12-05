@@ -1,0 +1,22 @@
+{
+  "id": "613798fa-dbb3-4862-8c6e-a1502aa53157",
+  "name": {
+    "en": "Garbage",
+    "fr": "Immondices",
+    "de": "Abfall",
+    "it": "Spazzatura",
+    "pt": "Lixo",
+    "es": "Porquer\u00eda",
+    "ja": "\u30ac\u30fc\u30d9\u30fc\u30b8",
+    "ko": "\uac00\ube44\uc9c0",
+    "zh-TW": "\u5783\u573e"
+  },
+  "archetype": false,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Garbage",
+      "id": 1205229
+    }
+  }
+}

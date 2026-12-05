@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "48ce1a0b-7f55-497c-b65f-4ad69432c14e",
+  "name": {
+    "en": "Legendary Duel Selection",
+    "ja": "\uff2c\uff25\uff27\uff25\uff2e\uff24\uff21\uff32\uff39 \uff24\uff35\uff25\uff2c \uff33\uff25\uff2c\uff25\uff23\uff34\uff29\uff2f\uff2e"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "SJRY-JP",
+      "date": "2027-03-01",
+      "image": "https://img.yugipedia.com/c/c7/SJRY-BoosterJP.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/c/c7/SJRY-BoosterJP.png",
+      "cards": [
+        {
+          "id": "a3acd92b-aa8f-4068-ba19-41e02c02758b",
+          "card": "ccc75ed6-733d-4f20-ac53-efbb47ec6ab9",
+          "suffix": "001",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "e3d76835-022c-4716-bef9-cff456c68fe4",
+          "card": "433477dc-7689-4515-aa0e-a776cd7decad",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "ee3cefb5-7d80-4cdc-8d7b-07fc05a1bbbb",
+          "card": "a4cbeef5-b0cb-42f3-9f43-baa542f76e6c",
+          "suffix": "003",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Legendary Duel Selection",
+      "id": 1231436
+    }
+  }
+}

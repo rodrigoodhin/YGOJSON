@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "7bf88d55-0392-4ec9-a802-5c359914f9ac",
+  "text": {
+    "en": {
+      "name": "Epistle Magistus",
+      "effect": "Activate 1 of these effects;\r\n\u25cf Add 1 \"Magistus\", \"Endymion\", or \"Witchcrafter\" Spell/Trap from your Deck to your hand, except \"Epistle Magistus\".\r\n\u25cf If there are 4 or more face-up Spells on the field: Special Summon 1 Spellcaster monster from your Deck.\r\nYou can only activate 1 \"Epistle Magistus\" per turn. You cannot Special Summon from the hand, Deck, or GY the turn you activate this card, except Spellcaster monsters."
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "e2506e49-7d0f-4ea2-ae72-06261065c356",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100462027.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100462027.jpg"
+    }
+  ],
+  "sets": [],
+  "legality": {},
+  "externalIDs": {
+    "ygoprodeck": {
+      "id": 100462027,
+      "name": "epistle-magistus-16112"
+    }
+  },
+  "series": []
+}

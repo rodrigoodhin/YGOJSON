@@ -1,0 +1,20 @@
+{
+  "id": "837440f3-0eaf-40be-baa7-cb05541798f4",
+  "name": {
+    "en": "Evil HERO (Rush Duel)",
+    "fr": "H\u00c9ROS du Mal",
+    "de": "B\u00f6ser HELD",
+    "it": "EROE Malvagio",
+    "es": "H\u00c9ROE Malvado",
+    "ja": "\uff25\uff0d\uff28\uff25\uff32\uff2f",
+    "ko": "\uc774\ube14 \ud788\uc5b4\ub85c"
+  },
+  "archetype": false,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Evil HERO (Rush Duel)",
+      "id": 1234250
+    }
+  }
+}

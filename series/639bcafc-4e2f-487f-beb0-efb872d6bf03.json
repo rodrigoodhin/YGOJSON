@@ -1,0 +1,25 @@
+{
+  "id": "639bcafc-4e2f-487f-beb0-efb872d6bf03",
+  "name": {
+    "en": "Aleister",
+    "fr": "Aleister",
+    "de": "Aleister",
+    "it": "Aleister",
+    "pt": "Aleister",
+    "es": "Aleister",
+    "ja": "\u30a2\u30ec\u30a4\u30b9\u30bf\u30fc",
+    "ko": "\uc54c\ub808\uc774\uc2a4\ud130",
+    "zh-CN": "\u963f\u83b1\u65af\u7279"
+  },
+  "archetype": true,
+  "members": [
+    "e2992439-8676-490e-a169-a904a13b0752",
+    "ff173841-e847-45f4-9b41-f97eaabca25b"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Aleister",
+      "id": 1184486
+    }
+  }
+}

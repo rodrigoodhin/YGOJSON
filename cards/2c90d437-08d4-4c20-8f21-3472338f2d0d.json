@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "2c90d437-08d4-4c20-8f21-3472338f2d0d",
+  "text": {
+    "en": {
+      "name": "White-Horned Buster Dragon",
+      "effect": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) while the total ATK of your banished monsters is 4000 or higher, or while you have 5 or more face-down banished cards. You can only Special Summon \"White-Horned Buster Dragon\" once per turn this way. When your opponent activates a monster effect, or Spell Card or effect, on the field (Quick Effect): You can banish 1 card of the same type (Monster or Spell) from your GY; negate the activation, then this card gains 600 ATK. You can only use this effect of \"White-Horned Buster Dragon\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30db\u30ef\u30a4\u30c8\u30fb\u30db\u30fc\u30f3\u30ba\u30fb\u30d0\u30b9\u30bf\u30fc\u30fb\u30c9\u30e9\u30b4\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 10,
+  "atk": 4000,
+  "def": 1400,
+  "passwords": [],
+  "images": [
+    {
+      "id": "b629b803-f416-43a4-9ef2-42082c0be78c",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404022.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404022.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "White-Horned Buster Dragon",
+        "id": 1242845
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404022,
+      "name": "white-horned-buster-dragon-16107"
+    }
+  },
+  "series": []
+}

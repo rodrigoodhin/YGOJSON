@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "d74ec9a7-024c-41e0-bc20-9144acfc38d3",
+  "date": "2026-11-24",
+  "name": {
+    "en": "Dawn of the Psychics"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/a/ac/Dawn_of_the_Psychics-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "3b1be108-8d32-4585-bfa8-ec33a2f334b0",
+          "card": "0834db7b-0e45-4fed-b55c-a8c3dc0943ea"
+        },
+        {
+          "id": "32b442a8-15c0-4608-b22e-c1c7164a8c0b",
+          "card": "84f35ffa-3030-4215-96ee-72cbda2ffde4"
+        },
+        {
+          "id": "5f7c4659-79c0-4638-ac89-7783edcc3fdf",
+          "card": "59d05c0d-ca15-4912-9e26-5ffb26d61579"
+        },
+        {
+          "id": "d127e99b-c23c-4288-bf27-1b633ef43765",
+          "card": "70a9b843-e7ed-4c6d-9410-218082e83b6e"
+        },
+        {
+          "id": "0139506f-b9af-4106-a36c-ac9df32a6524",
+          "card": "5410a867-e4db-45d4-ba60-b6a1354b5a1b"
+        },
+        {
+          "id": "17cde450-255e-4881-9851-53fef40b0d55",
+          "card": "3b402095-d133-410f-aa21-67f35f446f85"
+        },
+        {
+          "id": "340c24ff-66ad-4bdb-a6a9-bc12d492f95a",
+          "card": "9f252a5a-3621-4b7c-b324-42efcff8f673"
+        },
+        {
+          "id": "e350ffa5-a01b-46f7-927a-1d1ec365e669",
+          "card": "901b5792-0b98-4b1c-8e64-fd0453555ee4"
+        },
+        {
+          "id": "5cf97b05-b2a1-47d8-9d7f-e2799d8a5297",
+          "card": "2a40c3eb-a937-4a5a-b794-ee756cf37596"
+        },
+        {
+          "id": "7248ea92-7ae6-41f6-9711-cd3d957b3c09",
+          "card": "d34160e0-eca5-4c2a-9908-7eda9c810a6b"
+        },
+        {
+          "id": "5040380e-6ec2-482a-b771-a799f9e9f610",
+          "card": "36fea32d-bb61-45c2-a874-6f24cc319060"
+        },
+        {
+          "id": "d08a69e6-c327-4633-9ec7-0d007f4b951a",
+          "card": "63bc4a84-f2e9-4ab1-9460-c48dc7c05ae8"
+        },
+        {
+          "id": "e3425b90-06b0-4586-a119-3ccc3cefb36a",
+          "card": "84f21e31-282d-4032-b74f-74d9d31a94c2"
+        },
+        {
+          "id": "8cc9cbe8-9767-42c8-b5ed-46561d403da2",
+          "card": "76780bd3-03ad-49d8-961f-7d31d3dd2ba5"
+        },
+        {
+          "id": "a88e0572-e7eb-4fe7-b736-adf3563cc55e",
+          "card": "cd7fda9a-d00d-4db4-b1d4-64695b8d67a9"
+        },
+        {
+          "id": "d2387657-c389-457d-8a81-def8595d8869",
+          "card": "3672c741-7f43-413b-a323-d450d487856f"
+        },
+        {
+          "id": "b0ddcd89-971f-463d-97e5-14862bdf9335",
+          "card": "1cfe5a89-8d6b-47cb-b3af-561184c9dd44"
+        },
+        {
+          "id": "6006a7f9-6f35-4153-9aa8-cde30d72fd12",
+          "card": "439e442b-b336-4589-9b9d-ef4990eb0fa1"
+        },
+        {
+          "id": "eea11bb6-b9f5-4329-acc9-ea0491b09a6b",
+          "card": "03be79dd-6be0-4e32-a827-5be66a8c0524"
+        },
+        {
+          "id": "b693b267-558d-410e-99fa-03f8fed20f33",
+          "card": "7bd8afad-34b4-4d8c-8a17-d521989f7f57"
+        },
+        {
+          "id": "ccb58abd-e435-4b3c-a811-84213737fdeb",
+          "card": "d05c2a24-895f-4f2d-b854-8b5a03c81e73"
+        },
+        {
+          "id": "f3eb5281-7526-4774-93e6-e3f13b43eb6c",
+          "card": "95195b8f-5089-4dab-84d3-21c0556e8415"
+        },
+        {
+          "id": "9f2f3593-5ac5-4ad4-94fa-565f805a8906",
+          "card": "a4c0608e-7de7-42d5-a209-d2768e9b3db7"
+        },
+        {
+          "id": "cb6a25d3-0981-42d9-a899-fd171cb1ec98",
+          "card": "988c768a-a2cd-4d94-91da-91694d3d86c9"
+        },
+        {
+          "id": "1ad0cd92-449e-4f96-98ba-f1b091432481",
+          "card": "107b90cf-fe18-4564-adc6-4a880bd76699"
+        },
+        {
+          "id": "491686c9-73d0-4d77-a4e8-6ebe7ff5dcdc",
+          "card": "4bf5753e-1f29-4091-8c80-6e5628d6214d"
+        },
+        {
+          "id": "15a3a1f5-3a4b-415a-87cb-b388285661f9",
+          "card": "0e3d125a-32da-430e-975d-a82a86fdc050"
+        },
+        {
+          "id": "9ef970bc-f69d-451f-a42b-f7358d5044be",
+          "card": "9e935941-b042-47bb-a1c1-0c148b0ab2ac"
+        },
+        {
+          "id": "e5d85bee-c60f-40df-b69c-56ec565e4594",
+          "card": "90b7ab07-2a3d-40a9-bc7a-aef8a262890a"
+        },
+        {
+          "id": "e98cfd63-1d53-45fa-90d5-84b0e7c5441d",
+          "card": "e1835176-99c4-470a-acb1-1acb3dccdd5f"
+        },
+        {
+          "id": "3278e674-ee3c-46a0-8496-ad4f4d078224",
+          "card": "cf604010-e44d-4841-9212-38cf82221be3"
+        },
+        {
+          "id": "441049f2-294b-496f-81b0-fa01d7c99159",
+          "card": "89d8a33c-5190-481b-9567-9cf45aebd4c9"
+        },
+        {
+          "id": "b378a142-aac6-4453-a432-cf5a9b572258",
+          "card": "6ba4e9c0-b5c3-40ae-b7ea-a35039fa5976"
+        },
+        {
+          "id": "8528e27c-6885-4fb9-8e26-42370aa39fb6",
+          "card": "896bf688-edde-48bc-82da-45ccb2dadf72"
+        },
+        {
+          "id": "a8cefe34-fe63-4362-a212-9933be00f42d",
+          "card": "1376bb1b-682c-4299-88c5-558f4bc2bc07"
+        },
+        {
+          "id": "5d28cfd5-6aac-4146-8470-71b9d8f3a61c",
+          "card": "54fac208-039e-455a-8c09-569c0d92351d"
+        },
+        {
+          "id": "8e5c5d3a-14f5-4d91-8c05-daef045402ee",
+          "card": "8b652ad3-19a3-4ce6-b5f4-872d61172420"
+        },
+        {
+          "id": "ef98d045-e1aa-4148-80d4-6900decf8afb",
+          "card": "8d22d6e8-da97-4e58-b509-8cf9cddd6ba4"
+        },
+        {
+          "id": "bf23f3f2-be7d-4492-a6ce-2fc7501ae583",
+          "card": "22e75cbe-90d4-4287-a6c5-608cc5ae19b4"
+        },
+        {
+          "id": "e45df373-5c2c-431b-8aa4-d552c72b7d75",
+          "card": "104d7695-82b8-474a-891e-82692027d2be"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Dawn of the Psychics",
+      "id": 1243242
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "28b2e1b8-3c19-4b85-9ff5-448fd6abc996",
+  "text": {
+    "en": {
+      "name": "White Nightmare",
+      "effect": "Your WATER monsters with 3000 or more ATK can make up to 2 attacks on monsters during each Battle Phase. You can only use each of the following effects of \"White Nightmare\" once per turn. You can send any number of WATER monsters from your hand to the GY; WATER monsters you control gain 500 ATK for each monster sent to the GY this way for the rest of this turn. If this card is sent to the GY: You can Special Summon 1 WATER monster from your GY in Defense Position, and if you do, it is treated as a Tuner.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u767d\u306e\u60aa\u5922"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "continuous",
+  "passwords": [],
+  "images": [
+    {
+      "id": "e7c9d0b6-b1aa-405b-aad5-f0f74bf4ecf6",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465016.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465016.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "White Nightmare",
+        "id": 1242311
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465016,
+      "name": "white-nightmare-16092"
+    }
+  },
+  "series": [
+    "50889996-67fb-4d40-82a8-3ce3d5202694"
+  ]
+}

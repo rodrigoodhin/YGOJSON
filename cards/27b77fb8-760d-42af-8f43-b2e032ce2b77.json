@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "27b77fb8-760d-42af-8f43-b2e032ce2b77",
+  "text": {
+    "en": {
+      "name": "Wisprath Magistus",
+      "effect": "Target 1 \"Magistus\" or Spellcaster monster you control and 1 face-up monster your opponent controls; equip that opponent's face-up monster to your monster as an Equip Spell that gives it 500 ATK. During your Main Phase, if this card is in your GY: You can target 1 Fusion, Synchro, Xyz, or Link Monster in your GY; shuffle both it and this card into the Deck. You can only use 1 \"Wisprath Magistus\" effect per turn, and only once that turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u7d76\u706b\u306e\u7946\u5a01"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "quickplay",
+  "passwords": [],
+  "images": [
+    {
+      "id": "659e0a76-d7d5-4406-9800-0c4ea6a4fe2d",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100462005.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100462005.jpg"
+    }
+  ],
+  "sets": [
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Wisprath Magistus",
+        "id": 1239853
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100462005,
+      "name": "wisprath-magistus-16064"
+    }
+  },
+  "series": [
+    "240aca65-2a8b-48d4-9892-ecc341224c04"
+  ]
+}

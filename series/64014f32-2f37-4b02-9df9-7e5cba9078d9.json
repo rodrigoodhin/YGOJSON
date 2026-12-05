@@ -1,0 +1,18 @@
+{
+  "id": "64014f32-2f37-4b02-9df9-7e5cba9078d9",
+  "name": {
+    "en": "Death",
+    "ja": "\u6b7b"
+  },
+  "archetype": false,
+  "members": [
+    "7c9c4c15-a37b-4c71-a38f-9396ae88b7bb",
+    "d58b7b1d-ba86-4fb7-9bee-8b51d8145245"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Death (series)",
+      "id": 1202692
+    }
+  }
+}

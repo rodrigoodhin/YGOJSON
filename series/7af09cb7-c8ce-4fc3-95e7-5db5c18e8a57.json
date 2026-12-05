@@ -1,0 +1,23 @@
+{
+  "id": "7af09cb7-c8ce-4fc3-95e7-5db5c18e8a57",
+  "name": {
+    "en": "Ars Magna",
+    "fr": "Ars Magna",
+    "de": "Ars Magna",
+    "it": "Ars Magna",
+    "pt": "Ars Magna",
+    "es": "Ars Magna",
+    "ja": "\u30a2\u30eb\u30b9\uff1d\u30de\u30b0\u30ca",
+    "zh-CN": "\u5965\u827a"
+  },
+  "archetype": true,
+  "members": [
+    "2a3174ec-dd18-4a43-9ad8-fe9606ab029c"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Ars Magna",
+      "id": 1205368
+    }
+  }
+}

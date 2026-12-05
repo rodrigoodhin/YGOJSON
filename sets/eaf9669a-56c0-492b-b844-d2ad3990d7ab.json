@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "eaf9669a-56c0-492b-b844-d2ad3990d7ab",
+  "date": "2026-07-09",
+  "name": {
+    "en": "Infernal Labyrinth of No Escape"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/b/b2/Infernal_Labyrinth_of_No_Escape-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "eb917f2d-6de3-4996-b836-b2bf3811aed0",
+          "card": "d22766bb-23e0-41cd-93eb-bfde0b8307c2"
+        },
+        {
+          "id": "bb6561b7-f5db-4aa3-9604-a82d854f2200",
+          "card": "a97b917e-510e-49a0-af67-27d0c1afae54"
+        },
+        {
+          "id": "c25efaf7-9930-4529-806f-a63853597cb6",
+          "card": "5fbc36da-e1cc-44d6-8b2b-4b8ccf1eb1ba"
+        },
+        {
+          "id": "0d5c3701-d679-4bb7-a00e-a54651da4e37",
+          "card": "041a092a-c53f-43d7-abfb-2022d81e5c73"
+        },
+        {
+          "id": "fd742b5d-3e88-4929-971e-092adcb9d5d3",
+          "card": "eb2b28cb-94e0-4c8a-b3cd-922af7f17b39"
+        },
+        {
+          "id": "f27d69bb-5400-4673-a024-83cf78e5f22e",
+          "card": "02fb38c0-b3ab-4702-bab8-bbaa9ff44e86"
+        },
+        {
+          "id": "218e7dc4-0f98-48b1-a334-c310f141bf43",
+          "card": "5e91bd56-6996-442a-a605-3b8bee5828ab"
+        },
+        {
+          "id": "a10ef2a5-5abd-417e-af75-0b63b5e896f5",
+          "card": "cb0eb60e-7ae6-4ea5-9a94-c96f8bb70602"
+        },
+        {
+          "id": "2fd61a52-3cdc-4f69-a162-884e1a2430e0",
+          "card": "46165b1a-399a-4a3d-93b4-d7662344cbd7"
+        },
+        {
+          "id": "df83c854-88a6-4b51-95b7-06c6a6ad3236",
+          "card": "aa445b44-8a82-4a47-9704-cca4889d57ff"
+        },
+        {
+          "id": "1814302c-453f-4757-b789-e64e645d913d",
+          "card": "adfa41a7-9c7e-404d-967e-67d2bdeb1739"
+        },
+        {
+          "id": "24c5678f-534c-4377-9325-7122fc6be0d0",
+          "card": "9aeb6aec-4499-46f9-a709-f075d2ffc7bc"
+        },
+        {
+          "id": "469db46f-9700-4487-bc60-ac144bd53b33",
+          "card": "1c49e6f9-8759-4afb-a834-be5f3ec48188"
+        },
+        {
+          "id": "c3bbce00-d61b-4522-b2b4-114c93c17137",
+          "card": "8c2284db-ce82-4bbe-93d4-8f8a53f4de9a"
+        },
+        {
+          "id": "5b86acde-21bc-4123-ac38-7553153d3114",
+          "card": "62d01afd-b2c3-4071-aad1-181abfc885b2"
+        },
+        {
+          "id": "6b6d31c0-49cf-4815-a926-3b477e0e99d1",
+          "card": "bb21ec70-bf02-4950-8557-7b0c1eee745d"
+        },
+        {
+          "id": "fddbf13e-5426-4bb4-b4e1-37129acdac62",
+          "card": "f442ddda-fa22-458c-b433-2aab989be741"
+        },
+        {
+          "id": "2d874568-f624-432d-8287-e607a1d42791",
+          "card": "c0196010-00bf-4afa-a8f0-bc7016fcfa27"
+        },
+        {
+          "id": "34ef1fca-4f64-4d57-99f4-13bfac9d90aa",
+          "card": "7c6bae08-a8b7-4631-99cd-bd909d0655c9"
+        },
+        {
+          "id": "97b5c021-48fd-4dc5-b38d-7d920476d833",
+          "card": "31ef3933-e8fc-4e95-9901-a888fa236fea"
+        },
+        {
+          "id": "c72ad6c8-05e2-4a02-92ee-df211ec1ce35",
+          "card": "5a11d7d5-5846-41b4-a523-c92a9d53de7b"
+        },
+        {
+          "id": "4cc86465-73cd-4c62-b9d5-d432ab8473a4",
+          "card": "dc96001e-2dd0-458d-9bf9-5f9f1838f711"
+        },
+        {
+          "id": "8579be9c-cdd6-47ea-8da9-3fd50481b661",
+          "card": "7632f022-0c47-43a4-85a1-6349f30d6916"
+        },
+        {
+          "id": "5234fc11-573c-4746-8f86-b5118825ef8f",
+          "card": "1370ffdd-c455-4de7-a226-2dfb9cdeec67"
+        },
+        {
+          "id": "1502c0be-2fac-4ca7-85af-e8a37d6bcc16",
+          "card": "17c72559-d74e-425d-9eb8-6bb36f5728dc"
+        },
+        {
+          "id": "dfd41f73-9984-4b41-9900-321ec10fdf0b",
+          "card": "873193f6-359b-40b6-b1ef-38a59036ad3a"
+        },
+        {
+          "id": "aa7122ff-5d4f-4898-bdcc-31cb31f43fc0",
+          "card": "925ea907-9c6d-4c56-852b-bfca0b8be521"
+        },
+        {
+          "id": "66d5834d-4ef6-47de-ac82-97f3176066bf",
+          "card": "387edee7-1406-44be-9505-4abe9afb4fec"
+        },
+        {
+          "id": "4d5fb802-98fc-49c8-860d-e528cf02ce74",
+          "card": "996085eb-c90c-4efa-a8a6-48120fb25ef2"
+        },
+        {
+          "id": "4f5f4305-af94-45da-8f1d-307b2c3b64d0",
+          "card": "a84874af-24bb-44f8-bb1f-6b4c55024e4e"
+        },
+        {
+          "id": "21991cad-07ae-4bd7-9727-0ca04c5788f9",
+          "card": "df4f7347-9dac-4cc0-9219-26be0278222c"
+        },
+        {
+          "id": "c1c9e235-98d1-42e5-94b3-00836ee603de",
+          "card": "1ad5cd20-c84e-433d-abc2-761642b3c554"
+        },
+        {
+          "id": "d0b911e7-f98e-4707-99d3-c2a03f453542",
+          "card": "e0eaea66-626b-4d4f-b227-b5712b9ec353"
+        },
+        {
+          "id": "194af9b1-1e08-4b88-8748-652ab7dfd194",
+          "card": "3fbad640-493f-4531-ba94-323d99f8bbcb"
+        },
+        {
+          "id": "c292e612-d547-4172-b4b5-d0ebc85e48b6",
+          "card": "efcd2720-2c46-45c2-afa0-53fa1478006d"
+        },
+        {
+          "id": "cbd010a5-2998-403b-94ea-7f4f167ad58b",
+          "card": "aef606b9-abda-4fa1-9822-0212df93c735"
+        },
+        {
+          "id": "26fe3b7b-6643-4154-bf6e-626fcf0eb5f0",
+          "card": "4afb2081-192f-49d8-bb4f-eaf890a2e3f4"
+        },
+        {
+          "id": "a6726969-44fc-4304-b3f1-6e6decbad989",
+          "card": "fc68d10d-db15-4f33-8496-100af3aca91a"
+        },
+        {
+          "id": "489515ff-cf43-443c-8acb-0574bb2154f8",
+          "card": "d9efe115-e081-42aa-ac89-ea923e803a51"
+        },
+        {
+          "id": "db9a6142-6d28-41e6-a3dd-5c709593128a",
+          "card": "2f667014-a0d3-4d39-94bb-8cd557e07899"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Infernal Labyrinth of No Escape",
+      "id": 1205468
+    }
+  }
+}

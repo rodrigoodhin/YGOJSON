@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "05a29284-7d1f-4f9e-b9c9-9211df85b380",
+  "text": {
+    "en": {
+      "name": "The Three Skyblaster Musketeers of Summoning God",
+      "official": false
+    },
+    "ja": {
+      "name": "\u795e\u3092\u547c\u3076\u4e09\u9283\u58eb"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "classifications": [
+    "effect"
+  ],
+  "level": 5,
+  "passwords": [],
+  "images": [
+    {
+      "id": "d9165ddb-1961-4a77-bfc4-00a8099e9663",
+      "card": "https://img.yugipedia.com/e/e9/TheThreeSkyblasterMusketeersofSummoningGod-VJMP-JP-OP.png"
+    }
+  ],
+  "sets": [
+    "548762df-0ba3-4faf-b3a8-454c08333ffe"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "The Three Skyblaster Musketeers of Summoning God",
+        "id": 1242546
+      }
+    ]
+  },
+  "series": []
+}

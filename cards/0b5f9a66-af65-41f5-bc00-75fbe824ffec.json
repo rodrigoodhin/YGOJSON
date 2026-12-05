@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "0b5f9a66-af65-41f5-bc00-75fbe824ffec",
+  "text": {
+    "en": {
+      "name": "Endymion, the Lord of Magistus",
+      "effect": "Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand or Extra Deck) by banishing 1 face-up Spell you control. You can only Special Summon \"Endymion, the Lord of Magistus\" once per turn this way. Cannot be destroyed by battle or card effects while equipped with an Equip Card. At the end of the Damage Step, if this card attacked: You can banish 1 face-up Spell you control, or remove 3 Spell Counters from your field; this card gains 500 ATK, also it can attack again in a row.",
+      "pendulumEffect": "Each time a Spell Card is activated, place 1 Spell Counter on this card when it resolves. During your Main Phase: You can destroy this card, and if you do, add 1 \"Magistus\" or \"Endymion\" monster from your Deck to your hand, except a Level 7 monster. You can only use this effect of \"Endymion, the Lord of Magistus\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u8056\u9b54\u306e\u8ce2\u738b\u30a8\u30f3\u30c7\u30a3\u30df\u30aa\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "monsterCardTypes": [
+    "pendulum"
+  ],
+  "type": "spellcaster",
+  "classifications": [
+    "effect",
+    "pendulum"
+  ],
+  "level": 7,
+  "atk": 2700,
+  "def": 1700,
+  "scale": 9,
+  "passwords": [],
+  "images": [
+    {
+      "id": "dca07fad-710a-41d6-a7c7-5439dac233de",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100462003.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100462003.jpg"
+    }
+  ],
+  "sets": [
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Endymion, the Lord of Magistus",
+        "id": 1239859
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100462003,
+      "name": "endymion-the-lord-of-magistus-16066"
+    }
+  },
+  "series": [
+    "240aca65-2a8b-48d4-9892-ecc341224c04"
+  ]
+}

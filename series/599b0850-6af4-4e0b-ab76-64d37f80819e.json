@@ -1,0 +1,17 @@
+{
+  "id": "599b0850-6af4-4e0b-ab76-64d37f80819e",
+  "name": {
+    "en": "Void Sea",
+    "ja": "\u865a\u7a7a\u6d77"
+  },
+  "archetype": false,
+  "members": [
+    "9e1ce952-20c4-416f-a6be-982f980c3bf0"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Void Sea",
+      "id": 1233773
+    }
+  }
+}

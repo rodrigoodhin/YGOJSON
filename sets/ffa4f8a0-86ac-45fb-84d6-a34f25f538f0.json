@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "ffa4f8a0-86ac-45fb-84d6-a34f25f538f0",
+  "date": "2026-10-06",
+  "name": {
+    "en": "Creation Patron Divine Art Campus"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/9/9c/Creation_Patron_Divine_Art_Campus-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "7fcc60bd-d37d-4440-8820-e27f4c2d9d8e",
+          "card": "65d23cfe-650b-436e-bfd2-adf068da3e01"
+        },
+        {
+          "id": "e8f04773-2e81-4977-87f8-3c3995fae467",
+          "card": "55653342-f0b2-4c45-bd96-f5ff30646074"
+        },
+        {
+          "id": "44ae3417-5e82-44d5-9e04-de0e394a9f47",
+          "card": "b6e88ea6-be16-43d7-a4c8-7c5d056853d5"
+        },
+        {
+          "id": "e353ec4c-c6a4-49a2-b68d-b9a236a2c631",
+          "card": "eab751f9-c908-4492-87a5-6f7ff5ecfcba"
+        },
+        {
+          "id": "37153a96-f09c-459b-b95a-b96bc0f2d4b4",
+          "card": "ce21028d-0cbf-49a4-b62b-7e10a30ae8d3"
+        },
+        {
+          "id": "00432e78-aacd-46c2-9514-e284c9005fa8",
+          "card": "6c3149ec-62b6-4b03-8c41-0dd5879cb4d4"
+        },
+        {
+          "id": "f1c8c66d-cb9b-4a41-a6c5-ed595daaf96f",
+          "card": "6cb3516a-2c97-44b9-b09e-858417c86ccc"
+        },
+        {
+          "id": "fcfbca51-6d94-4b38-bd3a-e639355a8c5b",
+          "card": "f6c3f101-d862-4f12-add1-a3e3cf9ff1e6"
+        },
+        {
+          "id": "0ffd1ab7-6904-4c7a-8703-553f1359838d",
+          "card": "34c52bbf-b3e2-4b08-9796-2e3b22491adb"
+        },
+        {
+          "id": "625af6d4-245b-49bf-b43b-3146576b2907",
+          "card": "856c6e32-2fca-4b70-abca-9c113635f22a"
+        },
+        {
+          "id": "67039147-f18a-411a-bf4e-33b500d22f77",
+          "card": "cf22f349-1d4e-41a7-a9c6-45d2a61cb01e"
+        },
+        {
+          "id": "8f111061-3603-48a5-8e05-96a9397ffbb3",
+          "card": "f81acaf2-7099-4beb-8620-38a2bf969394"
+        },
+        {
+          "id": "20f8e1d1-801f-47de-ba9c-c83b5429f29a",
+          "card": "4223345b-3c0b-4f5e-84f5-4473f34baf0e"
+        },
+        {
+          "id": "cdbec404-c522-4fa8-abff-bef41a82d66e",
+          "card": "c7b3d7c6-d39f-41d4-a756-412ebaec103f"
+        },
+        {
+          "id": "f932403e-7687-4418-b0ff-c2df8282ce2a",
+          "card": "f662c91e-c6dd-41b1-b271-92f526a69ecf"
+        },
+        {
+          "id": "c59d6c3d-4745-4da1-995d-17427180ff09",
+          "card": "e208eb1b-7f85-4b08-92a3-a99d04982cf1"
+        },
+        {
+          "id": "908bacca-4449-4a53-aec0-bffcdfffa025",
+          "card": "af00c397-8eb2-4afe-8a2e-0bd4483c9b87"
+        },
+        {
+          "id": "0b869392-6688-40b8-a4a0-81bd3ce59ef5",
+          "card": "2b1e96b2-a0fe-4238-b1be-9c1fd048eca2"
+        },
+        {
+          "id": "340ec313-f83c-456f-b69b-31ca6b3e7b32",
+          "card": "a94de82e-2792-4817-b047-f0c28e28ce83"
+        },
+        {
+          "id": "5e591206-eb97-41a9-b24a-71ae0bc150c6",
+          "card": "1fa9cf6b-8202-41b3-8ce0-5a0ef5455846"
+        },
+        {
+          "id": "b571dd4f-d17c-4e36-9cd6-5360b48ea18b",
+          "card": "40a27c9f-594e-4e9e-a15a-219d3cab04b3"
+        },
+        {
+          "id": "cae9a2d8-1613-4be0-89d4-8748d9cb0698",
+          "card": "cc89a9aa-a1b1-4fd3-8f94-db2e036a78c5"
+        },
+        {
+          "id": "016fe7a8-8ec4-4971-9cde-6267cf16bc9c",
+          "card": "d07f2c76-e62e-40d0-8dd9-f8a1a5584b51"
+        },
+        {
+          "id": "3dc209f2-b721-4280-93b2-e4b6803833a9",
+          "card": "fe403553-2ecc-4b3a-b1e9-0ed5fc90619b"
+        },
+        {
+          "id": "d155284e-45ec-45d6-a98a-0dd3fd3b1981",
+          "card": "20ed70fe-dd89-4fda-867e-4c96bc692ac9"
+        },
+        {
+          "id": "5676dafd-01e7-41b9-9f97-0f8caf3cfe32",
+          "card": "6e2e39c1-e5b2-4070-aff4-ee935a14a83e"
+        },
+        {
+          "id": "ec948b99-64ef-451c-867d-1c185d6e66f7",
+          "card": "e9d70011-a3b2-49ab-9a6a-d1ff9147d818"
+        },
+        {
+          "id": "79655016-b67a-414a-9b35-9fed874bbd78",
+          "card": "6ed4b942-e260-49d9-9bd0-21b6853de721"
+        },
+        {
+          "id": "be6e52aa-d08f-43bc-9723-491de88a844d",
+          "card": "535bc1ea-2d8a-47d9-a678-5995133ce28e"
+        },
+        {
+          "id": "3c1910d5-39c2-4351-b8d2-963fef60d44f",
+          "card": "c633c433-f113-4fd8-a070-68596aa9dabf"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Creation Patron Divine Art Campus",
+      "id": 1232215
+    }
+  }
+}

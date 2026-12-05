@@ -1,0 +1,22 @@
+{
+  "id": "3e1ca287-b4e7-4021-ac95-541c49ef3411",
+  "name": {
+    "en": "Medius",
+    "fr": "Medius",
+    "de": "Medius",
+    "it": "Medius",
+    "pt": "Medius",
+    "es": "Medius",
+    "ja": "\u30e1\u30c7\u30a3\u30a6\u30b9",
+    "ko": "\uba54\ub514\uc6b0\uc2a4",
+    "zh-CN": "\u58a8\u8fea\u4e4c\u65af"
+  },
+  "archetype": true,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Medius",
+      "id": 1205369
+    }
+  }
+}

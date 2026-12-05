@@ -1,0 +1,89 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "55356535-cb3b-4b4d-b408-3dea07d7844e",
+  "name": {
+    "en": "Yu-Gi-Oh! Championship Series Japan 2025 prize cards",
+    "ja": "\uff39\uff23\uff33\uff2a \uff34\uff2f\uff2b\uff39\uff2f \uff12\uff10\uff12\uff15 \u666f\u54c1\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "25YC-JP",
+      "date": "2025-04-12",
+      "image": "https://img.yugipedia.com/a/a3/YCSJ-LogoJP.png",
+      "cardImages": {
+        "unlimited": {
+          "f376f4cc-c6b0-45aa-b388-8b78abff57d3": "https://img.yugipedia.com/e/e6/AnotherverseStratios-25YC-JP-SR.png",
+          "954789d8-65bf-4e0e-8da1-424bb97cbd26": "https://img.yugipedia.com/1/11/EffectVeiler-25YC-JP-UR.png",
+          "86872f78-59a3-4b59-9514-750035c8380c": "https://img.yugipedia.com/1/13/YuGiOhCHAMPIONSHIPSERIESJAPAN-25YJ-JP-SPR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "f376f4cc-c6b0-45aa-b388-8b78abff57d3": {
+            "image": "https://img.yugipedia.com/e/e6/AnotherverseStratios-25YC-JP-SR.png"
+          },
+          "86872f78-59a3-4b59-9514-750035c8380c": {
+            "image": "https://img.yugipedia.com/1/13/YuGiOhCHAMPIONSHIPSERIESJAPAN-25YJ-JP-SPR.png"
+          },
+          "954789d8-65bf-4e0e-8da1-424bb97cbd26": {
+            "image": "https://img.yugipedia.com/1/11/EffectVeiler-25YC-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/a/a3/YCSJ-LogoJP.png",
+      "cards": [
+        {
+          "id": "f376f4cc-c6b0-45aa-b388-8b78abff57d3",
+          "card": "1624f791-c534-4569-9879-8a875b0f3df0",
+          "suffix": "001",
+          "rarity": "super"
+        },
+        {
+          "id": "3e20a110-fbf8-4331-85fb-418960ac78ee",
+          "card": "1624f791-c534-4569-9879-8a875b0f3df0",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "954789d8-65bf-4e0e-8da1-424bb97cbd26",
+          "card": "6c8c49a6-f514-4b0f-844b-ffc3832f1481",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "86872f78-59a3-4b59-9514-750035c8380c",
+          "card": "a2a08169-e25e-4a60-89a2-28a573683b08",
+          "rarity": "superparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Championship Series Japan 2025 prize cards",
+      "id": 1117804
+    }
+  }
+}

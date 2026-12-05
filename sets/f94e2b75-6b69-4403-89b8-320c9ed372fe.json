@@ -1,0 +1,333 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "f94e2b75-6b69-4403-89b8-320c9ed372fe",
+  "name": {
+    "en": "Creation Pack 14"
+  },
+  "locales": {
+    "ae": {
+      "language": "ae",
+      "prefix": "CR14-AE",
+      "date": "2026-12-26",
+      "image": "https://img.yugipedia.com/e/e5/CR14-BoosterAE.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "ae"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/e/e5/CR14-BoosterAE.png",
+      "cards": [
+        {
+          "id": "11502904-3aeb-4b41-bf0d-ba8e25f55f8a",
+          "card": "ad383632-4a89-4bb4-a982-5030eafb560a",
+          "suffix": "001",
+          "rarity": "ultimate"
+        },
+        {
+          "id": "a08bebd4-1957-48a2-acff-0ed61d9ede98",
+          "card": "3cf961c0-f21b-4c8a-a2c6-89063ca3d2e8",
+          "suffix": "002",
+          "rarity": "ultimate"
+        },
+        {
+          "id": "81f2de04-7346-43d5-a8e7-6b68420c14b4",
+          "card": "5fbc36da-e1cc-44d6-8b2b-4b8ccf1eb1ba",
+          "suffix": "003",
+          "rarity": "ultimate"
+        },
+        {
+          "id": "4b571ef2-9726-4c57-be2c-f9f4974f0ed9",
+          "card": "7fc8d6af-ecd7-4451-917f-dee9ef3388a0",
+          "suffix": "004",
+          "rarity": "super"
+        },
+        {
+          "id": "5dcb0a55-c453-44f9-87ab-e067485205d0",
+          "card": "fe4e0fde-f224-49c5-8e87-24391a1d72ae",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "969d189c-dfd5-4b7c-8242-f8948fd7322f",
+          "card": "9d6f063b-e099-405d-af3d-646ad189d089",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "8f8539bf-8d3d-41ce-bca0-b56f4820a76a",
+          "card": "e3bf962c-5407-4c3c-a4aa-dafb97cdf3b7",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "c57eb696-bc30-4428-8fa1-98de674d37f3",
+          "card": "666b05bf-a868-431c-ae74-8ee0fac9a8e5",
+          "suffix": "008",
+          "rarity": "ultimate"
+        },
+        {
+          "id": "ee6a3bfc-4c00-4569-8518-6641f1d27b66",
+          "card": "9e7e4807-46e1-405c-b3e7-5fd8ec4ab626",
+          "suffix": "009",
+          "rarity": "common"
+        },
+        {
+          "id": "4cd563a4-582e-4378-909d-76282086f0d2",
+          "card": "2171eac9-9c2f-4626-ac10-ecb6a12640d9",
+          "suffix": "010",
+          "rarity": "common"
+        },
+        {
+          "id": "dbb4e94d-8c64-44d1-b699-e2d8532c676e",
+          "card": "0b4ed19b-34d3-4b84-97df-20b70d169446",
+          "suffix": "011",
+          "rarity": "common"
+        },
+        {
+          "id": "aaee8975-3328-475d-96f2-38ee38707d4a",
+          "card": "a51281c7-69de-44d9-b827-12ca8e4761e9",
+          "suffix": "012",
+          "rarity": "common"
+        },
+        {
+          "id": "84858b29-5156-46e2-9eb6-9daf3f97996b",
+          "card": "15cde336-5e44-4a45-8f8e-c4747300dd3a",
+          "suffix": "013",
+          "rarity": "common"
+        },
+        {
+          "id": "a6632bdb-ffc2-4335-92ca-e75d1dff5f40",
+          "card": "a1b70905-d410-46d5-8e43-313a27527ba6",
+          "suffix": "014",
+          "rarity": "common"
+        },
+        {
+          "id": "371777ab-b956-4157-baeb-fb30d93456a1",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "015",
+          "rarity": "common"
+        },
+        {
+          "id": "a5c42ce6-7ac5-4d2f-87d0-3f2f0400500e",
+          "card": "4872fccd-df8e-405d-a488-bdafb50dc64a",
+          "suffix": "016",
+          "rarity": "super"
+        },
+        {
+          "id": "c8b93949-49dd-470a-b773-4f78220771f5",
+          "card": "615a62ae-89d8-401c-9beb-c610cf120165",
+          "suffix": "017",
+          "rarity": "common"
+        },
+        {
+          "id": "7a0ff264-b5c0-4ee3-8d8e-ddd0c29a567b",
+          "card": "87436098-c794-4120-9473-533ccd834a78",
+          "suffix": "018",
+          "rarity": "super"
+        },
+        {
+          "id": "dc985a86-17db-4dbe-ac52-088949f67e9a",
+          "card": "42ed7d70-976f-42e7-9495-462999a989c8",
+          "suffix": "019",
+          "rarity": "super"
+        },
+        {
+          "id": "1e80b642-d2af-45f5-941b-c09976fcb04e",
+          "card": "a5cf0373-fe09-4a96-9807-22586ffe5029",
+          "suffix": "020",
+          "rarity": "common"
+        },
+        {
+          "id": "eb945076-8742-43e8-ba80-399215181988",
+          "card": "baa3b453-aee0-4ff9-bfc0-8d094855277d",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "ce33ebd3-7584-42a7-a174-70668e714a2f",
+          "card": "c6bc0466-0e09-40f8-8e9a-5c73aca48bde",
+          "suffix": "022",
+          "rarity": "common"
+        },
+        {
+          "id": "4d74dd74-48aa-4395-a095-d29b5fd6c748",
+          "card": "fb312687-a82d-47fd-a5a2-e8ea77059cc2",
+          "suffix": "023",
+          "rarity": "common"
+        },
+        {
+          "id": "944558c5-cdfa-4901-8fa6-47e5758ab7e6",
+          "card": "e55fd4b3-5265-4dd4-be49-77442b2fa951",
+          "suffix": "024",
+          "rarity": "super"
+        },
+        {
+          "id": "cc0ef1dc-4fb5-4f99-8678-aec52a23d6ae",
+          "card": "ee6cd490-1bc1-481d-aa7d-b3275b8b2d66",
+          "suffix": "025",
+          "rarity": "super"
+        },
+        {
+          "id": "2a40b15f-fca6-4411-960f-2d64efd5d5af",
+          "card": "c1c7e955-0aa7-46dd-9a71-c83308cb01fb",
+          "suffix": "026",
+          "rarity": "ultra"
+        },
+        {
+          "id": "180cf403-7b63-4bfc-9bc5-fed0e4bf2863",
+          "card": "3fbad640-493f-4531-ba94-323d99f8bbcb",
+          "suffix": "027",
+          "rarity": "common"
+        },
+        {
+          "id": "c4888847-12ec-4483-9e17-04d9d044d25a",
+          "card": "486efdc8-dfe3-4393-a7c5-8a2011c77891",
+          "suffix": "028",
+          "rarity": "super"
+        },
+        {
+          "id": "ddb29d45-0927-42ca-a92c-7a6d27f266be",
+          "card": "8bb9c71e-1109-45f7-ad31-73099a288392",
+          "suffix": "029",
+          "rarity": "common"
+        },
+        {
+          "id": "bdc84fff-6433-4acf-8cc9-fa68e532b48b",
+          "card": "2ebcde8c-bc7e-4e24-9139-f40e61f1100f",
+          "suffix": "030",
+          "rarity": "common"
+        },
+        {
+          "id": "8ee1dc92-8675-44f3-a390-38742ef0548b",
+          "card": "0fc9226a-de02-4b11-a92f-1e300ec86c08",
+          "suffix": "031",
+          "rarity": "super"
+        },
+        {
+          "id": "07ea8775-f53b-4cab-a933-a4b3328b58fb",
+          "card": "c039e56f-9a89-4f5a-a43f-e4109265978c",
+          "suffix": "032",
+          "rarity": "super"
+        },
+        {
+          "id": "1e72455e-5d8d-479f-b591-a90c19b9c931",
+          "card": "5917c25a-b480-4950-b9db-12c83e20305f",
+          "suffix": "033",
+          "rarity": "common"
+        },
+        {
+          "id": "f82e053c-1a7b-4d55-ba65-87ea03fa3a3c",
+          "card": "1d000ccf-b1ca-428a-8ad5-9c5511495ce8",
+          "suffix": "034",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4bfa64bf-c99a-4ceb-ba0e-363ba3ed3e1f",
+          "card": "2ad54782-0b6f-466a-bed5-5f1c08b8b368",
+          "suffix": "035",
+          "rarity": "super"
+        },
+        {
+          "id": "35a0ee52-3538-4f47-b963-52a49cd7a33a",
+          "card": "5f9bb5fb-5bc1-452c-a976-03cb4dfaedbf",
+          "suffix": "036",
+          "rarity": "super"
+        },
+        {
+          "id": "bd1ed946-e3e9-49b0-85e3-896b48f3d1ed",
+          "card": "0e51fe55-dc02-425c-b160-9f695e4c5575",
+          "suffix": "037",
+          "rarity": "common"
+        },
+        {
+          "id": "cfd9aa0b-869d-433e-b6c8-47e3fb61b01e",
+          "card": "6e60c29f-ca95-4555-bd0b-f20c3294ea17",
+          "suffix": "038",
+          "rarity": "ultimate"
+        },
+        {
+          "id": "c01e73bb-e1fa-4fc1-9878-6c088822e900",
+          "card": "aebc29a8-65ca-4708-8a68-e316eafd94a8",
+          "suffix": "039",
+          "rarity": "super"
+        },
+        {
+          "id": "8129ec8e-03d4-421d-844a-fa777302fd54",
+          "card": "b05992b3-b70c-4f09-a71c-303706aa0223",
+          "suffix": "040",
+          "rarity": "ultra"
+        },
+        {
+          "id": "83c9477f-c69c-4b04-a62a-90c6e162f39d",
+          "card": "407bc40d-a4d5-482a-9f40-de9df011c0db",
+          "suffix": "041",
+          "rarity": "ultra"
+        },
+        {
+          "id": "549f1528-2a97-4217-a745-b77b0447aa67",
+          "card": "8f6d5f4d-feb9-41ee-83bb-c9a3d8ff4c2e",
+          "suffix": "042",
+          "rarity": "common"
+        },
+        {
+          "id": "76a43845-e001-43b4-a1af-d99aad4cbe49",
+          "card": "c21aff75-0002-4127-92b0-307a0b317dfb",
+          "suffix": "043",
+          "rarity": "ultimate"
+        },
+        {
+          "id": "ad1b00bc-75fd-459b-995f-e01f10377dae",
+          "card": "d992793e-18bd-4e54-aacd-6681f098509c",
+          "suffix": "044",
+          "rarity": "common"
+        },
+        {
+          "id": "0d2f209a-f54b-493c-a6f9-9d22532a86c0",
+          "card": "60aa0453-a858-4153-b6dc-7582830b3729",
+          "suffix": "045",
+          "rarity": "common"
+        },
+        {
+          "id": "5124814d-72ec-4da8-9f73-2df9b0f342c1",
+          "card": "b882a1e5-5060-41fc-98ec-e2260a240f84",
+          "suffix": "046",
+          "rarity": "common"
+        },
+        {
+          "id": "578b75cc-a4a4-42b4-b890-7f986e40613b",
+          "card": "8c1a562b-46b8-4a37-bc8a-5a0a7859cfd9",
+          "suffix": "047",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Creation Pack 14",
+      "id": 1228136
+    }
+  }
+}

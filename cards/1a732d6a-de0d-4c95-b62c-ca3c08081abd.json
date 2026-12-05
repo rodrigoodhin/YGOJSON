@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "1a732d6a-de0d-4c95-b62c-ca3c08081abd",
+  "text": {
+    "en": {
+      "name": "Infernity Spear Bearer",
+      "effect": "Gains 800 ATK while you have no cards in your hand. You can only use each of the following effects of \"Infernity Spear Bearer\" once per turn. If this card is Normal Summoned: You can Special Summon 1 \"Infernity\" monster with 0 ATK from your Deck, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can banish this card and 1 other \"Infernity\" card from your GY; send 1 \"Void\" Spell/Trap from your Deck to the GY.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a4\u30f3\u30d5\u30a7\u30eb\u30cb\u30c6\u30a3\u30fb\u30b9\u30d4\u30a2\u30d9\u30a2\u30e9\u30fc"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 3,
+  "atk": 1100,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "7bb4baae-a94d-4c59-b929-6596760f657c",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465008.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465008.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Infernity Spear Bearer",
+        "id": 1242304
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465008,
+      "name": "infernity-spear-bearer-16100"
+    }
+  },
+  "series": []
+}

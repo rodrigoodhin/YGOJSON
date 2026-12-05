@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "2271f621-390f-48ec-acd6-2d38b01eed53",
+  "text": {
+    "en": {
+      "name": "Magistus Witchcrafter Aruru",
+      "effect": "If this card is in your hand and a \"Magistus\" monster is on the field: You can Special Summon this card. You can target 1 face-up monster your opponent controls; negate its effects until the end of this turn. If this card is sent to the GY: You can banish it, then target 1 \"Magistus\" or \"Witchcrafter\" monster in your GY; Special Summon it. You can only use each effect of \"Magistus Witchcrafter Aruru\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u7d50\u6676\u306e\u9b54\u5973\u795e\u30a2\u30eb\u30eb"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "spellcaster",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 2800,
+  "def": 1000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "c301971e-db4f-44b8-9ffb-a9789ff9e4a5",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100462004.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100462004.jpg"
+    }
+  ],
+  "sets": [
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035",
+    "46f9cbc9-5740-4a5d-8d33-0d26f7c9d035"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Magistus Witchcrafter Aruru",
+        "id": 1233929
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100462004,
+      "name": "magistus-witchcrafter-aruru-16017"
+    }
+  },
+  "series": [
+    "8076c9b6-00bf-4fba-80df-95b5bc715f18"
+  ]
+}

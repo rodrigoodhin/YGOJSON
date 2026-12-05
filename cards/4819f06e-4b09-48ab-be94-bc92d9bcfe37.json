@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "4819f06e-4b09-48ab-be94-bc92d9bcfe37",
+  "text": {
+    "en": {
+      "name": "High Speed Aria",
+      "effect": "Activate 1 of these effects, then send 1 card from your hand to the GY;\n\u25cf Target 1 monster in either GY; Special Summon it to your field.\n\u25cf Fusion Summon 1 Fusion Monster from your Extra Deck, using monsters from your hand or field.\n\u25cf Ritual Summon 1 Ritual Monster from your hand, by Tributing monsters from your hand or field whose total Levels equal or exceed its Level.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u9ad8\u901f\u8a60\u5531"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "9c009151-c306-4089-92dd-8224a55494b0",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100463009.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100463009.jpg"
+    }
+  ],
+  "sets": [
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "High Speed Aria",
+        "id": 1242648
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100463009,
+      "name": "high-speed-aria-16110"
+    }
+  },
+  "series": []
+}
