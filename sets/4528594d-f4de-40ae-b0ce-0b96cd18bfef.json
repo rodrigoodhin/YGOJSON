@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "4528594d-f4de-40ae-b0ce-0b96cd18bfef",
+  "name": {
+    "en": "The Valuable Book EX 7 promotional cards",
+    "ja": "\u516c\u5f0f\u30ab\u30fc\u30c9\u30ab\u30bf\u30ed\u30b0 \u30b6\u30fb\u30f4\u30a1\u30ea\u30e5\u30a2\u30d6\u30eb\u30fb\u30d6\u30c3\u30af\uff25\uff38\uff17 \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "VX07-JP",
+      "date": "2027-03-26",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "09909b2c-0398-4d1e-a0d5-1ebad2ded70d",
+          "card": "05f99724-47fe-46da-9d2c-9090cb206fdf",
+          "suffix": "00?",
+          "rarity": "ultra"
+        },
+        {
+          "id": "aa638e7b-5786-4f7b-a6e8-ff9e7b042141",
+          "card": "47385ecd-6937-4ce7-ad7f-506433b21fe5",
+          "suffix": "00?",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Valuable Book EX 7 promotional cards",
+      "id": 1246676
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "e62a9426-736e-4261-9ca7-fbdadf3e6068",
+  "name": {
+    "en": "Yu-Gi-Oh! World Championship 2026 participation cards",
+    "ja": "\uff39\uff55\uff0d\uff27\uff49\uff0d\uff2f\uff48\uff01 \uff37\uff2f\uff32\uff2c\uff24 \uff23\uff28\uff21\uff2d\uff30\uff29\uff2f\uff2e\uff33\uff28\uff29\uff30 \uff12\uff10\uff12\uff16 \u53c2\u52a0\u8cde"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "2026-JPTK",
+      "date": "2026-08-28",
+      "image": "https://img.yugipedia.com/a/a8/2026-LogoEN.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/a/a8/2026-LogoEN.png",
+      "cards": [
+        {
+          "id": "1b759964-8fc5-47e9-9efa-e97d8c7d88fc",
+          "card": "584cfcaa-8980-4052-9f4f-5346959d3751",
+          "suffix": "N",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b2f3d071-02c4-41b3-8ed4-65401c7ab1ba",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "1",
+          "rarity": "common"
+        },
+        {
+          "id": "32ea2839-4e3f-47a5-8279-a2a3312321b1",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "2",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! World Championship 2026 participation cards",
+      "id": 1217770
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "912a8a68-9bb8-4602-8b64-507917f23686",
+  "text": {
+    "en": {
+      "name": "Infernity Destroyer ZERO",
+      "effect": "(This card is always treated as a \"Satisfaction\" card.)\nDuring the Main Phase (Quick Effect): You can discard any number of cards, including this card; inflict 200 damage to your opponent for each card discarded, then if you have 4 or more \"Satisfaction\" cards in your GY, you can destroy 1 monster on the field. If you have no cards in your hand: You can Special Summon this card from your GY as a Tuner, and if you do, take 1600 damage. You can only use each effect of \"Infernity Destroyer ZERO\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a4\u30f3\u30d5\u30a7\u30eb\u30cb\u30c6\u30a3\u30fb\u30c7\u30b9\u30c8\u30ed\u30a4\u30e4\u30fc\u30fb\uff3a\uff25\uff32\uff2f"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 6,
+  "atk": 0,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "a83a3b89-058d-409a-949c-ca78f77c8463"
+    },
+    {
+      "id": "e3e1ed55-67b3-4521-a305-57ecf2b8abea",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404013.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404013.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Infernity Destroyer ZERO",
+        "id": 1247992
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404013,
+      "name": "infernity-destroyer-zero-16124"
+    }
+  },
+  "series": []
+}

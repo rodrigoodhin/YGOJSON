@@ -1,0 +1,24 @@
+{
+  "id": "5cbdca27-1d34-4c73-abf5-ea5c24060bb8",
+  "name": {
+    "en": "Winter Raven",
+    "ja": "\u767d\u9d09",
+    "zh-CN": "\u767d\u9e26"
+  },
+  "archetype": true,
+  "members": [
+    "2c1ff92b-9657-4265-8c48-100d1659a287",
+    "3f6798b2-aa78-471b-840b-55ae65abc01f",
+    "627074dc-90a2-42a2-bba9-010b3ffa1667",
+    "952f5eeb-ad67-464d-b8ba-1e632f477479",
+    "9d007e15-330c-49b3-849c-e58d896a9ae2",
+    "bfff8ac6-8aa6-45ee-9916-ff46d876f6ed",
+    "ded1b51f-fcf7-4ed8-9b0e-5c65f4d03373"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Winter Raven",
+      "id": 1224712
+    }
+  }
+}

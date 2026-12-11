@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "e1cdbcc7-081e-4437-af02-babd1b34dcc5",
+  "text": {
+    "en": {
+      "name": "Earthbound Titan Ccapac Apu",
+      "effect": "1 DARK Tuner + 1+ non-Tuners\nWhile a card is in the Field Zone, this card can attack directly, also your opponent's monsters cannot target it for attacks. Unaffected by activated Spell/Trap effects while you have no cards in your hand. Once per turn (Quick Effect): You can target 1 face-up card on the field; destroy it, and if it was a monster, this card gains ATK equal to that monster's original ATK until the end of this turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u5730\u7e1b\u5de8\u795e \uff23\uff43\uff41\uff50\uff41\uff43 \uff21\uff50\uff55"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "monsterCardTypes": [
+    "synchro"
+  ],
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 12,
+  "atk": 3500,
+  "def": 3000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "d779d1c3-ac10-487e-b4d6-995be8d1c21d"
+    },
+    {
+      "id": "88359c8b-5214-4615-b8bc-bf1566b8c41a",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404038.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404038.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Earthbound Titan Ccapac Apu",
+        "id": 1247996
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404038,
+      "name": "earthbound-titan-ccapac-apu-16119"
+    }
+  },
+  "series": []
+}

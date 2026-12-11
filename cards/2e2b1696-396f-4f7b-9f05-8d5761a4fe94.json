@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "2e2b1696-396f-4f7b-9f05-8d5761a4fe94",
+  "text": {
+    "en": {
+      "name": "Pi\u00f1a Poppom",
+      "effect": "You can target 1 non-WIND \"Pi\u00f1a\" monster on the field; Special Summon 1 \"Pi\u00f1a\" monster with a different Attribute from your Deck, also you cannot Special Summon for the rest of this turn, except Illusion monsters. You can only use this effect of \"Pi\u00f1a Poppom\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happi\u00f1a Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d4\u30a3\u30cb\u30e3\u30fb\u30dd\u30c3\u30dd\u30e0"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "wind",
+  "type": "illusion",
+  "classifications": [
+    "effect",
+    "tuner"
+  ],
+  "level": 4,
+  "atk": 0,
+  "def": 1700,
+  "passwords": [],
+  "images": [
+    {
+      "id": "417b0316-e4a5-4996-ad45-f62d1061fea1",
+      "card": "https://img.yugipedia.com/1/10/Pi%C3%B1aPoppom-PASO-JP-OP.png"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Pi\u00f1a Poppom",
+        "id": 1248669
+      }
+    ]
+  },
+  "series": []
+}

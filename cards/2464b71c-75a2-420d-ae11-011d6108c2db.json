@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "2464b71c-75a2-420d-ae11-011d6108c2db",
+  "text": {
+    "en": {
+      "name": "Rampant Barrel Dragon",
+      "effect": "",
+      "official": false
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "monsterCardTypes": [
+    "fusion"
+  ],
+  "type": "machine",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 3000,
+  "def": 2200,
+  "passwords": [],
+  "images": [
+    {
+      "id": "a04876c7-7dd5-460d-ba9b-d54c9460cd24",
+      "card": "https://img.yugipedia.com/8/8b/RampantBarrelDragon-OW.png"
+    }
+  ],
+  "sets": [
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Rampant Barrel Dragon",
+        "id": 1237324
+      }
+    ]
+  },
+  "series": []
+}

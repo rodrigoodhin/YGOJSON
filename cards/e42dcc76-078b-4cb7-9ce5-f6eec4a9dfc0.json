@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "e42dcc76-078b-4cb7-9ce5-f6eec4a9dfc0",
+  "text": {
+    "en": {
+      "name": "Infernity Necromancer ZERO",
+      "effect": "(This card is always treated as a \"Satisfaction\" card.)\nYou can discard this card; immediately after this effect resolves, Normal Summon 1 DARK monster with 0 ATK/DEF. You can target 1 DARK monster with 0 ATK/DEF in your GY or banishment, or you can target 2 if you have no cards in your hand; Special Summon that monster(s), also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Infernity Necromancer ZERO\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a4\u30f3\u30d5\u30a7\u30eb\u30cb\u30c6\u30a3\u30fb\u30cd\u30af\u30ed\u30de\u30f3\u30b5\u30fc\u30fb\uff3a\uff25\uff32\uff2f"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 3,
+  "atk": 0,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "9c00719b-9f0d-4d54-a4f2-b6b90420f652"
+    },
+    {
+      "id": "3959b4d3-570f-4d2b-9ce8-52eed804a445",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404011.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404011.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Infernity Necromancer ZERO",
+        "id": 1247990
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404011,
+      "name": "infernity-necromancer-zero-16125"
+    }
+  },
+  "series": []
+}

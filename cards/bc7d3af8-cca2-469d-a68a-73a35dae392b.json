@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "bc7d3af8-cca2-469d-a68a-73a35dae392b",
+  "text": {
+    "en": {
+      "name": "Satisfaction Pride",
+      "effect": "For the Synchro Summon of a DARK Synchro Monster, you can treat 1 \"Satisfaction\" monster you control as a Tuner. You can only use each of the following effects of \"Satisfaction Pride\" once per turn. If you have no cards in your hand: You can add 1 \"Satisfaction\" monster from your Deck to your hand. You can discard 1 card; Special Summon 2 \"Satisfaction Tokens\" (Fiend/DARK/Level 2/ATK 0/DEF 0), also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30b5\u30c6\u30a3\u30b9\u30d5\u30a1\u30af\u30b7\u30e7\u30f3\u30fb\u30d7\u30e9\u30a4\u30c9"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "field",
+  "passwords": [],
+  "images": [
+    {
+      "id": "6a2b60ca-251b-4264-82e8-853ae736e6cb"
+    },
+    {
+      "id": "6b0200fa-b161-42fa-a90d-2da711bfbd03",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404054.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404054.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Satisfaction Pride",
+        "id": 1248000
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404054,
+      "name": "satisfaction-pride-16120"
+    }
+  },
+  "series": []
+}

@@ -1,0 +1,268 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "3b964781-ad92-40dc-8230-c1a63436b2e5",
+  "name": {
+    "en": "Structure Deck: HERO Force"
+  },
+  "locales": {
+    "de": {
+      "language": "de",
+      "cardImages": {},
+      "cardInfo": {},
+      "formats": [
+        "tcg"
+      ],
+      "externalIDs": {}
+    },
+    "it": {
+      "language": "it",
+      "cardImages": {},
+      "cardInfo": {},
+      "formats": [
+        "tcg"
+      ],
+      "externalIDs": {}
+    },
+    "fr": {
+      "language": "fr",
+      "cardImages": {},
+      "cardInfo": {},
+      "formats": [
+        "tcg"
+      ],
+      "externalIDs": {}
+    },
+    "sp": {
+      "language": "es",
+      "cardImages": {},
+      "cardInfo": {},
+      "formats": [
+        "tcg"
+      ],
+      "externalIDs": {}
+    },
+    "en": {
+      "language": "en",
+      "prefix": "SDHF-EN???",
+      "cardImages": {
+        "1st": {}
+      },
+      "cardInfo": {
+        "1st": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "1st"
+      ],
+      "externalIDs": {}
+    },
+    "pt": {
+      "language": "pt",
+      "cardImages": {},
+      "cardInfo": {},
+      "formats": [
+        "tcg"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "de"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "it"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "fr"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "sp"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "1st"
+      ],
+      "cards": [
+        {
+          "id": "9dc4ef8e-4915-4d0e-8334-69444a69092c",
+          "card": "bda59be9-3aaa-44e9-8aa6-11e06c1bfffa",
+          "rarity": "common"
+        },
+        {
+          "id": "e1d68c7a-bad3-4e81-ad63-c818e0477da7",
+          "card": "02916102-14b8-49dd-9564-72c38a62d749",
+          "rarity": "common"
+        },
+        {
+          "id": "23a5acc6-b56f-4456-bc58-c17ba30af663",
+          "card": "8cfb97bf-4c73-4900-aa6c-4b38d2b6106d",
+          "rarity": "common"
+        },
+        {
+          "id": "10efdaa2-9005-478c-8c34-9978bbb45390",
+          "card": "58c22d9d-a709-45c9-9544-06d5f95ecb4d",
+          "rarity": "common"
+        },
+        {
+          "id": "173d3e7f-99f8-4b04-ae12-62e0d1e0f3b8",
+          "card": "f8673e17-ea5f-4784-b1e6-a776c7b01e7e",
+          "rarity": "common"
+        },
+        {
+          "id": "b927e774-6b89-45c9-a90f-610a962c3717",
+          "card": "741442e0-077f-45db-bf5a-c5e96302a4ea",
+          "rarity": "common"
+        },
+        {
+          "id": "237572db-c54c-4a13-b991-5f9e42560803",
+          "card": "29ce385c-323c-465e-a91b-9d2ce6f15976",
+          "rarity": "common"
+        },
+        {
+          "id": "27e9a64b-2cda-4ac7-9cfe-9499b6fc703d",
+          "card": "b9d13808-ebf1-4a40-9f15-7bcbe41b9342",
+          "rarity": "common"
+        },
+        {
+          "id": "6b3d2fa5-2326-43dd-ad47-31fe04ca9dc7",
+          "card": "7e4b22f5-a412-4a16-83f7-78e61487c304",
+          "rarity": "common"
+        },
+        {
+          "id": "c01687eb-d257-4c4c-ad2e-0db9c9f374b4",
+          "card": "ef084d1f-5631-4efa-8d54-940bf2a185f3",
+          "rarity": "common"
+        },
+        {
+          "id": "d4259f58-efa4-4f25-af84-1be0a2f0fa8a",
+          "card": "2d5dd3ab-3ee3-4834-ae1f-1e32fbc233cf",
+          "rarity": "common"
+        },
+        {
+          "id": "587010e7-235e-465d-ae36-b8d076ec988f",
+          "card": "2b5f443f-4b04-42aa-855d-7e1583362b68",
+          "rarity": "common"
+        },
+        {
+          "id": "3ed8af0e-d8d9-4b8f-a9de-44e9704e4bf2",
+          "card": "0d634729-99a1-4e55-b44b-890a1f4c3063",
+          "rarity": "common"
+        },
+        {
+          "id": "33be167f-03b1-4c1d-9098-867fdf4a2a2b",
+          "card": "3ce50485-e425-4e64-a198-5466b0b33a0d",
+          "rarity": "common"
+        },
+        {
+          "id": "d3fa9c2c-5326-4b59-a1b8-e3a4077f9d45",
+          "card": "4d1abe67-d5e5-45eb-9a51-946f00f5d96d",
+          "rarity": "common"
+        },
+        {
+          "id": "d93eefd8-13b8-4bcf-a7cc-158de76bfca5",
+          "card": "94f14ec9-b295-4a87-827f-847f71347afd",
+          "rarity": "common"
+        },
+        {
+          "id": "ee4489c0-4a56-44dd-95b1-2704fce3bc1f",
+          "card": "85232686-4b4f-4dde-ad9f-68763a14841e",
+          "rarity": "common"
+        },
+        {
+          "id": "6b8aeb2c-10f8-41c6-ba6e-b4611cf3967a",
+          "card": "50912f18-131d-4416-b368-7125f84527d7",
+          "rarity": "common"
+        },
+        {
+          "id": "3bfb7ba8-ba9d-4932-b11d-40278131f629",
+          "card": "b2318697-c3e8-40a3-9c89-24f628eb7a10",
+          "rarity": "common"
+        },
+        {
+          "id": "df160e5a-21ba-4fda-ada3-932a0b3cce2b",
+          "card": "cf16847d-ba46-42f6-b1f1-b19d5af77123",
+          "rarity": "common"
+        },
+        {
+          "id": "fc5a2cc1-6ed6-4ff5-a21e-663fc944d5f8",
+          "card": "634a3fe0-15da-4417-b0af-a31271a660db",
+          "rarity": "common"
+        },
+        {
+          "id": "54eabcb2-5711-4c8c-a164-45a347b73b1d",
+          "card": "ad7ff455-c334-4595-bfbc-9186f31e164d",
+          "rarity": "common"
+        },
+        {
+          "id": "6b924b74-735a-4454-b12a-52b62d75142c",
+          "card": "d5a7ac06-0b4c-4887-b8d4-8908dda8b64a",
+          "rarity": "common"
+        },
+        {
+          "id": "f6d4f775-a00a-46f4-9805-01e95b455ead",
+          "card": "7661586e-c123-4805-9abd-826835eda3ad",
+          "rarity": "common"
+        },
+        {
+          "id": "6b6749b3-8a54-4243-b460-b24bd2c3aa8b",
+          "card": "a657cb8d-3e7c-4452-a11e-89202e023ebd",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "pt"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Structure Deck: HERO Force",
+      "id": 1240094
+    }
+  }
+}

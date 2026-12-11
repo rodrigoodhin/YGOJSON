@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "e8ef4739-a47d-48c4-803e-73feae1052ce",
+  "name": {
+    "en": "Yu-Gi-Oh! Championship Series China 2026 prize cards",
+    "zh-CN": "\u6e38\u620f\u738b\u7cfb\u5217\u9526\u6807\u8d5b \u4e2d\u56fd 2026"
+  },
+  "locales": {
+    "sc": {
+      "language": "zh-CN",
+      "prefix": "26YC-SC",
+      "date": "2026-11-28",
+      "image": "https://img.yugipedia.com/b/b9/YCSChina-LogoSC.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "sc"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/b9/YCSChina-LogoSC.png",
+      "cards": [
+        {
+          "id": "540ca142-c1cb-4229-bd93-6b388f5b6273",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "super"
+        },
+        {
+          "id": "a69b75bf-f78f-4c0c-9106-1c966fc72374",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "6dc67836-d4f6-479c-b72f-53d2f669b78a",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "3b6297ce-932d-414b-a114-cb0a92c34992",
+          "card": "85976593-c4da-4247-a971-88d7800a089c",
+          "suffix": "TKN",
+          "rarity": "superparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Championship Series China 2026 prize cards",
+      "id": 1234772
+    }
+  }
+}

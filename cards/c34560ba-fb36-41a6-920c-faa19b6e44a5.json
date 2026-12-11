@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "c34560ba-fb36-41a6-920c-faa19b6e44a5",
+  "text": {
+    "en": {
+      "name": "Warrior's Devotion",
+      "effect": "Send 1 Warrior monster from your hand or Deck to the GY, then target 1 face-up monster your opponent controls; it loses ATK equal to the sent monster's ATK. If a Warrior monster(s) you control would be destroyed by battle or card effect, you can banish this card from your GY instead. You can only use each effect of \"Warrior's Devotion\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u6226\u58eb\u306e\u732e\u8eab"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "1db89a9a-0970-4a37-b0c7-1c25225d90ed",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100463008.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100463008.jpg"
+    }
+  ],
+  "sets": [
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Warrior's Devotion",
+        "id": 1234310
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100463008,
+      "name": "warrior-s-devotion-16019"
+    }
+  },
+  "series": []
+}

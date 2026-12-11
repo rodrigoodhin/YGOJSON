@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "b86dbbcb-31f4-4a76-b584-14b94533f18c",
+  "name": {
+    "en": "Creation Pack 15"
+  },
+  "locales": {
+    "ae": {
+      "language": "ae",
+      "date": "2027-03-27",
+      "cardImages": {},
+      "cardInfo": {},
+      "formats": [
+        "ocg"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "ae"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Creation Pack 15",
+      "id": 1244985
+    }
+  }
+}

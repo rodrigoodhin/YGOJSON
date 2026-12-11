@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "df9028c8-8c37-4342-a849-4200622a96e6",
+  "text": {
+    "en": {
+      "name": "Obelisk the Tormentor, the Pharaoh's Memory",
+      "effect": "Cannot be Normal Summoned/Set. Must be Special Summoned by its own effect. When you draw this card, or an opponent's monster declares a direct attack: You can reveal this card in your hand; Special Summon from your GY as many monsters destroyed this turn as possible, then Tribute as many monsters you control as possible, and if you do, Special Summon this card, then if you Tributed 3 or more monsters, destroy as many monsters your opponent controls as possible, and if you do, halve your opponent's LP. You can only use this effect of \"Obelisk the Tormentor, the Pharaoh's Memory\" once per Duel.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u738b\u306e\u8a18\u61b6\uff0d\u30aa\u30d9\u30ea\u30b9\u30af\u306e\u5de8\u795e\u5175"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "divine",
+  "type": "divinebeast",
+  "classifications": [
+    "effect"
+  ],
+  "level": 10,
+  "atk": 4000,
+  "def": 4000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "1ecfa002-6328-4b52-8290-72fd9155b04d",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100463001.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100463001.jpg"
+    }
+  ],
+  "sets": [
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6",
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Obelisk the Tormentor, the Pharaoh's Memory",
+        "id": 1240061
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100463001,
+      "name": "obelisk-the-tormentor-the-pharaoh-s-memory-16076"
+    }
+  },
+  "series": [
+    "e857129c-f40b-4e55-88ae-9d2c1f82b78d"
+  ]
+}

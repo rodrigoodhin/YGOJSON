@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "6319a7d3-aeb3-4435-8896-2cbb0b053b18",
+  "text": {
+    "en": {
+      "name": "Infernity Archfiend ZERO",
+      "effect": "(This card is always treated as a \"Satisfaction\" card.)\nIf you control a DARK monster with 0 ATK/DEF: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can Set 1 \"Satisfaction\" Spell/Trap from your Deck, then if you have no cards in your hand, you can add 1 \"Satisfaction\" card from your Deck to your hand. You can only use each effect of \"Infernity Archfiend ZERO\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a4\u30f3\u30d5\u30a7\u30eb\u30cb\u30c6\u30a3\u30fb\u30c7\u30fc\u30e2\u30f3\u30fb\uff3a\uff25\uff32\uff2f"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 0,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "096f31f2-757d-4996-bde2-c2209b85477b"
+    },
+    {
+      "id": "80ccda45-bf8d-4221-b414-97e27d1146df",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404012.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404012.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Infernity Archfiend ZERO",
+        "id": 1247991
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404012,
+      "name": "infernity-archfiend-zero-16123"
+    }
+  },
+  "series": [
+    "6d111c6f-022f-42b9-85dd-9c996a4843d3",
+    "9373519b-c739-4d29-9c4a-8a205c4b3613"
+  ]
+}

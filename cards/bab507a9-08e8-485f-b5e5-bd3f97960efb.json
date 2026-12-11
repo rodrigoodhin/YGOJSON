@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "bab507a9-08e8-485f-b5e5-bd3f97960efb",
+  "text": {
+    "en": {
+      "name": "Infernity Dwarf ZERO",
+      "effect": "(This card is always treated as a \"Satisfaction\" card.)\nYou can discard this card; send 1 \"Satisfaction\" card from your Deck to the GY, except \"Infernity Dwarf ZERO\". If you have no cards in your hand: You can banish this card from your GY; Special Summon 1 \"Satisfaction\" monster from your Deck, except a Level 2 monster, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Infernity Dwarf ZERO\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a4\u30f3\u30d5\u30a7\u30eb\u30cb\u30c6\u30a3\u30fb\u30c9\u30ef\u30fc\u30d5\u30fb\uff3a\uff25\uff32\uff2f"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "warrior",
+  "classifications": [
+    "effect"
+  ],
+  "level": 2,
+  "atk": 0,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "864544f1-2a8e-418f-bc54-424e97c4a341"
+    },
+    {
+      "id": "745f22e8-dd5d-48ed-943d-7c2ee82a757b",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404010.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404010.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Infernity Dwarf ZERO",
+        "id": 1247961
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404010,
+      "name": "infernity-dwarf-zero-16126"
+    }
+  },
+  "series": []
+}

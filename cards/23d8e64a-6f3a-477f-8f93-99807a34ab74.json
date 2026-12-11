@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "23d8e64a-6f3a-477f-8f93-99807a34ab74",
+  "text": {
+    "en": {
+      "name": "Hundred Eyes Dragon the Eyes of the Underworld",
+      "effect": "1 DARK Tuner + 1+ non-Tuners\nIf this card is Synchro Summoned or destroyed: You can add 1 \"Satisfaction\" card or \"Infernity\" Trap from your Deck to your hand. Once while face-up on the field, if you have no cards in your hand: You can banish 1 DARK Fiend Synchro Monster from your Extra Deck; this card's name becomes that monster's original name, and replace this effect with that monster's original effects. You can only use each effect of \"Hundred Eyes Dragon the Eyes of the Underworld\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u51a5\u5e9c\u306e\u77b3 \u30ef\u30f3\u30cf\u30f3\u30c9\u30ec\u30c3\u30c9\u30fb\u30a2\u30a4\u30fb\u30c9\u30e9\u30b4\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "monsterCardTypes": [
+    "synchro"
+  ],
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 3000,
+  "def": 2500,
+  "passwords": [],
+  "images": [
+    {
+      "id": "eb2fc996-4e06-4c99-94d3-638bf95c4226"
+    },
+    {
+      "id": "458d74e3-3c1c-41d5-8d6e-611a99f4d3b5",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404036.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404036.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Hundred Eyes Dragon the Eyes of the Underworld",
+        "id": 1247993
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404036,
+      "name": "hundred-eyes-dragon-the-eyes-of-the-underworld-16121"
+    }
+  },
+  "series": []
+}

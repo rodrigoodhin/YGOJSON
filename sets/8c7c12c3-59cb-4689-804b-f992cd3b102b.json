@@ -1,0 +1,542 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "8c7c12c3-59cb-4689-804b-f992cd3b102b",
+  "name": {
+    "en": "Original Artwork Duel Set: Yugi",
+    "ja": "\uff2f\uff32\uff29\uff27\uff29\uff2e\uff21\uff2c \uff21\uff32\uff34\uff37\uff2f\uff32\uff2b \uff24\uff35\uff25\uff2c \uff33\uff25\uff34 \uff0d\u904a\u622f\u7de8\uff0d"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "YAS1-JP",
+      "date": "2026-10-29",
+      "image": "https://img.yugipedia.com/9/94/YAS1-PromoJP.png",
+      "cardImages": {
+        "unlimited": {
+          "2e79c128-1c34-4995-a130-f6c62e517b14": "https://img.yugipedia.com/3/38/DarkMagicianGirl-YAS1-JP-UR.png",
+          "5bd40543-a6d6-476f-8206-bc59dc660fea": "https://img.yugipedia.com/8/8c/SwiftGaiatheFierceKnight-YAS1-JP-UR.png",
+          "651ebbf0-44c8-405a-9579-b246adff3998": "https://img.yugipedia.com/c/c6/ObnoxiousCelticGuard-YAS1-JP-UR.png",
+          "008642fb-07a2-4386-af24-32afcc29cd28": "https://img.yugipedia.com/f/f5/ArchfiendofGilfer-YAS1-JP-UR.png",
+          "6f70cdc4-20f3-4059-8e51-7547881fa138": "https://img.yugipedia.com/6/64/BusterBlader-YAS1-JP-UR.png",
+          "67498219-e590-4bd4-8b83-e422e0193e65": "https://img.yugipedia.com/1/1a/ValkyriontheMagnaWarrior-YAS1-JP-UR.png",
+          "41a5d21b-3853-4628-a255-b19847c79198": "https://img.yugipedia.com/f/f3/Kuriboh-YAS1-JP-UR.png",
+          "86bb8546-40b7-4422-bd7b-1ea5acd1f2b5": "https://img.yugipedia.com/1/1f/Berfomet-YAS1-JP-UR.png",
+          "e68b8a22-2770-47ac-a3be-1aa7fe37878d": "https://img.yugipedia.com/d/d4/GiantRat-YAS1-JP-UR.png",
+          "422e3b20-6a23-46be-bfec-9291bdb3f2e9": "https://img.yugipedia.com/8/84/CyberJar-YAS1-JP-UR.png",
+          "cd5c7858-74f1-4ea2-b0df-12fcba9ac81e": "https://img.yugipedia.com/f/fe/PenguinSoldier-YAS1-JP-UR.png",
+          "c50069d3-b7b8-4dea-90f3-59028f1388f0": "https://img.yugipedia.com/a/a0/AlphaTheMagnetWarrior-YAS1-JP-UR.png",
+          "7e0eb713-a57c-4a2a-91e1-3e8a6e0ffff2": "https://img.yugipedia.com/9/97/BetaTheMagnetWarrior-YAS1-JP-UR.png",
+          "3000e6cc-66fd-4ac6-86f3-86af592a8caf": "https://img.yugipedia.com/3/33/GammaTheMagnetWarrior-YAS1-JP-UR.png",
+          "50f06be2-2a5c-4268-81fa-46844f3a44c1": "https://img.yugipedia.com/5/5f/DarkMagician-YAS1-JP-UR.png",
+          "bf28f08e-9860-46d6-9ec5-c25bfe4ce44a": "https://img.yugipedia.com/f/f5/GazelletheKingofMythicalBeasts-YAS1-JP-UR.png",
+          "f07f291d-2f53-441a-b9f7-82a660e0e310": "https://img.yugipedia.com/f/ff/GiantSoldierofStone-YAS1-JP-UR.png",
+          "1b32042c-3310-48f2-b001-e5eaac5c7d3c": "https://img.yugipedia.com/5/59/CardDestruction-YAS1-JP-UR.png",
+          "fa9c022f-8d1b-4c21-a995-a380aed3a7b4": "https://img.yugipedia.com/4/4f/SwordsofRevealingLight-YAS1-JP-UR.png",
+          "96551408-c775-4e7c-807d-8b7feecf71fa": "https://img.yugipedia.com/b/bb/MonsterReborn-YAS1-JP-UR.png",
+          "9d7cfddb-ad0b-4813-839c-79028f001f1d": "https://img.yugipedia.com/9/9e/PotofGreed-YAS1-JP-UR.png",
+          "8778b92e-9930-470b-aa53-804d66149015": "https://img.yugipedia.com/5/5d/ChangeofHeart-YAS1-JP-UR.png",
+          "b0afb748-0c54-48ab-95d6-4c7987d60456": "https://img.yugipedia.com/2/26/GracefulCharity-YAS1-JP-UR.png",
+          "271d490d-adcd-4452-a90a-3b27d43c76ce": "https://img.yugipedia.com/3/33/Fissure-YAS1-JP-UR.png",
+          "d4a103f4-1e64-4334-a71f-43a2d71e5a4e": "https://img.yugipedia.com/d/dd/MysticalSpaceTyphoon-YAS1-JP-UR.png",
+          "4806b3a0-1ee2-4f70-840b-b396592c828f": "https://img.yugipedia.com/5/5e/Polymerization-YAS1-JP-UR.png",
+          "565a203b-705b-4b28-b90a-35bd70182768": "https://img.yugipedia.com/9/99/Multiply-YAS1-JP-UR.png",
+          "11c0a1fa-67e4-4479-8b36-cfa1ff257c31": "https://img.yugipedia.com/2/2e/DarkHole-YAS1-JP-UR.png",
+          "d76a7c20-c92f-4312-a462-57a1d1e7d61f": "https://img.yugipedia.com/b/bd/MysticBox-YAS1-JP-UR.png",
+          "7856e20f-518d-425f-90b0-770bf419c34c": "https://img.yugipedia.com/0/06/PrematureBurial-YAS1-JP-UR.png",
+          "dde812c7-95df-4031-b801-6969464363b5": "https://img.yugipedia.com/d/df/MagicCylinder-YAS1-JP-UR.png",
+          "5b61fde8-11d9-48ba-b5da-ae065ff508ac": "https://img.yugipedia.com/0/0b/MirrorForce-YAS1-JP-UR.png",
+          "07a1a5fb-37fb-4ea8-a21c-562bb43a5c36": "https://img.yugipedia.com/6/6c/MagicalHats-YAS1-JP-UR.png",
+          "750a40bd-daa6-49b1-8463-17423e18f043": "https://img.yugipedia.com/3/36/Shift-YAS1-JP-UR.png",
+          "51024195-0be6-4eb6-bfaa-407753fde215": "https://img.yugipedia.com/b/b3/BackupSoldier-YAS1-JP-UR.png",
+          "99646566-d6de-4db1-8654-7dfbaecaf30c": "https://img.yugipedia.com/e/ee/MagicJammer-YAS1-JP-UR.png",
+          "12c1a823-e228-41ff-be4d-5efbef4dad0b": "https://img.yugipedia.com/6/69/ChimeratheFlyingMythicalBeast-YAS1-JP-UR.png",
+          "8462b8da-7c8f-442c-a51e-7dae70f52b15": "https://img.yugipedia.com/2/2d/SilverFang-YAS1-JP-UR.png",
+          "31baedd6-f33d-4d28-aada-f46fe9be3a2a": "https://img.yugipedia.com/e/ed/BeaverWarrior-YAS1-JP-UR.png",
+          "bac249de-07e6-4bae-a514-2c96cc87b507": "https://img.yugipedia.com/b/b5/MagicianofBlackChaos-YAS1-JP-UR.png",
+          "189495d9-9542-4215-9ef0-db7a31c77fca": "https://img.yugipedia.com/e/e1/BlackMagicRitual-YAS1-JP-UR.png",
+          "5977e9dc-69b0-4f51-a834-fe6973ffbc27": "https://img.yugipedia.com/0/01/DeSpell-YAS1-JP-UR.png",
+          "44b5fd0e-b1a9-42f0-a2f4-4c9912c82ee9": "https://img.yugipedia.com/0/0b/GaiaPower-YAS1-JP-UR.png",
+          "014b305e-b542-47f0-95f3-7bbf9893ef93": "https://img.yugipedia.com/a/a2/NoblemanofCrossout-YAS1-JP-UR.png",
+          "bb79be48-015f-43ad-a652-4f4047db2fdc": "https://img.yugipedia.com/6/67/GiantTrunade-YAS1-JP-UR.png",
+          "fa4c0bec-b2ee-421e-9d94-f320f0f120a7": "https://img.yugipedia.com/6/6b/TheEyeofTruth-YAS1-JP-UR.png",
+          "0d7719a1-d51f-44ca-8f8f-9b6a9a43a785": "https://img.yugipedia.com/2/2c/UltimateOffering-YAS1-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "86bb8546-40b7-4422-bd7b-1ea5acd1f2b5": {
+            "image": "https://img.yugipedia.com/1/1f/Berfomet-YAS1-JP-UR.png"
+          },
+          "7856e20f-518d-425f-90b0-770bf419c34c": {
+            "image": "https://img.yugipedia.com/0/06/PrematureBurial-YAS1-JP-UR.png"
+          },
+          "e68b8a22-2770-47ac-a3be-1aa7fe37878d": {
+            "image": "https://img.yugipedia.com/d/d4/GiantRat-YAS1-JP-UR.png"
+          },
+          "dde812c7-95df-4031-b801-6969464363b5": {
+            "image": "https://img.yugipedia.com/d/df/MagicCylinder-YAS1-JP-UR.png"
+          },
+          "422e3b20-6a23-46be-bfec-9291bdb3f2e9": {
+            "image": "https://img.yugipedia.com/8/84/CyberJar-YAS1-JP-UR.png"
+          },
+          "5b61fde8-11d9-48ba-b5da-ae065ff508ac": {
+            "image": "https://img.yugipedia.com/0/0b/MirrorForce-YAS1-JP-UR.png"
+          },
+          "cd5c7858-74f1-4ea2-b0df-12fcba9ac81e": {
+            "image": "https://img.yugipedia.com/f/fe/PenguinSoldier-YAS1-JP-UR.png"
+          },
+          "07a1a5fb-37fb-4ea8-a21c-562bb43a5c36": {
+            "image": "https://img.yugipedia.com/6/6c/MagicalHats-YAS1-JP-UR.png"
+          },
+          "c50069d3-b7b8-4dea-90f3-59028f1388f0": {
+            "image": "https://img.yugipedia.com/a/a0/AlphaTheMagnetWarrior-YAS1-JP-UR.png"
+          },
+          "750a40bd-daa6-49b1-8463-17423e18f043": {
+            "image": "https://img.yugipedia.com/3/36/Shift-YAS1-JP-UR.png"
+          },
+          "7e0eb713-a57c-4a2a-91e1-3e8a6e0ffff2": {
+            "image": "https://img.yugipedia.com/9/97/BetaTheMagnetWarrior-YAS1-JP-UR.png"
+          },
+          "51024195-0be6-4eb6-bfaa-407753fde215": {
+            "image": "https://img.yugipedia.com/b/b3/BackupSoldier-YAS1-JP-UR.png"
+          },
+          "3000e6cc-66fd-4ac6-86f3-86af592a8caf": {
+            "image": "https://img.yugipedia.com/3/33/GammaTheMagnetWarrior-YAS1-JP-UR.png"
+          },
+          "99646566-d6de-4db1-8654-7dfbaecaf30c": {
+            "image": "https://img.yugipedia.com/e/ee/MagicJammer-YAS1-JP-UR.png"
+          },
+          "50f06be2-2a5c-4268-81fa-46844f3a44c1": {
+            "image": "https://img.yugipedia.com/5/5f/DarkMagician-YAS1-JP-UR.png"
+          },
+          "12c1a823-e228-41ff-be4d-5efbef4dad0b": {
+            "image": "https://img.yugipedia.com/6/69/ChimeratheFlyingMythicalBeast-YAS1-JP-UR.png"
+          },
+          "bf28f08e-9860-46d6-9ec5-c25bfe4ce44a": {
+            "image": "https://img.yugipedia.com/f/f5/GazelletheKingofMythicalBeasts-YAS1-JP-UR.png"
+          },
+          "8462b8da-7c8f-442c-a51e-7dae70f52b15": {
+            "image": "https://img.yugipedia.com/2/2d/SilverFang-YAS1-JP-UR.png"
+          },
+          "f07f291d-2f53-441a-b9f7-82a660e0e310": {
+            "image": "https://img.yugipedia.com/f/ff/GiantSoldierofStone-YAS1-JP-UR.png"
+          },
+          "31baedd6-f33d-4d28-aada-f46fe9be3a2a": {
+            "image": "https://img.yugipedia.com/e/ed/BeaverWarrior-YAS1-JP-UR.png"
+          },
+          "1b32042c-3310-48f2-b001-e5eaac5c7d3c": {
+            "image": "https://img.yugipedia.com/5/59/CardDestruction-YAS1-JP-UR.png"
+          },
+          "bac249de-07e6-4bae-a514-2c96cc87b507": {
+            "image": "https://img.yugipedia.com/b/b5/MagicianofBlackChaos-YAS1-JP-UR.png"
+          },
+          "fa9c022f-8d1b-4c21-a995-a380aed3a7b4": {
+            "image": "https://img.yugipedia.com/4/4f/SwordsofRevealingLight-YAS1-JP-UR.png"
+          },
+          "189495d9-9542-4215-9ef0-db7a31c77fca": {
+            "image": "https://img.yugipedia.com/e/e1/BlackMagicRitual-YAS1-JP-UR.png"
+          },
+          "96551408-c775-4e7c-807d-8b7feecf71fa": {
+            "image": "https://img.yugipedia.com/b/bb/MonsterReborn-YAS1-JP-UR.png"
+          },
+          "5977e9dc-69b0-4f51-a834-fe6973ffbc27": {
+            "image": "https://img.yugipedia.com/0/01/DeSpell-YAS1-JP-UR.png"
+          },
+          "9d7cfddb-ad0b-4813-839c-79028f001f1d": {
+            "image": "https://img.yugipedia.com/9/9e/PotofGreed-YAS1-JP-UR.png"
+          },
+          "44b5fd0e-b1a9-42f0-a2f4-4c9912c82ee9": {
+            "image": "https://img.yugipedia.com/0/0b/GaiaPower-YAS1-JP-UR.png"
+          },
+          "8778b92e-9930-470b-aa53-804d66149015": {
+            "image": "https://img.yugipedia.com/5/5d/ChangeofHeart-YAS1-JP-UR.png"
+          },
+          "2e79c128-1c34-4995-a130-f6c62e517b14": {
+            "image": "https://img.yugipedia.com/3/38/DarkMagicianGirl-YAS1-JP-UR.png"
+          },
+          "014b305e-b542-47f0-95f3-7bbf9893ef93": {
+            "image": "https://img.yugipedia.com/a/a2/NoblemanofCrossout-YAS1-JP-UR.png"
+          },
+          "b0afb748-0c54-48ab-95d6-4c7987d60456": {
+            "image": "https://img.yugipedia.com/2/26/GracefulCharity-YAS1-JP-UR.png"
+          },
+          "5bd40543-a6d6-476f-8206-bc59dc660fea": {
+            "image": "https://img.yugipedia.com/8/8c/SwiftGaiatheFierceKnight-YAS1-JP-UR.png"
+          },
+          "bb79be48-015f-43ad-a652-4f4047db2fdc": {
+            "image": "https://img.yugipedia.com/6/67/GiantTrunade-YAS1-JP-UR.png"
+          },
+          "271d490d-adcd-4452-a90a-3b27d43c76ce": {
+            "image": "https://img.yugipedia.com/3/33/Fissure-YAS1-JP-UR.png"
+          },
+          "651ebbf0-44c8-405a-9579-b246adff3998": {
+            "image": "https://img.yugipedia.com/c/c6/ObnoxiousCelticGuard-YAS1-JP-UR.png"
+          },
+          "fa4c0bec-b2ee-421e-9d94-f320f0f120a7": {
+            "image": "https://img.yugipedia.com/6/6b/TheEyeofTruth-YAS1-JP-UR.png"
+          },
+          "d4a103f4-1e64-4334-a71f-43a2d71e5a4e": {
+            "image": "https://img.yugipedia.com/d/dd/MysticalSpaceTyphoon-YAS1-JP-UR.png"
+          },
+          "008642fb-07a2-4386-af24-32afcc29cd28": {
+            "image": "https://img.yugipedia.com/f/f5/ArchfiendofGilfer-YAS1-JP-UR.png"
+          },
+          "0d7719a1-d51f-44ca-8f8f-9b6a9a43a785": {
+            "image": "https://img.yugipedia.com/2/2c/UltimateOffering-YAS1-JP-UR.png"
+          },
+          "4806b3a0-1ee2-4f70-840b-b396592c828f": {
+            "image": "https://img.yugipedia.com/5/5e/Polymerization-YAS1-JP-UR.png"
+          },
+          "6f70cdc4-20f3-4059-8e51-7547881fa138": {
+            "image": "https://img.yugipedia.com/6/64/BusterBlader-YAS1-JP-UR.png"
+          },
+          "565a203b-705b-4b28-b90a-35bd70182768": {
+            "image": "https://img.yugipedia.com/9/99/Multiply-YAS1-JP-UR.png"
+          },
+          "67498219-e590-4bd4-8b83-e422e0193e65": {
+            "image": "https://img.yugipedia.com/1/1a/ValkyriontheMagnaWarrior-YAS1-JP-UR.png"
+          },
+          "11c0a1fa-67e4-4479-8b36-cfa1ff257c31": {
+            "image": "https://img.yugipedia.com/2/2e/DarkHole-YAS1-JP-UR.png"
+          },
+          "41a5d21b-3853-4628-a255-b19847c79198": {
+            "image": "https://img.yugipedia.com/f/f3/Kuriboh-YAS1-JP-UR.png"
+          },
+          "d76a7c20-c92f-4312-a462-57a1d1e7d61f": {
+            "image": "https://img.yugipedia.com/b/bd/MysticBox-YAS1-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009611000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/9/94/YAS1-PromoJP.png",
+      "cards": [
+        {
+          "id": "a3b0b372-742d-4fd1-aeb9-b0325ce007d3",
+          "card": "c0285d04-cadd-402d-a865-799a182d7510",
+          "rarity": "ultimate",
+          "qty": 2
+        },
+        {
+          "id": "2e79c128-1c34-4995-a130-f6c62e517b14",
+          "card": "6cb08e9f-e85c-464b-b3ec-71fe7790ceb7",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5bd40543-a6d6-476f-8206-bc59dc660fea",
+          "card": "ca7014f3-1670-43ca-b5a9-133bdfc1a434",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "651ebbf0-44c8-405a-9579-b246adff3998",
+          "card": "a67cdc23-1c24-4efd-926e-a34f249d130a",
+          "suffix": "003",
+          "rarity": "ultra"
+        },
+        {
+          "id": "008642fb-07a2-4386-af24-32afcc29cd28",
+          "card": "b27233aa-4c52-40e6-a8cc-16fa6bbcb2c9",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "6f70cdc4-20f3-4059-8e51-7547881fa138",
+          "card": "6e09fe41-b80c-41a3-a0cb-1f858b7bcd3d",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "67498219-e590-4bd4-8b83-e422e0193e65",
+          "card": "0b0ce4a4-6eea-478c-bcd0-8630879339b1",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "41a5d21b-3853-4628-a255-b19847c79198",
+          "card": "3313ba06-0fbd-49cd-bc18-62c8d8890c86",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "86bb8546-40b7-4422-bd7b-1ea5acd1f2b5",
+          "card": "3d3d2da3-7da8-4e28-9bbd-c76ede475644",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "e68b8a22-2770-47ac-a3be-1aa7fe37878d",
+          "card": "eb25ba27-a4a0-40a3-9357-79fc32ffd990",
+          "suffix": "009",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "422e3b20-6a23-46be-bfec-9291bdb3f2e9",
+          "card": "ef7683fe-c963-4586-bfa7-f4129b2c846a",
+          "suffix": "010",
+          "rarity": "ultra"
+        },
+        {
+          "id": "cd5c7858-74f1-4ea2-b0df-12fcba9ac81e",
+          "card": "f6eefd0a-c8d3-4e89-8be8-db0c2acc68be",
+          "suffix": "011",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c50069d3-b7b8-4dea-90f3-59028f1388f0",
+          "card": "192fc3d1-2fc5-447d-8f76-63342d62a2fa",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "7e0eb713-a57c-4a2a-91e1-3e8a6e0ffff2",
+          "card": "aa7a4690-beea-45cd-83d8-02aacd3a8951",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "3000e6cc-66fd-4ac6-86f3-86af592a8caf",
+          "card": "2699e5b4-96a3-48b8-a266-6887812ba0ce",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "50f06be2-2a5c-4268-81fa-46844f3a44c1",
+          "card": "c0285d04-cadd-402d-a865-799a182d7510",
+          "suffix": "015",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "bf28f08e-9860-46d6-9ec5-c25bfe4ce44a",
+          "card": "b3ab78a6-9da3-4043-b055-b9549fdd42c3",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "f07f291d-2f53-441a-b9f7-82a660e0e310",
+          "card": "26005535-d60f-4b75-9329-e5bcd1ba43b8",
+          "suffix": "017",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "1b32042c-3310-48f2-b001-e5eaac5c7d3c",
+          "card": "2dc53daa-65da-448b-905d-1dbf7f0b2d8e",
+          "suffix": "018",
+          "rarity": "ultra"
+        },
+        {
+          "id": "fa9c022f-8d1b-4c21-a995-a380aed3a7b4",
+          "card": "e1a7a928-8fa0-4ab1-bade-66c0258a0d0c",
+          "suffix": "019",
+          "rarity": "ultra"
+        },
+        {
+          "id": "96551408-c775-4e7c-807d-8b7feecf71fa",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9d7cfddb-ad0b-4813-839c-79028f001f1d",
+          "card": "3dc62228-c78c-4cbb-9c5a-72962718d2e4",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8778b92e-9930-470b-aa53-804d66149015",
+          "card": "368d3359-2498-4aca-b2f6-ea986d6f23d8",
+          "suffix": "022",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b0afb748-0c54-48ab-95d6-4c7987d60456",
+          "card": "1feb78fd-c4b0-4ec9-88ee-e83415479d1e",
+          "suffix": "023",
+          "rarity": "ultra"
+        },
+        {
+          "id": "271d490d-adcd-4452-a90a-3b27d43c76ce",
+          "card": "967ebe38-3c90-4f10-822d-219430d22e94",
+          "suffix": "024",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "d4a103f4-1e64-4334-a71f-43a2d71e5a4e",
+          "card": "d15ea879-903e-481a-9ad1-774823a8518b",
+          "suffix": "025",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "4806b3a0-1ee2-4f70-840b-b396592c828f",
+          "card": "6e2e39c1-e5b2-4070-aff4-ee935a14a83e",
+          "suffix": "026",
+          "rarity": "ultra"
+        },
+        {
+          "id": "565a203b-705b-4b28-b90a-35bd70182768",
+          "card": "2159fbf0-a74f-4c08-93fc-8c2fc96920e3",
+          "suffix": "027",
+          "rarity": "ultra"
+        },
+        {
+          "id": "11c0a1fa-67e4-4479-8b36-cfa1ff257c31",
+          "card": "0bae3885-838e-4d5d-88ac-108218510d12",
+          "suffix": "028",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d76a7c20-c92f-4312-a462-57a1d1e7d61f",
+          "card": "1c33e63e-ae7a-450a-a7af-ba8ebdde8ac6",
+          "suffix": "029",
+          "rarity": "ultra"
+        },
+        {
+          "id": "7856e20f-518d-425f-90b0-770bf419c34c",
+          "card": "72f40ca8-8a17-4a8d-b59b-89127a71ce8d",
+          "suffix": "030",
+          "rarity": "ultra"
+        },
+        {
+          "id": "dde812c7-95df-4031-b801-6969464363b5",
+          "card": "97b90b58-0d63-491b-b7e8-6448d6eb1ee9",
+          "suffix": "031",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5b61fde8-11d9-48ba-b5da-ae065ff508ac",
+          "card": "0bfcc499-7a45-452e-ad36-d2e2026ad580",
+          "suffix": "032",
+          "rarity": "ultra"
+        },
+        {
+          "id": "07a1a5fb-37fb-4ea8-a21c-562bb43a5c36",
+          "card": "eb34614c-4494-4df7-a7b5-e239dc3713b8",
+          "suffix": "033",
+          "rarity": "ultra"
+        },
+        {
+          "id": "750a40bd-daa6-49b1-8463-17423e18f043",
+          "card": "d67076cb-7720-4f91-bc7f-a2f83cad71aa",
+          "suffix": "034",
+          "rarity": "ultra"
+        },
+        {
+          "id": "51024195-0be6-4eb6-bfaa-407753fde215",
+          "card": "f30bc882-8d3b-43ca-a133-12ff89250f59",
+          "suffix": "035",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "99646566-d6de-4db1-8654-7dfbaecaf30c",
+          "card": "5bbafab3-2e4a-478f-ad1d-ed59c1c873fc",
+          "suffix": "036",
+          "rarity": "ultra"
+        },
+        {
+          "id": "12c1a823-e228-41ff-be4d-5efbef4dad0b",
+          "card": "58689d68-7d53-4507-a153-251ea66bbb73",
+          "suffix": "037",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8462b8da-7c8f-442c-a51e-7dae70f52b15",
+          "card": "e899f8c2-c7e8-47b6-9fb6-ec0650bfbdfc",
+          "suffix": "038",
+          "rarity": "ultra"
+        },
+        {
+          "id": "31baedd6-f33d-4d28-aada-f46fe9be3a2a",
+          "card": "11fad113-2680-40bf-ad24-bafef9f44ea6",
+          "suffix": "039",
+          "rarity": "ultra"
+        },
+        {
+          "id": "bac249de-07e6-4bae-a514-2c96cc87b507",
+          "card": "3ae0131e-6896-4176-894a-78659b2f4751",
+          "suffix": "040",
+          "rarity": "ultra"
+        },
+        {
+          "id": "189495d9-9542-4215-9ef0-db7a31c77fca",
+          "card": "3625b745-fa82-4faa-8469-0c479162bc35",
+          "suffix": "041",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5977e9dc-69b0-4f51-a834-fe6973ffbc27",
+          "card": "6eec20dc-7a04-456f-8349-3e2beae0a586",
+          "suffix": "042",
+          "rarity": "ultra"
+        },
+        {
+          "id": "44b5fd0e-b1a9-42f0-a2f4-4c9912c82ee9",
+          "card": "25dbff91-581e-4792-8dce-70bdd559b53e",
+          "suffix": "043",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "014b305e-b542-47f0-95f3-7bbf9893ef93",
+          "card": "d46045c7-a2f9-4920-a464-5d25bf485e54",
+          "suffix": "044",
+          "rarity": "ultra"
+        },
+        {
+          "id": "bb79be48-015f-43ad-a652-4f4047db2fdc",
+          "card": "b5ea9957-75b9-4c50-85e1-c4f96d3ea806",
+          "suffix": "045",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "fa4c0bec-b2ee-421e-9d94-f320f0f120a7",
+          "card": "b2dac25d-364e-447d-8ab0-12804582ed6f",
+          "suffix": "046",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0d7719a1-d51f-44ca-8f8f-9b6a9a43a785",
+          "card": "85c9ba59-8011-4f23-b02b-e44c1397f8cb",
+          "suffix": "047",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Original Artwork Duel Set: Yugi",
+      "id": 1194497
+    }
+  }
+}

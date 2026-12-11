@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "26f63162-db2a-4967-954a-dd50cb420a30",
+  "name": {
+    "en": "Promotion Pack 2027",
+    "ja": "\u30d7\u30ed\u30e2\u30fc\u30b7\u30e7\u30f3\u30d1\u30c3\u30af\uff12\uff10\uff12\uff17"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "27PR-JP",
+      "date": "2026-12-19",
+      "image": "https://img.yugipedia.com/7/79/27PR-BoosterJP.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/7/79/27PR-BoosterJP.png",
+      "cards": [
+        {
+          "id": "d49b1db2-420e-46c0-b2c4-aa20148da58c",
+          "card": "68971024-27fc-45e6-a136-6151df23c0a6",
+          "suffix": "001",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "bf42cc50-f21e-49ef-a8d5-c77ddeaf1582",
+          "card": "58a9fafd-d390-4b9a-8c28-7493f924f400",
+          "suffix": "002",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "31a41aad-ba53-4c87-a800-faa0b57bf486",
+          "card": "f21fe396-3824-4b62-ba46-6bbb13f06316",
+          "suffix": "003",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "332aad7c-4ef0-4a31-b7cd-0f4a32cbf7c0",
+          "card": "1b46c6fb-2494-4686-b0e4-934fe799f957",
+          "suffix": "004",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "28784bb5-2a24-48fb-b007-9f6d84cd9167",
+          "card": "95defbb5-eb2e-4e24-969d-abbb60441274",
+          "suffix": "005",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Promotion Pack 2027",
+      "id": 1236972
+    }
+  }
+}

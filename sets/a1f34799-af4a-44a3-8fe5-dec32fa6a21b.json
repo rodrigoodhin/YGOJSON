@@ -1,0 +1,298 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "a1f34799-af4a-44a3-8fe5-dec32fa6a21b",
+  "name": {
+    "en": "Collectible Tins 2006 Wave 2",
+    "fr": "Bo\u00eetes \u00e0 Collectionner 2006 Vague 2",
+    "de": "Sammel-Tins 2006 Wave 2",
+    "it": "Tins da Collezione 2006 Emissione 2"
+  },
+  "locales": {
+    "fr": {
+      "language": "fr",
+      "prefix": "CT03-FR",
+      "date": "2006-11-01",
+      "cardImages": {
+        "limited": {
+          "f368a9ef-eb1b-4854-a292-c35aa50a6a93": "https://img.yugipedia.com/9/95/ElementalHEROShiningFlareWingman-CT03-FR-ScR-LE.jpg",
+          "9e34fc98-706a-4304-8503-4bcde85dd7bd": "https://img.yugipedia.com/5/5a/UriaLordofSearingFlames-CT03-FR-ScR-LE.jpg",
+          "52e5c87e-fe1d-4904-824a-93a9a504a818": "https://img.yugipedia.com/1/1c/HamonLordofStrikingThunder-CT03-FR-ScR-LE.jpg"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "f368a9ef-eb1b-4854-a292-c35aa50a6a93": {
+            "image": "https://img.yugipedia.com/9/95/ElementalHEROShiningFlareWingman-CT03-FR-ScR-LE.jpg"
+          },
+          "52e5c87e-fe1d-4904-824a-93a9a504a818": {
+            "image": "https://img.yugipedia.com/1/1c/HamonLordofStrikingThunder-CT03-FR-ScR-LE.jpg"
+          },
+          "9e34fc98-706a-4304-8503-4bcde85dd7bd": {
+            "image": "https://img.yugipedia.com/5/5a/UriaLordofSearingFlames-CT03-FR-ScR-LE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          35503000
+        ]
+      }
+    },
+    "it": {
+      "language": "it",
+      "prefix": "CT03-IT",
+      "date": "2006-11-01",
+      "cardImages": {
+        "limited": {
+          "00695cf9-d2c7-424f-b731-573c6a5a5569": "https://img.yugipedia.com/7/7e/ElementalHEROShiningFlareWingman-CT03-IT-ScR-LE.png",
+          "b850fd08-668e-4531-9d6d-84704fe77114": "https://img.yugipedia.com/b/bd/UriaLordofSearingFlames-CT03-IT-ScR-LE.png",
+          "0503e831-7f10-4573-88c4-42cd12f14caa": "https://img.yugipedia.com/3/35/HamonLordofStrikingThunder-CT03-IT-ScR-LE.png"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "0503e831-7f10-4573-88c4-42cd12f14caa": {
+            "image": "https://img.yugipedia.com/3/35/HamonLordofStrikingThunder-CT03-IT-ScR-LE.png"
+          },
+          "b850fd08-668e-4531-9d6d-84704fe77114": {
+            "image": "https://img.yugipedia.com/b/bd/UriaLordofSearingFlames-CT03-IT-ScR-LE.png"
+          },
+          "00695cf9-d2c7-424f-b731-573c6a5a5569": {
+            "image": "https://img.yugipedia.com/7/7e/ElementalHEROShiningFlareWingman-CT03-IT-ScR-LE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          45503000
+        ]
+      }
+    },
+    "de": {
+      "language": "de",
+      "prefix": "CT03-DE",
+      "date": "2006-11-01",
+      "cardImages": {
+        "limited": {
+          "268fcac3-688c-468b-9486-b41e5ed913ef": "https://img.yugipedia.com/0/0f/ElementalHEROShiningFlareWingman-CT03-DE-ScR-LE.jpg",
+          "fba7fb38-ff25-486c-9e5f-c5cd0fb12ff5": "https://img.yugipedia.com/4/47/UriaLordofSearingFlames-CT03-DE-ScR-LE.jpg",
+          "07c4278e-6314-403e-a1f5-2debcd5bd010": "https://img.yugipedia.com/8/84/HamonLordofStrikingThunder-CT03-DE-ScR-LE.jpg"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "fba7fb38-ff25-486c-9e5f-c5cd0fb12ff5": {
+            "image": "https://img.yugipedia.com/4/47/UriaLordofSearingFlames-CT03-DE-ScR-LE.jpg"
+          },
+          "268fcac3-688c-468b-9486-b41e5ed913ef": {
+            "image": "https://img.yugipedia.com/0/0f/ElementalHEROShiningFlareWingman-CT03-DE-ScR-LE.jpg"
+          },
+          "07c4278e-6314-403e-a1f5-2debcd5bd010": {
+            "image": "https://img.yugipedia.com/8/84/HamonLordofStrikingThunder-CT03-DE-ScR-LE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          25503000
+        ]
+      }
+    },
+    "en": {
+      "language": "en",
+      "prefix": "CT03-EN",
+      "date": "2006-11-01",
+      "image": "https://img.yugipedia.com/8/86/CT03-PromoEN-Ver4.png",
+      "cardImages": {
+        "limited": {
+          "2d9fa317-93dc-4121-946d-88b439053a56": "https://img.yugipedia.com/7/7f/ElementalHEROShiningFlareWingman-CT03-EN-ScR-LE.png",
+          "4b4e36ee-38bd-4436-86da-05afb471070d": "https://img.yugipedia.com/4/47/UriaLordofSearingFlames-CT03-EN-ScR-LE.png",
+          "bc8415e5-8d86-4992-aff7-a84128cffcd0": "https://img.yugipedia.com/1/16/HamonLordofStrikingThunder-CT03-EN-ScR-LE.png"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "bc8415e5-8d86-4992-aff7-a84128cffcd0": {
+            "image": "https://img.yugipedia.com/1/16/HamonLordofStrikingThunder-CT03-EN-ScR-LE.png"
+          },
+          "4b4e36ee-38bd-4436-86da-05afb471070d": {
+            "image": "https://img.yugipedia.com/4/47/UriaLordofSearingFlames-CT03-EN-ScR-LE.png"
+          },
+          "2d9fa317-93dc-4121-946d-88b439053a56": {
+            "image": "https://img.yugipedia.com/7/7f/ElementalHEROShiningFlareWingman-CT03-EN-ScR-LE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          15503001
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "fr"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "f368a9ef-eb1b-4854-a292-c35aa50a6a93",
+          "card": "a9a49846-d8da-46d3-96ee-56fae6541b19",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "9e34fc98-706a-4304-8503-4bcde85dd7bd",
+          "card": "155399d2-ae94-4fc5-a3d3-b53fe24f7c07",
+          "suffix": "005",
+          "rarity": "secret"
+        },
+        {
+          "id": "52e5c87e-fe1d-4904-824a-93a9a504a818",
+          "card": "004e01f3-2883-47dd-bc3b-9563528a0a38",
+          "suffix": "006",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "it"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "00695cf9-d2c7-424f-b731-573c6a5a5569",
+          "card": "a9a49846-d8da-46d3-96ee-56fae6541b19",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "b850fd08-668e-4531-9d6d-84704fe77114",
+          "card": "155399d2-ae94-4fc5-a3d3-b53fe24f7c07",
+          "suffix": "005",
+          "rarity": "secret"
+        },
+        {
+          "id": "0503e831-7f10-4573-88c4-42cd12f14caa",
+          "card": "004e01f3-2883-47dd-bc3b-9563528a0a38",
+          "suffix": "006",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "de"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "268fcac3-688c-468b-9486-b41e5ed913ef",
+          "card": "a9a49846-d8da-46d3-96ee-56fae6541b19",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "fba7fb38-ff25-486c-9e5f-c5cd0fb12ff5",
+          "card": "155399d2-ae94-4fc5-a3d3-b53fe24f7c07",
+          "suffix": "005",
+          "rarity": "secret"
+        },
+        {
+          "id": "07c4278e-6314-403e-a1f5-2debcd5bd010",
+          "card": "004e01f3-2883-47dd-bc3b-9563528a0a38",
+          "suffix": "006",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "image": "https://img.yugipedia.com/8/86/CT03-PromoEN-Ver4.png",
+      "cards": [
+        {
+          "id": "2d9fa317-93dc-4121-946d-88b439053a56",
+          "card": "a9a49846-d8da-46d3-96ee-56fae6541b19",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "4b4e36ee-38bd-4436-86da-05afb471070d",
+          "card": "155399d2-ae94-4fc5-a3d3-b53fe24f7c07",
+          "suffix": "005",
+          "rarity": "secret"
+        },
+        {
+          "id": "bc8415e5-8d86-4992-aff7-a84128cffcd0",
+          "card": "004e01f3-2883-47dd-bc3b-9563528a0a38",
+          "suffix": "006",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Collectible Tins 2006 Wave 2",
+      "id": 497848
+    }
+  }
+}

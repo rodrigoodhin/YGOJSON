@@ -1,0 +1,1567 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "fb5ac283-d197-4e5e-a6b0-1d48c6a3254e",
+  "name": {
+    "en": "Animation Chronicle 2023",
+    "ja": "\u30a2\u30cb\u30e1\u30fc\u30b7\u30e7\u30f3\u30af\u30ed\u30cb\u30af\u30eb \uff12\uff10\uff12\uff13",
+    "ko": "ANIMATION CHRONICLE 2023"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "AC03-JP",
+      "date": "2023-06-10",
+      "image": "https://img.yugipedia.com/c/cf/AC03-BoosterJP.png",
+      "cardImages": {
+        "unlimited": {
+          "2a3d6a22-9a0e-432e-a40f-1f9a70d1ff96": "https://img.yugipedia.com/a/af/RightArmoftheForbiddenOne-AC03-JP-UR.png",
+          "1380754c-afc8-4ca5-868b-b61b9fb58f99": "https://img.yugipedia.com/8/84/JunkWarrior-AC03-JP-NPR.png",
+          "9b19008f-7d91-4377-b72c-53efd7627f07": "https://img.yugipedia.com/4/49/JunkWarrior-AC03-JP-QCScR.png",
+          "e032d12f-7ff0-4857-b811-0248a9d083b0": "https://img.yugipedia.com/1/15/EyeofIllusion-AC03-JP-SR.png",
+          "c293a8c2-e12c-461d-9c92-1751a65d3e3d": "https://img.yugipedia.com/b/be/EyeofIllusion-AC03-JP-ScR.png",
+          "51637407-289f-4b50-b624-dbbb4fe52020": "https://img.yugipedia.com/4/48/Kaitoptera-AC03-JP-NPR.png",
+          "d6c51ff7-f806-45dd-88c5-720a0183e699": "https://img.yugipedia.com/b/bc/Kaitoptera-AC03-JP-ScR.png",
+          "ab6cadcd-12be-4170-9688-019fac05aaea": "https://img.yugipedia.com/1/13/HornedSaurus-AC03-JP-NPR.png",
+          "d5d5a0e8-c191-41c5-b247-3f9b09f49475": "https://img.yugipedia.com/b/b7/ClorlessChaosKingofDarkWorld-AC03-JP-UR.png",
+          "436894dd-8be6-47da-88b1-8c51816aa477": "https://img.yugipedia.com/f/fd/ClorlessChaosKingofDarkWorld-AC03-JP-ScR.png",
+          "053f8fb1-10f3-480a-975b-a9f2fc42547d": "https://img.yugipedia.com/5/57/ArcanaForceXVTheFiend-AC03-JP-NPR.png",
+          "4026ead1-9719-4942-86f3-e84899a38f87": "https://img.yugipedia.com/8/82/ArcanaForceXVTheFiend-AC03-JP-ScR.png",
+          "934f97a1-23ac-4c23-9861-8cb3a51cac8c": "https://img.yugipedia.com/a/ab/Bonfire-AC03-JP-SR.png",
+          "d066b871-842a-4f9b-b8d0-92efc5761f83": "https://img.yugipedia.com/4/42/Bonfire-AC03-JP-ScR.png",
+          "a79980a8-4634-45e6-90c2-d56098287b0f": "https://img.yugipedia.com/a/a7/CombatWheel-AC03-JP-SR.png",
+          "952398e7-e415-4f59-a3a2-e8fb4b3ee566": "https://img.yugipedia.com/9/9a/AshokaPillar-AC03-JP-NPR.png",
+          "750a9614-56b6-4ba9-b5ab-dcfa4362c14c": "https://img.yugipedia.com/2/21/AshokaPillar-AC03-JP-ScR.png",
+          "17a17369-7cf3-46b1-9a31-753cd8aa64a7": "https://img.yugipedia.com/0/0c/CabreraStone-AC03-JP-NPR.png",
+          "7b56e8a9-a422-4c17-9651-8fa4b6250034": "https://img.yugipedia.com/1/12/TriangleO-AC03-JP-NPR.png",
+          "66f27118-be25-4ad4-8503-61f2cc237ff3": "https://img.yugipedia.com/d/d5/TriangleO-AC03-JP-ScR.png",
+          "b1441a9c-1850-4a23-8f5c-9d11977993c3": "https://img.yugipedia.com/2/20/TotemPole-AC03-JP-NPR.png",
+          "d2e4b213-c97f-46b0-bde9-4dec573d5a2f": "https://img.yugipedia.com/8/8d/EarthboundRelease-AC03-JP-NPR.png",
+          "9bd5702a-ccb6-4f0c-bcab-037bd75267d7": "https://img.yugipedia.com/8/8f/Number1InfectionBuzzking-AC03-JP-SR.png",
+          "3659bdc3-5e3d-4dd8-a93d-7c7e2b30404a": "https://img.yugipedia.com/c/c8/Number1InfectionBuzzking-AC03-JP-ScR.png",
+          "2e10af8f-4a53-4138-99bd-24a713a3e2ae": "https://img.yugipedia.com/6/61/Number1InfectionBuzzking-AC03-JP-CR.png",
+          "ffbc2d6d-5d62-4ce8-a49d-a4f4c91e650f": "https://img.yugipedia.com/0/05/PhotonDeltaWing-AC03-JP-SR.png",
+          "8561865d-a32a-48e5-9f4b-c4f5d6b5279b": "https://img.yugipedia.com/1/17/PhotonDeltaWing-AC03-JP-ScR.png",
+          "a7d7316f-fe54-436e-9bf8-42df909f8336": "https://img.yugipedia.com/0/0d/ArmoredXyz-AC03-JP-SR.png",
+          "dd8dd953-fe23-45e2-b335-f520e44fe365": "https://img.yugipedia.com/c/c8/ArmoredXyz-AC03-JP-CR.png",
+          "cdbbce45-a7a7-4cc9-8b78-f0733434d83d": "https://img.yugipedia.com/d/d4/RingAnnouncer-AC03-JP-NPR.png",
+          "3b5eadc4-c5cf-457d-8478-3943f80e50dd": "https://img.yugipedia.com/9/9b/EarthboundPrisonerGroundKeeper-AC03-JP-NPR.png",
+          "ca8110fa-d52f-4d77-997f-cdc498c28549": "https://img.yugipedia.com/a/ab/EarthboundPrisonerStoneSweeper-AC03-JP-SR.png",
+          "1902fd75-aaff-4a69-9362-c36c32046829": "https://img.yugipedia.com/3/33/EarthboundPrisonerStoneSweeper-AC03-JP-ScR.png",
+          "3f23f9b4-df50-4713-9281-8321fc4151c3": "https://img.yugipedia.com/8/8d/EarthboundPrisonerLineWalker-AC03-JP-NPR.png",
+          "fdc1555b-c593-4f21-9294-60926f2487fe": "https://img.yugipedia.com/c/c3/EarthboundServantGeoKraken-AC03-JP-SR.png",
+          "4100e248-a345-448e-adc5-b711c9fafc0a": "https://img.yugipedia.com/8/8c/EarthboundServantGeoGrasha-AC03-JP-UR.png",
+          "80ac26ae-047d-426c-b8d8-44562b462334": "https://img.yugipedia.com/a/a9/EarthboundServantGeoGrasha-AC03-JP-ScR.png",
+          "cab6eebe-28ff-4bb1-b3fd-5dd5385a73a2": "https://img.yugipedia.com/e/ed/EarthboundServantGeoGrasha-AC03-JP-CR.png",
+          "31c0d591-4bfd-4894-b3b8-a333c64c21c2": "https://img.yugipedia.com/8/8e/EarthboundServantGeoGremlin-AC03-JP-NPR.png",
+          "8d1f2fea-4004-470c-9f8c-a4acef1ade88": "https://img.yugipedia.com/1/1b/EarthboundServantGeoGryphon-AC03-JP-NPR.png",
+          "01ab3bda-6a91-44a3-be6a-f12692caeea4": "https://img.yugipedia.com/4/48/EarthboundServantGeoGryphon-AC03-JP-ScR.png",
+          "686a9847-325a-4255-922c-db1c8671e290": "https://img.yugipedia.com/2/2d/EarthboundPrison-AC03-JP-NPR.png",
+          "87907260-6709-44e7-887b-37832448ba34": "https://img.yugipedia.com/d/d5/EarthboundPrison-AC03-JP-ScR.png",
+          "ea29be7b-4dda-40a6-9475-5f024dcb05dc": "https://img.yugipedia.com/4/42/HarmonicSynchroFusion-AC03-JP-UR.png",
+          "56e95584-566a-4c73-83a3-7c5e81fa7783": "https://img.yugipedia.com/d/d8/HarmonicSynchroFusion-AC03-JP-ScR.png",
+          "55c8e8a6-3e98-4dec-bcd0-368c4c5a7e6d": "https://img.yugipedia.com/d/d5/HarmonicSynchroFusion-AC03-JP-CR.png",
+          "8b28a450-74fc-4b16-b605-80c7e2489585": "https://img.yugipedia.com/2/20/PhoenixGearblade-AC03-JP-NPR.png",
+          "81305352-c3f7-422d-98aa-7d970b8834f5": "https://img.yugipedia.com/8/8e/DrasticDraw-AC03-JP-NPR.png",
+          "91843c07-ec10-48d1-8b09-4e6b27c31206": "https://img.yugipedia.com/e/ef/DrasticDraw-AC03-JP-ScR.png",
+          "3c755ffa-2e6b-4859-8220-68a8f02fd9d3": "https://img.yugipedia.com/1/12/TransactionRollback-AC03-JP-NPR.png",
+          "0c273391-6810-48c3-a16d-138234c9e38c": "https://img.yugipedia.com/5/52/CodeHack-AC03-JP-NPR.png",
+          "befba9c0-66ae-4dbb-b834-fd7b338f0576": "https://img.yugipedia.com/7/76/ChimeratheFlyingMythicalBeast-AC03-JP-C.png",
+          "9803ea78-b59b-4e33-8226-89df614740a9": "https://img.yugipedia.com/c/c9/ChimeratheFlyingMythicalBeast-AC03-JP-CR.png",
+          "1ed3ad59-7648-4d3e-99df-62a07eb8c018": "https://img.yugipedia.com/7/76/GazelletheKingofMythicalBeasts-AC03-JP-C.png",
+          "b3139f99-921d-4c2d-872f-ca741b3e22ff": "https://img.yugipedia.com/3/31/Berfomet-AC03-JP-C.png",
+          "49261390-349a-404d-a473-d7e8e814af9a": "https://img.yugipedia.com/c/c7/Doppelwarrior-AC03-JP-C.png",
+          "a6aa0150-f2d9-44b3-9fa6-8b36bfb399f2": "https://img.yugipedia.com/2/24/Doppelwarrior-AC03-JP-ScR.png",
+          "c3e3887c-7130-4b8d-9465-06e7d95af07c": "https://img.yugipedia.com/b/b3/JetSynchron-AC03-JP-C.png",
+          "be0eacd2-8362-4ecc-89fc-b5a15e04714d": "https://img.yugipedia.com/3/30/JetSynchron-AC03-JP-ScR.png",
+          "0d9d6c5b-7048-44d5-a89c-7598f5781c65": "https://img.yugipedia.com/7/7d/SatelliteSynchron-AC03-JP-C.png",
+          "f927e2a5-a669-46ca-864d-7fed5a027267": "https://img.yugipedia.com/2/25/DeSynchro-AC03-JP-C.png",
+          "02b56e3e-af61-4175-bead-926fa796819c": "https://img.yugipedia.com/e/ea/SynchroChase-AC03-JP-C.png",
+          "ba0dd418-060f-4bb0-b864-b7a076af1ac5": "https://img.yugipedia.com/8/8a/EarthboundImmortalAsllapiscu-AC03-JP-C.png",
+          "7a07fffb-0a64-49b1-b7dc-d5c0495be14c": "https://img.yugipedia.com/2/22/EarthboundImmortalAsllapiscu-AC03-JP-CR.png",
+          "14385323-9d24-4651-b399-88ba7f0aed49": "https://img.yugipedia.com/a/a5/EarthboundLinewalker-AC03-JP-C.png",
+          "29e4a31f-9ea4-47c0-bbaf-2923f79f00d1": "https://img.yugipedia.com/3/3a/EarthboundGreaterLinewalker-AC03-JP-C.png",
+          "b99ddd73-c0f2-457e-aa96-e7278d2c49fd": "https://img.yugipedia.com/1/15/HundredEyesDragon-AC03-JP-C.png",
+          "20e9040f-7c6c-4d34-ae3c-47ef3205d996": "https://img.yugipedia.com/1/17/HundredEyesDragon-AC03-JP-ScR.png",
+          "adc37270-ffe3-4405-9374-5e0a89202a12": "https://img.yugipedia.com/c/c8/EarthboundGeoglyph-AC03-JP-C.png",
+          "7fad3fcf-f9bc-470a-bbb9-2e216f768c9f": "https://img.yugipedia.com/2/27/FullArmoredCrystalzeroLancer-AC03-JP-C.png",
+          "f3e51833-8db9-4a87-8024-a916207c7074": "https://img.yugipedia.com/c/c7/FullArmoredCrystalzeroLancer-AC03-JP-ScR.png",
+          "6027fbd5-beb4-46cb-b7cc-706b461b68e2": "https://img.yugipedia.com/f/f5/FullArmoredBlackRayLancer-AC03-JP-C.png",
+          "0643e28f-0933-47ab-a999-80e0ed84e79f": "https://img.yugipedia.com/8/89/SupremeKingGateZero-AC03-JP-C.png",
+          "5ad6b772-884b-45e7-bacc-0045c83ebd91": "https://img.yugipedia.com/9/91/SupremeKingGateInfinity-AC03-JP-C.png",
+          "44177851-34df-4895-85ed-0f2daa124cf1": "https://img.yugipedia.com/b/be/SupremeKingDragonDarkwurm-AC03-JP-C.png",
+          "65ba3774-a74f-491f-9a95-5cddb34a139d": "https://img.yugipedia.com/e/e2/SupremeKingDragonOddEyes-AC03-JP-C.png",
+          "94ed5f3b-399b-47d1-8cae-d1940c011fe2": "https://img.yugipedia.com/8/82/SupremeKingDragonStarvingVenom-AC03-JP-C.png",
+          "606d20af-889a-442d-b3f0-4da9406c4552": "https://img.yugipedia.com/2/23/SupremeKingDragonStarvingVenom-AC03-JP-ScR.png",
+          "997d8768-f53f-4ec9-b005-132b7302112e": "https://img.yugipedia.com/2/21/SupremeKingDragonClearWing-AC03-JP-C.png",
+          "be027004-b48b-4c81-a5bb-e8b7fca41bb6": "https://img.yugipedia.com/5/5a/SupremeKingDragonClearWing-AC03-JP-ScR.png",
+          "de4f624f-1694-4336-b3ab-6098bab367a7": "https://img.yugipedia.com/4/40/SupremeKingDragonDarkRebellion-AC03-JP-C.png",
+          "16fd64b9-5524-4e8d-a5e2-866dbc0a4c90": "https://img.yugipedia.com/b/b6/SupremeRage-AC03-JP-C.png",
+          "f342b222-91ad-4164-8e22-62877542fe18": "https://img.yugipedia.com/0/0a/AltergeistMarionetter-AC03-JP-C.png",
+          "fb790ea0-e03b-4ac0-96d0-ce2366d44127": "https://img.yugipedia.com/7/7b/AltergeistSilquitous-AC03-JP-C.png",
+          "2c828ea4-f1ba-429a-bcdb-80f52a4cd86c": "https://img.yugipedia.com/9/95/AltergeistSilquitous-AC03-JP-ScR.png",
+          "af19cca9-0f25-494c-ae73-707b86842413": "https://img.yugipedia.com/6/67/AltergeistMeluseek-AC03-JP-C.png",
+          "17ec5876-59bd-467a-9987-26ca6074eda5": "https://img.yugipedia.com/6/64/AltergeistMeluseek-AC03-JP-ScR.png",
+          "6bb9865a-ddd4-4594-9710-da4b044de0cc": "https://img.yugipedia.com/0/04/AltergeistMultifaker-AC03-JP-C.png",
+          "30ce596e-2afb-42c2-ac3c-e05fd90773ed": "https://img.yugipedia.com/e/e0/AltergeistHexstia-AC03-JP-C.png",
+          "c0474dfb-c6df-4a36-b00a-b0c35a20667d": "https://img.yugipedia.com/c/cc/AltergeistPrimebanshee-AC03-JP-C.png",
+          "d476c5d5-d4ac-47aa-9c3b-02fcd0f95a8a": "https://img.yugipedia.com/2/2e/AltergeistProtocol-AC03-JP-C.png",
+          "9af0e0d6-0e7f-472b-ab0e-2743f14f89f4": "https://img.yugipedia.com/4/4e/AltergeistProtocol-AC03-JP-ScR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "2e10af8f-4a53-4138-99bd-24a713a3e2ae": {
+            "image": "https://img.yugipedia.com/6/61/Number1InfectionBuzzking-AC03-JP-CR.png"
+          },
+          "ffbc2d6d-5d62-4ce8-a49d-a4f4c91e650f": {
+            "image": "https://img.yugipedia.com/0/05/PhotonDeltaWing-AC03-JP-SR.png"
+          },
+          "8561865d-a32a-48e5-9f4b-c4f5d6b5279b": {
+            "image": "https://img.yugipedia.com/1/17/PhotonDeltaWing-AC03-JP-ScR.png"
+          },
+          "a7d7316f-fe54-436e-9bf8-42df909f8336": {
+            "image": "https://img.yugipedia.com/0/0d/ArmoredXyz-AC03-JP-SR.png"
+          },
+          "dd8dd953-fe23-45e2-b335-f520e44fe365": {
+            "image": "https://img.yugipedia.com/c/c8/ArmoredXyz-AC03-JP-CR.png"
+          },
+          "cdbbce45-a7a7-4cc9-8b78-f0733434d83d": {
+            "image": "https://img.yugipedia.com/d/d4/RingAnnouncer-AC03-JP-NPR.png"
+          },
+          "3b5eadc4-c5cf-457d-8478-3943f80e50dd": {
+            "image": "https://img.yugipedia.com/9/9b/EarthboundPrisonerGroundKeeper-AC03-JP-NPR.png"
+          },
+          "ca8110fa-d52f-4d77-997f-cdc498c28549": {
+            "image": "https://img.yugipedia.com/a/ab/EarthboundPrisonerStoneSweeper-AC03-JP-SR.png"
+          },
+          "1902fd75-aaff-4a69-9362-c36c32046829": {
+            "image": "https://img.yugipedia.com/3/33/EarthboundPrisonerStoneSweeper-AC03-JP-ScR.png"
+          },
+          "3f23f9b4-df50-4713-9281-8321fc4151c3": {
+            "image": "https://img.yugipedia.com/8/8d/EarthboundPrisonerLineWalker-AC03-JP-NPR.png"
+          },
+          "fdc1555b-c593-4f21-9294-60926f2487fe": {
+            "image": "https://img.yugipedia.com/c/c3/EarthboundServantGeoKraken-AC03-JP-SR.png"
+          },
+          "4100e248-a345-448e-adc5-b711c9fafc0a": {
+            "image": "https://img.yugipedia.com/8/8c/EarthboundServantGeoGrasha-AC03-JP-UR.png"
+          },
+          "80ac26ae-047d-426c-b8d8-44562b462334": {
+            "image": "https://img.yugipedia.com/a/a9/EarthboundServantGeoGrasha-AC03-JP-ScR.png"
+          },
+          "cab6eebe-28ff-4bb1-b3fd-5dd5385a73a2": {
+            "image": "https://img.yugipedia.com/e/ed/EarthboundServantGeoGrasha-AC03-JP-CR.png"
+          },
+          "31c0d591-4bfd-4894-b3b8-a333c64c21c2": {
+            "image": "https://img.yugipedia.com/8/8e/EarthboundServantGeoGremlin-AC03-JP-NPR.png"
+          },
+          "8d1f2fea-4004-470c-9f8c-a4acef1ade88": {
+            "image": "https://img.yugipedia.com/1/1b/EarthboundServantGeoGryphon-AC03-JP-NPR.png"
+          },
+          "01ab3bda-6a91-44a3-be6a-f12692caeea4": {
+            "image": "https://img.yugipedia.com/4/48/EarthboundServantGeoGryphon-AC03-JP-ScR.png"
+          },
+          "686a9847-325a-4255-922c-db1c8671e290": {
+            "image": "https://img.yugipedia.com/2/2d/EarthboundPrison-AC03-JP-NPR.png"
+          },
+          "87907260-6709-44e7-887b-37832448ba34": {
+            "image": "https://img.yugipedia.com/d/d5/EarthboundPrison-AC03-JP-ScR.png"
+          },
+          "ea29be7b-4dda-40a6-9475-5f024dcb05dc": {
+            "image": "https://img.yugipedia.com/4/42/HarmonicSynchroFusion-AC03-JP-UR.png"
+          },
+          "56e95584-566a-4c73-83a3-7c5e81fa7783": {
+            "image": "https://img.yugipedia.com/d/d8/HarmonicSynchroFusion-AC03-JP-ScR.png"
+          },
+          "55c8e8a6-3e98-4dec-bcd0-368c4c5a7e6d": {
+            "image": "https://img.yugipedia.com/d/d5/HarmonicSynchroFusion-AC03-JP-CR.png"
+          },
+          "8b28a450-74fc-4b16-b605-80c7e2489585": {
+            "image": "https://img.yugipedia.com/2/20/PhoenixGearblade-AC03-JP-NPR.png"
+          },
+          "81305352-c3f7-422d-98aa-7d970b8834f5": {
+            "image": "https://img.yugipedia.com/8/8e/DrasticDraw-AC03-JP-NPR.png"
+          },
+          "91843c07-ec10-48d1-8b09-4e6b27c31206": {
+            "image": "https://img.yugipedia.com/e/ef/DrasticDraw-AC03-JP-ScR.png"
+          },
+          "3c755ffa-2e6b-4859-8220-68a8f02fd9d3": {
+            "image": "https://img.yugipedia.com/1/12/TransactionRollback-AC03-JP-NPR.png"
+          },
+          "0c273391-6810-48c3-a16d-138234c9e38c": {
+            "image": "https://img.yugipedia.com/5/52/CodeHack-AC03-JP-NPR.png"
+          },
+          "befba9c0-66ae-4dbb-b834-fd7b338f0576": {
+            "image": "https://img.yugipedia.com/7/76/ChimeratheFlyingMythicalBeast-AC03-JP-C.png"
+          },
+          "9803ea78-b59b-4e33-8226-89df614740a9": {
+            "image": "https://img.yugipedia.com/c/c9/ChimeratheFlyingMythicalBeast-AC03-JP-CR.png"
+          },
+          "1ed3ad59-7648-4d3e-99df-62a07eb8c018": {
+            "image": "https://img.yugipedia.com/7/76/GazelletheKingofMythicalBeasts-AC03-JP-C.png"
+          },
+          "b3139f99-921d-4c2d-872f-ca741b3e22ff": {
+            "image": "https://img.yugipedia.com/3/31/Berfomet-AC03-JP-C.png"
+          },
+          "49261390-349a-404d-a473-d7e8e814af9a": {
+            "image": "https://img.yugipedia.com/c/c7/Doppelwarrior-AC03-JP-C.png"
+          },
+          "a6aa0150-f2d9-44b3-9fa6-8b36bfb399f2": {
+            "image": "https://img.yugipedia.com/2/24/Doppelwarrior-AC03-JP-ScR.png"
+          },
+          "c3e3887c-7130-4b8d-9465-06e7d95af07c": {
+            "image": "https://img.yugipedia.com/b/b3/JetSynchron-AC03-JP-C.png"
+          },
+          "be0eacd2-8362-4ecc-89fc-b5a15e04714d": {
+            "image": "https://img.yugipedia.com/3/30/JetSynchron-AC03-JP-ScR.png"
+          },
+          "0d9d6c5b-7048-44d5-a89c-7598f5781c65": {
+            "image": "https://img.yugipedia.com/7/7d/SatelliteSynchron-AC03-JP-C.png"
+          },
+          "f927e2a5-a669-46ca-864d-7fed5a027267": {
+            "image": "https://img.yugipedia.com/2/25/DeSynchro-AC03-JP-C.png"
+          },
+          "02b56e3e-af61-4175-bead-926fa796819c": {
+            "image": "https://img.yugipedia.com/e/ea/SynchroChase-AC03-JP-C.png"
+          },
+          "ba0dd418-060f-4bb0-b864-b7a076af1ac5": {
+            "image": "https://img.yugipedia.com/8/8a/EarthboundImmortalAsllapiscu-AC03-JP-C.png"
+          },
+          "7a07fffb-0a64-49b1-b7dc-d5c0495be14c": {
+            "image": "https://img.yugipedia.com/2/22/EarthboundImmortalAsllapiscu-AC03-JP-CR.png"
+          },
+          "14385323-9d24-4651-b399-88ba7f0aed49": {
+            "image": "https://img.yugipedia.com/a/a5/EarthboundLinewalker-AC03-JP-C.png"
+          },
+          "29e4a31f-9ea4-47c0-bbaf-2923f79f00d1": {
+            "image": "https://img.yugipedia.com/3/3a/EarthboundGreaterLinewalker-AC03-JP-C.png"
+          },
+          "b99ddd73-c0f2-457e-aa96-e7278d2c49fd": {
+            "image": "https://img.yugipedia.com/1/15/HundredEyesDragon-AC03-JP-C.png"
+          },
+          "20e9040f-7c6c-4d34-ae3c-47ef3205d996": {
+            "image": "https://img.yugipedia.com/1/17/HundredEyesDragon-AC03-JP-ScR.png"
+          },
+          "adc37270-ffe3-4405-9374-5e0a89202a12": {
+            "image": "https://img.yugipedia.com/c/c8/EarthboundGeoglyph-AC03-JP-C.png"
+          },
+          "7fad3fcf-f9bc-470a-bbb9-2e216f768c9f": {
+            "image": "https://img.yugipedia.com/2/27/FullArmoredCrystalzeroLancer-AC03-JP-C.png"
+          },
+          "f3e51833-8db9-4a87-8024-a916207c7074": {
+            "image": "https://img.yugipedia.com/c/c7/FullArmoredCrystalzeroLancer-AC03-JP-ScR.png"
+          },
+          "6027fbd5-beb4-46cb-b7cc-706b461b68e2": {
+            "image": "https://img.yugipedia.com/f/f5/FullArmoredBlackRayLancer-AC03-JP-C.png"
+          },
+          "0643e28f-0933-47ab-a999-80e0ed84e79f": {
+            "image": "https://img.yugipedia.com/8/89/SupremeKingGateZero-AC03-JP-C.png"
+          },
+          "5ad6b772-884b-45e7-bacc-0045c83ebd91": {
+            "image": "https://img.yugipedia.com/9/91/SupremeKingGateInfinity-AC03-JP-C.png"
+          },
+          "44177851-34df-4895-85ed-0f2daa124cf1": {
+            "image": "https://img.yugipedia.com/b/be/SupremeKingDragonDarkwurm-AC03-JP-C.png"
+          },
+          "65ba3774-a74f-491f-9a95-5cddb34a139d": {
+            "image": "https://img.yugipedia.com/e/e2/SupremeKingDragonOddEyes-AC03-JP-C.png"
+          },
+          "94ed5f3b-399b-47d1-8cae-d1940c011fe2": {
+            "image": "https://img.yugipedia.com/8/82/SupremeKingDragonStarvingVenom-AC03-JP-C.png"
+          },
+          "606d20af-889a-442d-b3f0-4da9406c4552": {
+            "image": "https://img.yugipedia.com/2/23/SupremeKingDragonStarvingVenom-AC03-JP-ScR.png"
+          },
+          "2a3d6a22-9a0e-432e-a40f-1f9a70d1ff96": {
+            "image": "https://img.yugipedia.com/a/af/RightArmoftheForbiddenOne-AC03-JP-UR.png"
+          },
+          "997d8768-f53f-4ec9-b005-132b7302112e": {
+            "image": "https://img.yugipedia.com/2/21/SupremeKingDragonClearWing-AC03-JP-C.png"
+          },
+          "be027004-b48b-4c81-a5bb-e8b7fca41bb6": {
+            "image": "https://img.yugipedia.com/5/5a/SupremeKingDragonClearWing-AC03-JP-ScR.png"
+          },
+          "de4f624f-1694-4336-b3ab-6098bab367a7": {
+            "image": "https://img.yugipedia.com/4/40/SupremeKingDragonDarkRebellion-AC03-JP-C.png"
+          },
+          "16fd64b9-5524-4e8d-a5e2-866dbc0a4c90": {
+            "image": "https://img.yugipedia.com/b/b6/SupremeRage-AC03-JP-C.png"
+          },
+          "f342b222-91ad-4164-8e22-62877542fe18": {
+            "image": "https://img.yugipedia.com/0/0a/AltergeistMarionetter-AC03-JP-C.png"
+          },
+          "fb790ea0-e03b-4ac0-96d0-ce2366d44127": {
+            "image": "https://img.yugipedia.com/7/7b/AltergeistSilquitous-AC03-JP-C.png"
+          },
+          "2c828ea4-f1ba-429a-bcdb-80f52a4cd86c": {
+            "image": "https://img.yugipedia.com/9/95/AltergeistSilquitous-AC03-JP-ScR.png"
+          },
+          "af19cca9-0f25-494c-ae73-707b86842413": {
+            "image": "https://img.yugipedia.com/6/67/AltergeistMeluseek-AC03-JP-C.png"
+          },
+          "1380754c-afc8-4ca5-868b-b61b9fb58f99": {
+            "image": "https://img.yugipedia.com/8/84/JunkWarrior-AC03-JP-NPR.png"
+          },
+          "17ec5876-59bd-467a-9987-26ca6074eda5": {
+            "image": "https://img.yugipedia.com/6/64/AltergeistMeluseek-AC03-JP-ScR.png"
+          },
+          "9b19008f-7d91-4377-b72c-53efd7627f07": {
+            "image": "https://img.yugipedia.com/4/49/JunkWarrior-AC03-JP-QCScR.png"
+          },
+          "6bb9865a-ddd4-4594-9710-da4b044de0cc": {
+            "image": "https://img.yugipedia.com/0/04/AltergeistMultifaker-AC03-JP-C.png"
+          },
+          "e032d12f-7ff0-4857-b811-0248a9d083b0": {
+            "image": "https://img.yugipedia.com/1/15/EyeofIllusion-AC03-JP-SR.png"
+          },
+          "30ce596e-2afb-42c2-ac3c-e05fd90773ed": {
+            "image": "https://img.yugipedia.com/e/e0/AltergeistHexstia-AC03-JP-C.png"
+          },
+          "c293a8c2-e12c-461d-9c92-1751a65d3e3d": {
+            "image": "https://img.yugipedia.com/b/be/EyeofIllusion-AC03-JP-ScR.png"
+          },
+          "c0474dfb-c6df-4a36-b00a-b0c35a20667d": {
+            "image": "https://img.yugipedia.com/c/cc/AltergeistPrimebanshee-AC03-JP-C.png"
+          },
+          "51637407-289f-4b50-b624-dbbb4fe52020": {
+            "image": "https://img.yugipedia.com/4/48/Kaitoptera-AC03-JP-NPR.png"
+          },
+          "d476c5d5-d4ac-47aa-9c3b-02fcd0f95a8a": {
+            "image": "https://img.yugipedia.com/2/2e/AltergeistProtocol-AC03-JP-C.png"
+          },
+          "d6c51ff7-f806-45dd-88c5-720a0183e699": {
+            "image": "https://img.yugipedia.com/b/bc/Kaitoptera-AC03-JP-ScR.png"
+          },
+          "9af0e0d6-0e7f-472b-ab0e-2743f14f89f4": {
+            "image": "https://img.yugipedia.com/4/4e/AltergeistProtocol-AC03-JP-ScR.png"
+          },
+          "ab6cadcd-12be-4170-9688-019fac05aaea": {
+            "image": "https://img.yugipedia.com/1/13/HornedSaurus-AC03-JP-NPR.png"
+          },
+          "d5d5a0e8-c191-41c5-b247-3f9b09f49475": {
+            "image": "https://img.yugipedia.com/b/b7/ClorlessChaosKingofDarkWorld-AC03-JP-UR.png"
+          },
+          "436894dd-8be6-47da-88b1-8c51816aa477": {
+            "image": "https://img.yugipedia.com/f/fd/ClorlessChaosKingofDarkWorld-AC03-JP-ScR.png"
+          },
+          "053f8fb1-10f3-480a-975b-a9f2fc42547d": {
+            "image": "https://img.yugipedia.com/5/57/ArcanaForceXVTheFiend-AC03-JP-NPR.png"
+          },
+          "4026ead1-9719-4942-86f3-e84899a38f87": {
+            "image": "https://img.yugipedia.com/8/82/ArcanaForceXVTheFiend-AC03-JP-ScR.png"
+          },
+          "934f97a1-23ac-4c23-9861-8cb3a51cac8c": {
+            "image": "https://img.yugipedia.com/a/ab/Bonfire-AC03-JP-SR.png"
+          },
+          "d066b871-842a-4f9b-b8d0-92efc5761f83": {
+            "image": "https://img.yugipedia.com/4/42/Bonfire-AC03-JP-ScR.png"
+          },
+          "a79980a8-4634-45e6-90c2-d56098287b0f": {
+            "image": "https://img.yugipedia.com/a/a7/CombatWheel-AC03-JP-SR.png"
+          },
+          "952398e7-e415-4f59-a3a2-e8fb4b3ee566": {
+            "image": "https://img.yugipedia.com/9/9a/AshokaPillar-AC03-JP-NPR.png"
+          },
+          "750a9614-56b6-4ba9-b5ab-dcfa4362c14c": {
+            "image": "https://img.yugipedia.com/2/21/AshokaPillar-AC03-JP-ScR.png"
+          },
+          "17a17369-7cf3-46b1-9a31-753cd8aa64a7": {
+            "image": "https://img.yugipedia.com/0/0c/CabreraStone-AC03-JP-NPR.png"
+          },
+          "7b56e8a9-a422-4c17-9651-8fa4b6250034": {
+            "image": "https://img.yugipedia.com/1/12/TriangleO-AC03-JP-NPR.png"
+          },
+          "66f27118-be25-4ad4-8503-61f2cc237ff3": {
+            "image": "https://img.yugipedia.com/d/d5/TriangleO-AC03-JP-ScR.png"
+          },
+          "b1441a9c-1850-4a23-8f5c-9d11977993c3": {
+            "image": "https://img.yugipedia.com/2/20/TotemPole-AC03-JP-NPR.png"
+          },
+          "d2e4b213-c97f-46b0-bde9-4dec573d5a2f": {
+            "image": "https://img.yugipedia.com/8/8d/EarthboundRelease-AC03-JP-NPR.png"
+          },
+          "9bd5702a-ccb6-4f0c-bcab-037bd75267d7": {
+            "image": "https://img.yugipedia.com/8/8f/Number1InfectionBuzzking-AC03-JP-SR.png"
+          },
+          "3659bdc3-5e3d-4dd8-a93d-7c7e2b30404a": {
+            "image": "https://img.yugipedia.com/c/c8/Number1InfectionBuzzking-AC03-JP-ScR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000006810000
+        ]
+      }
+    },
+    "kr": {
+      "language": "ko",
+      "prefix": "AC03-KR",
+      "date": "2023-09-08",
+      "image": "https://img.yugipedia.com/8/8a/AC03-BoosterKR.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1010001296000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/c/cf/AC03-BoosterJP.png",
+      "cards": [
+        {
+          "id": "2a3d6a22-9a0e-432e-a40f-1f9a70d1ff96",
+          "card": "234972bf-3a2b-4af3-8862-a89257cd74d0",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1380754c-afc8-4ca5-868b-b61b9fb58f99",
+          "card": "c8cd7e26-fccd-41b6-a37c-cf75c20e5933",
+          "suffix": "000",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "9b19008f-7d91-4377-b72c-53efd7627f07",
+          "card": "c8cd7e26-fccd-41b6-a37c-cf75c20e5933",
+          "suffix": "000",
+          "rarity": "25thsecret"
+        },
+        {
+          "id": "e032d12f-7ff0-4857-b811-0248a9d083b0",
+          "card": "ba021db9-3820-4b17-8078-0376bac36761",
+          "suffix": "001",
+          "rarity": "super"
+        },
+        {
+          "id": "c293a8c2-e12c-461d-9c92-1751a65d3e3d",
+          "card": "ba021db9-3820-4b17-8078-0376bac36761",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "51637407-289f-4b50-b624-dbbb4fe52020",
+          "card": "9d671e18-8266-4beb-8952-683573536bdf",
+          "suffix": "002",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d6c51ff7-f806-45dd-88c5-720a0183e699",
+          "card": "9d671e18-8266-4beb-8952-683573536bdf",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "ab6cadcd-12be-4170-9688-019fac05aaea",
+          "card": "b91c6168-f584-4c1e-bd30-7854638d9d4d",
+          "suffix": "003",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d5d5a0e8-c191-41c5-b247-3f9b09f49475",
+          "card": "238dd359-f306-4e5c-aa69-5beccb79286f",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "436894dd-8be6-47da-88b1-8c51816aa477",
+          "card": "238dd359-f306-4e5c-aa69-5beccb79286f",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "053f8fb1-10f3-480a-975b-a9f2fc42547d",
+          "card": "2acff230-4c2d-41f2-9147-91009134579b",
+          "suffix": "005",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "4026ead1-9719-4942-86f3-e84899a38f87",
+          "card": "2acff230-4c2d-41f2-9147-91009134579b",
+          "suffix": "005",
+          "rarity": "secret"
+        },
+        {
+          "id": "934f97a1-23ac-4c23-9861-8cb3a51cac8c",
+          "card": "4e45eb18-09e6-4ddf-a4bf-fbc057cc6f7c",
+          "suffix": "006",
+          "rarity": "super"
+        },
+        {
+          "id": "d066b871-842a-4f9b-b8d0-92efc5761f83",
+          "card": "4e45eb18-09e6-4ddf-a4bf-fbc057cc6f7c",
+          "suffix": "006",
+          "rarity": "secret"
+        },
+        {
+          "id": "a79980a8-4634-45e6-90c2-d56098287b0f",
+          "card": "99c32340-1bc4-437a-b846-3678550db904",
+          "suffix": "007",
+          "rarity": "super"
+        },
+        {
+          "id": "952398e7-e415-4f59-a3a2-e8fb4b3ee566",
+          "card": "ea222e1d-4a54-4478-ab05-bb616de440d1",
+          "suffix": "008",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "750a9614-56b6-4ba9-b5ab-dcfa4362c14c",
+          "card": "ea222e1d-4a54-4478-ab05-bb616de440d1",
+          "suffix": "008",
+          "rarity": "secret"
+        },
+        {
+          "id": "17a17369-7cf3-46b1-9a31-753cd8aa64a7",
+          "card": "9ad7ba6d-ce0b-4c64-869b-b3fc351be405",
+          "suffix": "009",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "7b56e8a9-a422-4c17-9651-8fa4b6250034",
+          "card": "55de5303-a09e-4705-8d01-ffbdadffc27f",
+          "suffix": "010",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "66f27118-be25-4ad4-8503-61f2cc237ff3",
+          "card": "55de5303-a09e-4705-8d01-ffbdadffc27f",
+          "suffix": "010",
+          "rarity": "secret"
+        },
+        {
+          "id": "b1441a9c-1850-4a23-8f5c-9d11977993c3",
+          "card": "a34109f7-7ee0-413e-8d1b-6250067d97fa",
+          "suffix": "011",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d2e4b213-c97f-46b0-bde9-4dec573d5a2f",
+          "card": "49a26329-1462-49bf-adec-b5e7eebcee50",
+          "suffix": "012",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "9bd5702a-ccb6-4f0c-bcab-037bd75267d7",
+          "card": "6ffed7de-43ba-4117-9515-e77818770d61",
+          "suffix": "013",
+          "rarity": "super"
+        },
+        {
+          "id": "3659bdc3-5e3d-4dd8-a93d-7c7e2b30404a",
+          "card": "6ffed7de-43ba-4117-9515-e77818770d61",
+          "suffix": "013",
+          "rarity": "secret"
+        },
+        {
+          "id": "2e10af8f-4a53-4138-99bd-24a713a3e2ae",
+          "card": "6ffed7de-43ba-4117-9515-e77818770d61",
+          "suffix": "013",
+          "rarity": "collectors"
+        },
+        {
+          "id": "ffbc2d6d-5d62-4ce8-a49d-a4f4c91e650f",
+          "card": "105f1fe6-8d8b-480c-bd55-bb7642a2f231",
+          "suffix": "014",
+          "rarity": "super"
+        },
+        {
+          "id": "8561865d-a32a-48e5-9f4b-c4f5d6b5279b",
+          "card": "105f1fe6-8d8b-480c-bd55-bb7642a2f231",
+          "suffix": "014",
+          "rarity": "secret"
+        },
+        {
+          "id": "a7d7316f-fe54-436e-9bf8-42df909f8336",
+          "card": "c602c249-5fd2-44ad-8ea1-9d2111a51999",
+          "suffix": "015",
+          "rarity": "super"
+        },
+        {
+          "id": "dd8dd953-fe23-45e2-b335-f520e44fe365",
+          "card": "c602c249-5fd2-44ad-8ea1-9d2111a51999",
+          "suffix": "015",
+          "rarity": "collectors"
+        },
+        {
+          "id": "cdbbce45-a7a7-4cc9-8b78-f0733434d83d",
+          "card": "d5dcefc3-d245-41a5-887d-dcde7ec550bf",
+          "suffix": "016",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "3b5eadc4-c5cf-457d-8478-3943f80e50dd",
+          "card": "824e8488-ab20-445e-a4f2-22f8af6c3642",
+          "suffix": "017",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "ca8110fa-d52f-4d77-997f-cdc498c28549",
+          "card": "c2a56077-fbe4-4470-be9c-424561dee98c",
+          "suffix": "018",
+          "rarity": "super"
+        },
+        {
+          "id": "1902fd75-aaff-4a69-9362-c36c32046829",
+          "card": "c2a56077-fbe4-4470-be9c-424561dee98c",
+          "suffix": "018",
+          "rarity": "secret"
+        },
+        {
+          "id": "3f23f9b4-df50-4713-9281-8321fc4151c3",
+          "card": "e5df7631-415c-4664-b0eb-75af6b5f4084",
+          "suffix": "019",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "fdc1555b-c593-4f21-9294-60926f2487fe",
+          "card": "b639a855-65b4-4ed2-8a69-632eccf4e69a",
+          "suffix": "020",
+          "rarity": "super"
+        },
+        {
+          "id": "4100e248-a345-448e-adc5-b711c9fafc0a",
+          "card": "dbef1494-8b04-48ca-a83b-276ab4e5ca9f",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "80ac26ae-047d-426c-b8d8-44562b462334",
+          "card": "dbef1494-8b04-48ca-a83b-276ab4e5ca9f",
+          "suffix": "021",
+          "rarity": "secret"
+        },
+        {
+          "id": "cab6eebe-28ff-4bb1-b3fd-5dd5385a73a2",
+          "card": "dbef1494-8b04-48ca-a83b-276ab4e5ca9f",
+          "suffix": "021",
+          "rarity": "collectors"
+        },
+        {
+          "id": "31c0d591-4bfd-4894-b3b8-a333c64c21c2",
+          "card": "307121ac-dab2-4ea0-b7da-e7f94aa4ae50",
+          "suffix": "022",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "8d1f2fea-4004-470c-9f8c-a4acef1ade88",
+          "card": "ed14777b-8b9d-4f4d-bf1f-fb95abd1c1e2",
+          "suffix": "023",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "01ab3bda-6a91-44a3-be6a-f12692caeea4",
+          "card": "ed14777b-8b9d-4f4d-bf1f-fb95abd1c1e2",
+          "suffix": "023",
+          "rarity": "secret"
+        },
+        {
+          "id": "686a9847-325a-4255-922c-db1c8671e290",
+          "card": "57d53a1e-acce-466f-9024-0f0b2bf314ae",
+          "suffix": "024",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "87907260-6709-44e7-887b-37832448ba34",
+          "card": "57d53a1e-acce-466f-9024-0f0b2bf314ae",
+          "suffix": "024",
+          "rarity": "secret"
+        },
+        {
+          "id": "ea29be7b-4dda-40a6-9475-5f024dcb05dc",
+          "card": "c10e24a8-9fa2-4da9-81ef-01a0ec303306",
+          "suffix": "025",
+          "rarity": "ultra"
+        },
+        {
+          "id": "56e95584-566a-4c73-83a3-7c5e81fa7783",
+          "card": "c10e24a8-9fa2-4da9-81ef-01a0ec303306",
+          "suffix": "025",
+          "rarity": "secret"
+        },
+        {
+          "id": "55c8e8a6-3e98-4dec-bcd0-368c4c5a7e6d",
+          "card": "c10e24a8-9fa2-4da9-81ef-01a0ec303306",
+          "suffix": "025",
+          "rarity": "collectors"
+        },
+        {
+          "id": "8b28a450-74fc-4b16-b605-80c7e2489585",
+          "card": "c8a8c511-009c-4145-a3e7-0be2fc155491",
+          "suffix": "026",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "81305352-c3f7-422d-98aa-7d970b8834f5",
+          "card": "fe66bb54-4a10-40eb-a1fc-1c2faf5ffa65",
+          "suffix": "027",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "91843c07-ec10-48d1-8b09-4e6b27c31206",
+          "card": "fe66bb54-4a10-40eb-a1fc-1c2faf5ffa65",
+          "suffix": "027",
+          "rarity": "secret"
+        },
+        {
+          "id": "3c755ffa-2e6b-4859-8220-68a8f02fd9d3",
+          "card": "a0c7aeb3-b150-4e7a-8513-c506e5c7ee82",
+          "suffix": "028",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "0c273391-6810-48c3-a16d-138234c9e38c",
+          "card": "138d511d-ac38-4f7d-96ae-bec96187f27a",
+          "suffix": "029",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "befba9c0-66ae-4dbb-b834-fd7b338f0576",
+          "card": "58689d68-7d53-4507-a153-251ea66bbb73",
+          "suffix": "030",
+          "rarity": "common"
+        },
+        {
+          "id": "9803ea78-b59b-4e33-8226-89df614740a9",
+          "card": "58689d68-7d53-4507-a153-251ea66bbb73",
+          "suffix": "030",
+          "rarity": "collectors"
+        },
+        {
+          "id": "1ed3ad59-7648-4d3e-99df-62a07eb8c018",
+          "card": "b3ab78a6-9da3-4043-b055-b9549fdd42c3",
+          "suffix": "031",
+          "rarity": "common"
+        },
+        {
+          "id": "b3139f99-921d-4c2d-872f-ca741b3e22ff",
+          "card": "3d3d2da3-7da8-4e28-9bbd-c76ede475644",
+          "suffix": "032",
+          "rarity": "common"
+        },
+        {
+          "id": "49261390-349a-404d-a473-d7e8e814af9a",
+          "card": "310c1dbe-4c59-4f24-9564-4cee69d0da2c",
+          "suffix": "033",
+          "rarity": "common"
+        },
+        {
+          "id": "a6aa0150-f2d9-44b3-9fa6-8b36bfb399f2",
+          "card": "310c1dbe-4c59-4f24-9564-4cee69d0da2c",
+          "suffix": "033",
+          "rarity": "secret"
+        },
+        {
+          "id": "c3e3887c-7130-4b8d-9465-06e7d95af07c",
+          "card": "f1229f7f-99cb-49a9-b57a-b36e0c16f7d6",
+          "suffix": "034",
+          "rarity": "common"
+        },
+        {
+          "id": "be0eacd2-8362-4ecc-89fc-b5a15e04714d",
+          "card": "f1229f7f-99cb-49a9-b57a-b36e0c16f7d6",
+          "suffix": "034",
+          "rarity": "secret"
+        },
+        {
+          "id": "0d9d6c5b-7048-44d5-a89c-7598f5781c65",
+          "card": "f6cf5b92-c779-4281-ac2d-2c471836d449",
+          "suffix": "035",
+          "rarity": "common"
+        },
+        {
+          "id": "f927e2a5-a669-46ca-864d-7fed5a027267",
+          "card": "84988225-533c-476e-ba54-483b452ea698",
+          "suffix": "036",
+          "rarity": "common"
+        },
+        {
+          "id": "02b56e3e-af61-4175-bead-926fa796819c",
+          "card": "deb182da-6199-4124-b8cd-19a7a1977446",
+          "suffix": "037",
+          "rarity": "common"
+        },
+        {
+          "id": "ba0dd418-060f-4bb0-b864-b7a076af1ac5",
+          "card": "0b12f605-ff49-4c1a-bb4b-05177b71999a",
+          "suffix": "038",
+          "rarity": "common"
+        },
+        {
+          "id": "7a07fffb-0a64-49b1-b7dc-d5c0495be14c",
+          "card": "0b12f605-ff49-4c1a-bb4b-05177b71999a",
+          "suffix": "038",
+          "rarity": "collectors"
+        },
+        {
+          "id": "14385323-9d24-4651-b399-88ba7f0aed49",
+          "card": "ff239664-11da-43ba-8820-2d38e369ffa0",
+          "suffix": "039",
+          "rarity": "common"
+        },
+        {
+          "id": "29e4a31f-9ea4-47c0-bbaf-2923f79f00d1",
+          "card": "9b919927-00ee-4ee2-a28b-fa9972543e3b",
+          "suffix": "040",
+          "rarity": "common"
+        },
+        {
+          "id": "b99ddd73-c0f2-457e-aa96-e7278d2c49fd",
+          "card": "7339fa6c-fb88-4781-b60c-d23c6b48246d",
+          "suffix": "041",
+          "rarity": "common"
+        },
+        {
+          "id": "20e9040f-7c6c-4d34-ae3c-47ef3205d996",
+          "card": "7339fa6c-fb88-4781-b60c-d23c6b48246d",
+          "suffix": "041",
+          "rarity": "secret"
+        },
+        {
+          "id": "adc37270-ffe3-4405-9374-5e0a89202a12",
+          "card": "11223a05-2483-48e2-a60a-ac2acae3357a",
+          "suffix": "042",
+          "rarity": "common"
+        },
+        {
+          "id": "7fad3fcf-f9bc-470a-bbb9-2e216f768c9f",
+          "card": "1ecb4e08-357e-48f5-b231-6a67087e9c09",
+          "suffix": "043",
+          "rarity": "common"
+        },
+        {
+          "id": "f3e51833-8db9-4a87-8024-a916207c7074",
+          "card": "1ecb4e08-357e-48f5-b231-6a67087e9c09",
+          "suffix": "043",
+          "rarity": "secret"
+        },
+        {
+          "id": "6027fbd5-beb4-46cb-b7cc-706b461b68e2",
+          "card": "a07edf16-082a-4501-a136-15b50bd5d181",
+          "suffix": "044",
+          "rarity": "common"
+        },
+        {
+          "id": "0643e28f-0933-47ab-a999-80e0ed84e79f",
+          "card": "05ece197-e83c-4825-ac86-59ed090ddeea",
+          "suffix": "045",
+          "rarity": "common"
+        },
+        {
+          "id": "5ad6b772-884b-45e7-bacc-0045c83ebd91",
+          "card": "650b1335-2148-4ab3-9412-8d3546dcd78b",
+          "suffix": "046",
+          "rarity": "common"
+        },
+        {
+          "id": "44177851-34df-4895-85ed-0f2daa124cf1",
+          "card": "693af156-1a03-417e-95ed-a525eadf3528",
+          "suffix": "047",
+          "rarity": "common"
+        },
+        {
+          "id": "65ba3774-a74f-491f-9a95-5cddb34a139d",
+          "card": "bd87f1a5-905a-4cb8-a576-fac93ff29fc5",
+          "suffix": "048",
+          "rarity": "common"
+        },
+        {
+          "id": "94ed5f3b-399b-47d1-8cae-d1940c011fe2",
+          "card": "d2ebb7fa-8e99-4755-a4c0-b4a66560e76d",
+          "suffix": "049",
+          "rarity": "common"
+        },
+        {
+          "id": "606d20af-889a-442d-b3f0-4da9406c4552",
+          "card": "d2ebb7fa-8e99-4755-a4c0-b4a66560e76d",
+          "suffix": "049",
+          "rarity": "secret"
+        },
+        {
+          "id": "997d8768-f53f-4ec9-b005-132b7302112e",
+          "card": "c0d6c2ef-695f-412e-a3c3-d13303500fdd",
+          "suffix": "050",
+          "rarity": "common"
+        },
+        {
+          "id": "be027004-b48b-4c81-a5bb-e8b7fca41bb6",
+          "card": "c0d6c2ef-695f-412e-a3c3-d13303500fdd",
+          "suffix": "050",
+          "rarity": "secret"
+        },
+        {
+          "id": "de4f624f-1694-4336-b3ab-6098bab367a7",
+          "card": "0a0c959f-3e0e-4219-85ed-79fb0a291140",
+          "suffix": "051",
+          "rarity": "common"
+        },
+        {
+          "id": "16fd64b9-5524-4e8d-a5e2-866dbc0a4c90",
+          "card": "45c7b873-aa70-4921-9770-d1542e789522",
+          "suffix": "052",
+          "rarity": "common"
+        },
+        {
+          "id": "f342b222-91ad-4164-8e22-62877542fe18",
+          "card": "17f4c2d6-48df-4cb7-8ac6-e742cd148851",
+          "suffix": "053",
+          "rarity": "common"
+        },
+        {
+          "id": "fb790ea0-e03b-4ac0-96d0-ce2366d44127",
+          "card": "ad819cf7-5944-4466-b7ea-e04847d601d7",
+          "suffix": "054",
+          "rarity": "common"
+        },
+        {
+          "id": "2c828ea4-f1ba-429a-bcdb-80f52a4cd86c",
+          "card": "ad819cf7-5944-4466-b7ea-e04847d601d7",
+          "suffix": "054",
+          "rarity": "secret"
+        },
+        {
+          "id": "af19cca9-0f25-494c-ae73-707b86842413",
+          "card": "5d2c742e-eb66-47ea-96ea-d148c8430063",
+          "suffix": "055",
+          "rarity": "common"
+        },
+        {
+          "id": "17ec5876-59bd-467a-9987-26ca6074eda5",
+          "card": "5d2c742e-eb66-47ea-96ea-d148c8430063",
+          "suffix": "055",
+          "rarity": "secret"
+        },
+        {
+          "id": "6bb9865a-ddd4-4594-9710-da4b044de0cc",
+          "card": "a2a8fc0e-f512-456e-af70-188d8e1b1a33",
+          "suffix": "056",
+          "rarity": "common"
+        },
+        {
+          "id": "30ce596e-2afb-42c2-ac3c-e05fd90773ed",
+          "card": "4ccf3a54-a8d8-4c7d-905b-0a3f59011ab8",
+          "suffix": "057",
+          "rarity": "common"
+        },
+        {
+          "id": "c0474dfb-c6df-4a36-b00a-b0c35a20667d",
+          "card": "52b70882-35af-4311-bdee-b68dfaee68b3",
+          "suffix": "058",
+          "rarity": "common"
+        },
+        {
+          "id": "d476c5d5-d4ac-47aa-9c3b-02fcd0f95a8a",
+          "card": "d97f3d6d-add1-4417-9ffa-74cd39772e35",
+          "suffix": "059",
+          "rarity": "common"
+        },
+        {
+          "id": "9af0e0d6-0e7f-472b-ab0e-2743f14f89f4",
+          "card": "d97f3d6d-add1-4417-9ffa-74cd39772e35",
+          "suffix": "059",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/8/8a/AC03-BoosterKR.png",
+      "cards": [
+        {
+          "id": "0a811e11-7849-4ca8-b602-a0447069727e",
+          "card": "234972bf-3a2b-4af3-8862-a89257cd74d0",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1380754c-afc8-4ca5-868b-b61b9fb58f99",
+          "card": "c8cd7e26-fccd-41b6-a37c-cf75c20e5933",
+          "suffix": "000",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "9b19008f-7d91-4377-b72c-53efd7627f07",
+          "card": "c8cd7e26-fccd-41b6-a37c-cf75c20e5933",
+          "suffix": "000",
+          "rarity": "25thsecret"
+        },
+        {
+          "id": "e032d12f-7ff0-4857-b811-0248a9d083b0",
+          "card": "ba021db9-3820-4b17-8078-0376bac36761",
+          "suffix": "001",
+          "rarity": "super"
+        },
+        {
+          "id": "c293a8c2-e12c-461d-9c92-1751a65d3e3d",
+          "card": "ba021db9-3820-4b17-8078-0376bac36761",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "51637407-289f-4b50-b624-dbbb4fe52020",
+          "card": "9d671e18-8266-4beb-8952-683573536bdf",
+          "suffix": "002",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d6c51ff7-f806-45dd-88c5-720a0183e699",
+          "card": "9d671e18-8266-4beb-8952-683573536bdf",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "ab6cadcd-12be-4170-9688-019fac05aaea",
+          "card": "b91c6168-f584-4c1e-bd30-7854638d9d4d",
+          "suffix": "003",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d5d5a0e8-c191-41c5-b247-3f9b09f49475",
+          "card": "238dd359-f306-4e5c-aa69-5beccb79286f",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "436894dd-8be6-47da-88b1-8c51816aa477",
+          "card": "238dd359-f306-4e5c-aa69-5beccb79286f",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "053f8fb1-10f3-480a-975b-a9f2fc42547d",
+          "card": "2acff230-4c2d-41f2-9147-91009134579b",
+          "suffix": "005",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "4026ead1-9719-4942-86f3-e84899a38f87",
+          "card": "2acff230-4c2d-41f2-9147-91009134579b",
+          "suffix": "005",
+          "rarity": "secret"
+        },
+        {
+          "id": "934f97a1-23ac-4c23-9861-8cb3a51cac8c",
+          "card": "4e45eb18-09e6-4ddf-a4bf-fbc057cc6f7c",
+          "suffix": "006",
+          "rarity": "super"
+        },
+        {
+          "id": "d066b871-842a-4f9b-b8d0-92efc5761f83",
+          "card": "4e45eb18-09e6-4ddf-a4bf-fbc057cc6f7c",
+          "suffix": "006",
+          "rarity": "secret"
+        },
+        {
+          "id": "a79980a8-4634-45e6-90c2-d56098287b0f",
+          "card": "99c32340-1bc4-437a-b846-3678550db904",
+          "suffix": "007",
+          "rarity": "super"
+        },
+        {
+          "id": "952398e7-e415-4f59-a3a2-e8fb4b3ee566",
+          "card": "ea222e1d-4a54-4478-ab05-bb616de440d1",
+          "suffix": "008",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "750a9614-56b6-4ba9-b5ab-dcfa4362c14c",
+          "card": "ea222e1d-4a54-4478-ab05-bb616de440d1",
+          "suffix": "008",
+          "rarity": "secret"
+        },
+        {
+          "id": "17a17369-7cf3-46b1-9a31-753cd8aa64a7",
+          "card": "9ad7ba6d-ce0b-4c64-869b-b3fc351be405",
+          "suffix": "009",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "7b56e8a9-a422-4c17-9651-8fa4b6250034",
+          "card": "55de5303-a09e-4705-8d01-ffbdadffc27f",
+          "suffix": "010",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "66f27118-be25-4ad4-8503-61f2cc237ff3",
+          "card": "55de5303-a09e-4705-8d01-ffbdadffc27f",
+          "suffix": "010",
+          "rarity": "secret"
+        },
+        {
+          "id": "b1441a9c-1850-4a23-8f5c-9d11977993c3",
+          "card": "a34109f7-7ee0-413e-8d1b-6250067d97fa",
+          "suffix": "011",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d2e4b213-c97f-46b0-bde9-4dec573d5a2f",
+          "card": "49a26329-1462-49bf-adec-b5e7eebcee50",
+          "suffix": "012",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "9bd5702a-ccb6-4f0c-bcab-037bd75267d7",
+          "card": "6ffed7de-43ba-4117-9515-e77818770d61",
+          "suffix": "013",
+          "rarity": "super"
+        },
+        {
+          "id": "3659bdc3-5e3d-4dd8-a93d-7c7e2b30404a",
+          "card": "6ffed7de-43ba-4117-9515-e77818770d61",
+          "suffix": "013",
+          "rarity": "secret"
+        },
+        {
+          "id": "2e10af8f-4a53-4138-99bd-24a713a3e2ae",
+          "card": "6ffed7de-43ba-4117-9515-e77818770d61",
+          "suffix": "013",
+          "rarity": "collectors"
+        },
+        {
+          "id": "ffbc2d6d-5d62-4ce8-a49d-a4f4c91e650f",
+          "card": "105f1fe6-8d8b-480c-bd55-bb7642a2f231",
+          "suffix": "014",
+          "rarity": "super"
+        },
+        {
+          "id": "8561865d-a32a-48e5-9f4b-c4f5d6b5279b",
+          "card": "105f1fe6-8d8b-480c-bd55-bb7642a2f231",
+          "suffix": "014",
+          "rarity": "secret"
+        },
+        {
+          "id": "a7d7316f-fe54-436e-9bf8-42df909f8336",
+          "card": "c602c249-5fd2-44ad-8ea1-9d2111a51999",
+          "suffix": "015",
+          "rarity": "super"
+        },
+        {
+          "id": "dd8dd953-fe23-45e2-b335-f520e44fe365",
+          "card": "c602c249-5fd2-44ad-8ea1-9d2111a51999",
+          "suffix": "015",
+          "rarity": "collectors"
+        },
+        {
+          "id": "cdbbce45-a7a7-4cc9-8b78-f0733434d83d",
+          "card": "d5dcefc3-d245-41a5-887d-dcde7ec550bf",
+          "suffix": "016",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "3b5eadc4-c5cf-457d-8478-3943f80e50dd",
+          "card": "824e8488-ab20-445e-a4f2-22f8af6c3642",
+          "suffix": "017",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "ca8110fa-d52f-4d77-997f-cdc498c28549",
+          "card": "c2a56077-fbe4-4470-be9c-424561dee98c",
+          "suffix": "018",
+          "rarity": "super"
+        },
+        {
+          "id": "1902fd75-aaff-4a69-9362-c36c32046829",
+          "card": "c2a56077-fbe4-4470-be9c-424561dee98c",
+          "suffix": "018",
+          "rarity": "secret"
+        },
+        {
+          "id": "3f23f9b4-df50-4713-9281-8321fc4151c3",
+          "card": "e5df7631-415c-4664-b0eb-75af6b5f4084",
+          "suffix": "019",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "fdc1555b-c593-4f21-9294-60926f2487fe",
+          "card": "b639a855-65b4-4ed2-8a69-632eccf4e69a",
+          "suffix": "020",
+          "rarity": "super"
+        },
+        {
+          "id": "4100e248-a345-448e-adc5-b711c9fafc0a",
+          "card": "dbef1494-8b04-48ca-a83b-276ab4e5ca9f",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "80ac26ae-047d-426c-b8d8-44562b462334",
+          "card": "dbef1494-8b04-48ca-a83b-276ab4e5ca9f",
+          "suffix": "021",
+          "rarity": "secret"
+        },
+        {
+          "id": "cab6eebe-28ff-4bb1-b3fd-5dd5385a73a2",
+          "card": "dbef1494-8b04-48ca-a83b-276ab4e5ca9f",
+          "suffix": "021",
+          "rarity": "collectors"
+        },
+        {
+          "id": "31c0d591-4bfd-4894-b3b8-a333c64c21c2",
+          "card": "307121ac-dab2-4ea0-b7da-e7f94aa4ae50",
+          "suffix": "022",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "8d1f2fea-4004-470c-9f8c-a4acef1ade88",
+          "card": "ed14777b-8b9d-4f4d-bf1f-fb95abd1c1e2",
+          "suffix": "023",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "01ab3bda-6a91-44a3-be6a-f12692caeea4",
+          "card": "ed14777b-8b9d-4f4d-bf1f-fb95abd1c1e2",
+          "suffix": "023",
+          "rarity": "secret"
+        },
+        {
+          "id": "686a9847-325a-4255-922c-db1c8671e290",
+          "card": "57d53a1e-acce-466f-9024-0f0b2bf314ae",
+          "suffix": "024",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "87907260-6709-44e7-887b-37832448ba34",
+          "card": "57d53a1e-acce-466f-9024-0f0b2bf314ae",
+          "suffix": "024",
+          "rarity": "secret"
+        },
+        {
+          "id": "ea29be7b-4dda-40a6-9475-5f024dcb05dc",
+          "card": "c10e24a8-9fa2-4da9-81ef-01a0ec303306",
+          "suffix": "025",
+          "rarity": "ultra"
+        },
+        {
+          "id": "56e95584-566a-4c73-83a3-7c5e81fa7783",
+          "card": "c10e24a8-9fa2-4da9-81ef-01a0ec303306",
+          "suffix": "025",
+          "rarity": "secret"
+        },
+        {
+          "id": "55c8e8a6-3e98-4dec-bcd0-368c4c5a7e6d",
+          "card": "c10e24a8-9fa2-4da9-81ef-01a0ec303306",
+          "suffix": "025",
+          "rarity": "collectors"
+        },
+        {
+          "id": "8b28a450-74fc-4b16-b605-80c7e2489585",
+          "card": "c8a8c511-009c-4145-a3e7-0be2fc155491",
+          "suffix": "026",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "81305352-c3f7-422d-98aa-7d970b8834f5",
+          "card": "fe66bb54-4a10-40eb-a1fc-1c2faf5ffa65",
+          "suffix": "027",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "91843c07-ec10-48d1-8b09-4e6b27c31206",
+          "card": "fe66bb54-4a10-40eb-a1fc-1c2faf5ffa65",
+          "suffix": "027",
+          "rarity": "secret"
+        },
+        {
+          "id": "3c755ffa-2e6b-4859-8220-68a8f02fd9d3",
+          "card": "a0c7aeb3-b150-4e7a-8513-c506e5c7ee82",
+          "suffix": "028",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "0c273391-6810-48c3-a16d-138234c9e38c",
+          "card": "138d511d-ac38-4f7d-96ae-bec96187f27a",
+          "suffix": "029",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "befba9c0-66ae-4dbb-b834-fd7b338f0576",
+          "card": "58689d68-7d53-4507-a153-251ea66bbb73",
+          "suffix": "030",
+          "rarity": "common"
+        },
+        {
+          "id": "9803ea78-b59b-4e33-8226-89df614740a9",
+          "card": "58689d68-7d53-4507-a153-251ea66bbb73",
+          "suffix": "030",
+          "rarity": "collectors"
+        },
+        {
+          "id": "1ed3ad59-7648-4d3e-99df-62a07eb8c018",
+          "card": "b3ab78a6-9da3-4043-b055-b9549fdd42c3",
+          "suffix": "031",
+          "rarity": "common"
+        },
+        {
+          "id": "b3139f99-921d-4c2d-872f-ca741b3e22ff",
+          "card": "3d3d2da3-7da8-4e28-9bbd-c76ede475644",
+          "suffix": "032",
+          "rarity": "common"
+        },
+        {
+          "id": "49261390-349a-404d-a473-d7e8e814af9a",
+          "card": "310c1dbe-4c59-4f24-9564-4cee69d0da2c",
+          "suffix": "033",
+          "rarity": "common"
+        },
+        {
+          "id": "a6aa0150-f2d9-44b3-9fa6-8b36bfb399f2",
+          "card": "310c1dbe-4c59-4f24-9564-4cee69d0da2c",
+          "suffix": "033",
+          "rarity": "secret"
+        },
+        {
+          "id": "c3e3887c-7130-4b8d-9465-06e7d95af07c",
+          "card": "f1229f7f-99cb-49a9-b57a-b36e0c16f7d6",
+          "suffix": "034",
+          "rarity": "common"
+        },
+        {
+          "id": "be0eacd2-8362-4ecc-89fc-b5a15e04714d",
+          "card": "f1229f7f-99cb-49a9-b57a-b36e0c16f7d6",
+          "suffix": "034",
+          "rarity": "secret"
+        },
+        {
+          "id": "0d9d6c5b-7048-44d5-a89c-7598f5781c65",
+          "card": "f6cf5b92-c779-4281-ac2d-2c471836d449",
+          "suffix": "035",
+          "rarity": "common"
+        },
+        {
+          "id": "f927e2a5-a669-46ca-864d-7fed5a027267",
+          "card": "84988225-533c-476e-ba54-483b452ea698",
+          "suffix": "036",
+          "rarity": "common"
+        },
+        {
+          "id": "02b56e3e-af61-4175-bead-926fa796819c",
+          "card": "deb182da-6199-4124-b8cd-19a7a1977446",
+          "suffix": "037",
+          "rarity": "common"
+        },
+        {
+          "id": "ba0dd418-060f-4bb0-b864-b7a076af1ac5",
+          "card": "0b12f605-ff49-4c1a-bb4b-05177b71999a",
+          "suffix": "038",
+          "rarity": "common"
+        },
+        {
+          "id": "7a07fffb-0a64-49b1-b7dc-d5c0495be14c",
+          "card": "0b12f605-ff49-4c1a-bb4b-05177b71999a",
+          "suffix": "038",
+          "rarity": "collectors"
+        },
+        {
+          "id": "14385323-9d24-4651-b399-88ba7f0aed49",
+          "card": "ff239664-11da-43ba-8820-2d38e369ffa0",
+          "suffix": "039",
+          "rarity": "common"
+        },
+        {
+          "id": "29e4a31f-9ea4-47c0-bbaf-2923f79f00d1",
+          "card": "9b919927-00ee-4ee2-a28b-fa9972543e3b",
+          "suffix": "040",
+          "rarity": "common"
+        },
+        {
+          "id": "b99ddd73-c0f2-457e-aa96-e7278d2c49fd",
+          "card": "7339fa6c-fb88-4781-b60c-d23c6b48246d",
+          "suffix": "041",
+          "rarity": "common"
+        },
+        {
+          "id": "20e9040f-7c6c-4d34-ae3c-47ef3205d996",
+          "card": "7339fa6c-fb88-4781-b60c-d23c6b48246d",
+          "suffix": "041",
+          "rarity": "secret"
+        },
+        {
+          "id": "adc37270-ffe3-4405-9374-5e0a89202a12",
+          "card": "11223a05-2483-48e2-a60a-ac2acae3357a",
+          "suffix": "042",
+          "rarity": "common"
+        },
+        {
+          "id": "7fad3fcf-f9bc-470a-bbb9-2e216f768c9f",
+          "card": "1ecb4e08-357e-48f5-b231-6a67087e9c09",
+          "suffix": "043",
+          "rarity": "common"
+        },
+        {
+          "id": "f3e51833-8db9-4a87-8024-a916207c7074",
+          "card": "1ecb4e08-357e-48f5-b231-6a67087e9c09",
+          "suffix": "043",
+          "rarity": "secret"
+        },
+        {
+          "id": "6027fbd5-beb4-46cb-b7cc-706b461b68e2",
+          "card": "a07edf16-082a-4501-a136-15b50bd5d181",
+          "suffix": "044",
+          "rarity": "common"
+        },
+        {
+          "id": "0643e28f-0933-47ab-a999-80e0ed84e79f",
+          "card": "05ece197-e83c-4825-ac86-59ed090ddeea",
+          "suffix": "045",
+          "rarity": "common"
+        },
+        {
+          "id": "5ad6b772-884b-45e7-bacc-0045c83ebd91",
+          "card": "650b1335-2148-4ab3-9412-8d3546dcd78b",
+          "suffix": "046",
+          "rarity": "common"
+        },
+        {
+          "id": "44177851-34df-4895-85ed-0f2daa124cf1",
+          "card": "693af156-1a03-417e-95ed-a525eadf3528",
+          "suffix": "047",
+          "rarity": "common"
+        },
+        {
+          "id": "65ba3774-a74f-491f-9a95-5cddb34a139d",
+          "card": "bd87f1a5-905a-4cb8-a576-fac93ff29fc5",
+          "suffix": "048",
+          "rarity": "common"
+        },
+        {
+          "id": "94ed5f3b-399b-47d1-8cae-d1940c011fe2",
+          "card": "d2ebb7fa-8e99-4755-a4c0-b4a66560e76d",
+          "suffix": "049",
+          "rarity": "common"
+        },
+        {
+          "id": "606d20af-889a-442d-b3f0-4da9406c4552",
+          "card": "d2ebb7fa-8e99-4755-a4c0-b4a66560e76d",
+          "suffix": "049",
+          "rarity": "secret"
+        },
+        {
+          "id": "997d8768-f53f-4ec9-b005-132b7302112e",
+          "card": "c0d6c2ef-695f-412e-a3c3-d13303500fdd",
+          "suffix": "050",
+          "rarity": "common"
+        },
+        {
+          "id": "be027004-b48b-4c81-a5bb-e8b7fca41bb6",
+          "card": "c0d6c2ef-695f-412e-a3c3-d13303500fdd",
+          "suffix": "050",
+          "rarity": "secret"
+        },
+        {
+          "id": "de4f624f-1694-4336-b3ab-6098bab367a7",
+          "card": "0a0c959f-3e0e-4219-85ed-79fb0a291140",
+          "suffix": "051",
+          "rarity": "common"
+        },
+        {
+          "id": "16fd64b9-5524-4e8d-a5e2-866dbc0a4c90",
+          "card": "45c7b873-aa70-4921-9770-d1542e789522",
+          "suffix": "052",
+          "rarity": "common"
+        },
+        {
+          "id": "f342b222-91ad-4164-8e22-62877542fe18",
+          "card": "17f4c2d6-48df-4cb7-8ac6-e742cd148851",
+          "suffix": "053",
+          "rarity": "common"
+        },
+        {
+          "id": "fb790ea0-e03b-4ac0-96d0-ce2366d44127",
+          "card": "ad819cf7-5944-4466-b7ea-e04847d601d7",
+          "suffix": "054",
+          "rarity": "common"
+        },
+        {
+          "id": "2c828ea4-f1ba-429a-bcdb-80f52a4cd86c",
+          "card": "ad819cf7-5944-4466-b7ea-e04847d601d7",
+          "suffix": "054",
+          "rarity": "secret"
+        },
+        {
+          "id": "af19cca9-0f25-494c-ae73-707b86842413",
+          "card": "5d2c742e-eb66-47ea-96ea-d148c8430063",
+          "suffix": "055",
+          "rarity": "common"
+        },
+        {
+          "id": "17ec5876-59bd-467a-9987-26ca6074eda5",
+          "card": "5d2c742e-eb66-47ea-96ea-d148c8430063",
+          "suffix": "055",
+          "rarity": "secret"
+        },
+        {
+          "id": "6bb9865a-ddd4-4594-9710-da4b044de0cc",
+          "card": "a2a8fc0e-f512-456e-af70-188d8e1b1a33",
+          "suffix": "056",
+          "rarity": "common"
+        },
+        {
+          "id": "30ce596e-2afb-42c2-ac3c-e05fd90773ed",
+          "card": "4ccf3a54-a8d8-4c7d-905b-0a3f59011ab8",
+          "suffix": "057",
+          "rarity": "common"
+        },
+        {
+          "id": "c0474dfb-c6df-4a36-b00a-b0c35a20667d",
+          "card": "52b70882-35af-4311-bdee-b68dfaee68b3",
+          "suffix": "058",
+          "rarity": "common"
+        },
+        {
+          "id": "d476c5d5-d4ac-47aa-9c3b-02fcd0f95a8a",
+          "card": "d97f3d6d-add1-4417-9ffa-74cd39772e35",
+          "suffix": "059",
+          "rarity": "common"
+        },
+        {
+          "id": "9af0e0d6-0e7f-472b-ab0e-2743f14f89f4",
+          "card": "d97f3d6d-add1-4417-9ffa-74cd39772e35",
+          "suffix": "059",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Animation Chronicle 2023",
+      "id": 712056
+    }
+  }
+}

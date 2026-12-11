@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "80b6f1fd-86da-4550-8738-79c7428608a2",
+  "text": {
+    "en": {
+      "name": "Protector of the Grand Tower",
+      "effect": "If this card is in your hand and you have 3 or more Spells with different names in your GY: You can Special Summon this card. You can target 1 \"Spellbook\" card and 1 Spell in your GY; banish 1 of them, and if you do, add the other to your hand, then if it is a \"Spellbook\" card, you can destroy 1 card on the field. You can only use each effect of \"Protector of the Grand Tower\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30e9\u30e1\u30a4\u30bd\u30f3\u306e\u5b88\u308a\u624b\u30b8\u30e5\u30ce\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "spellcaster",
+  "classifications": [
+    "effect"
+  ],
+  "level": 7,
+  "atk": 2500,
+  "def": 2100,
+  "passwords": [],
+  "images": [
+    {
+      "id": "12e505c0-7f7d-41a4-83a9-39c7db222f72",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465020.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465020.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Protector of the Grand Tower",
+        "id": 1242340
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465020,
+      "name": "protector-of-the-grand-tower-16087"
+    }
+  },
+  "series": []
+}

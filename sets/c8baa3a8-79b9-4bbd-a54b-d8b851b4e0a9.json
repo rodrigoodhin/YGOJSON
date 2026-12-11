@@ -1,0 +1,421 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "c8baa3a8-79b9-4bbd-a54b-d8b851b4e0a9",
+  "name": {
+    "en": "Yu-Gi-Oh! Duel Links Legend Deck Guide: Yami Yugi VS Seto Kaiba promotional cards",
+    "ja": "\u904a\u622f\u738b\u30c7\u30e5\u30a8\u30eb\u30ea\u30f3\u30af\u30b9 \u30ec\u30b8\u30a7\u30f3\u30c9\u30c7\u30c3\u30ad\u30ac\u30a4\u30c9 \u95c7\u904a\u622f\uff36\uff33\u6d77\u99ac\u702c\u4eba \u540c\u68b1\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "LG02-JP",
+      "date": "2017-06-02",
+      "image": "https://img.yugipedia.com/1/1d/LG01-PromoJP.png",
+      "cardImages": {
+        "unlimited": {
+          "545e63f1-e6f6-4f3c-ad86-a338885ff7d8": "https://img.yugipedia.com/6/6d/DarkMagician-LG01-JP-NPR.png",
+          "983380a3-f476-4426-8454-ab1fcfc6f9c1": "https://img.yugipedia.com/6/6c/SummonedSkull-LG01-JP-C.png",
+          "1501a4e7-46b6-4cce-bc2a-10db66427ff8": "https://img.yugipedia.com/1/18/DarkMagicianGirl-LG01-JP-C.png",
+          "5485647b-15b5-487d-9ab9-7fad5c694fe7": "https://img.yugipedia.com/d/da/BigShieldGardna-LG01-JP-C.png",
+          "b94c4ffb-c10f-434a-8b06-d071f85e7873": "https://img.yugipedia.com/2/23/ObnoxiousCelticGuard-LG01-JP-C.png",
+          "22cd39ab-17f8-40ad-b852-35dfdbd1cda2": "https://img.yugipedia.com/b/b9/LegiontheFiendJester-LG01-JP-C.png",
+          "2904248d-d0d1-4c09-8c10-0fd5d05245b9": "https://img.yugipedia.com/b/b2/TheSternMystic-LG01-JP-C.png",
+          "4dd18c6b-0978-4502-b4cf-ca1b81165773": "https://img.yugipedia.com/a/af/ArsenalSummoner-LG01-JP-C.png",
+          "dd6df812-09db-40d7-ba8f-aadf5f822e90": "https://img.yugipedia.com/d/dc/DoubleCoston-LG01-JP-C.png",
+          "3ba99023-d04e-44c6-b2ec-ec1874d4ab07": "https://img.yugipedia.com/a/af/BlueDragonSummoner-LG02-JP-C.png",
+          "b3f10c55-06b1-4c45-b619-2e194b08a91b": "https://img.yugipedia.com/2/2e/DarkMagicAttack-LG01-JP-C.png",
+          "729d10c7-e784-4fe4-94fb-a55437599b31": "https://img.yugipedia.com/8/89/MysticBox-LG01-JP-C.png",
+          "f9d8140a-431c-45d5-a2fc-c797ec655707": "https://img.yugipedia.com/7/77/MagiciansUnite-LG01-JP-C.png",
+          "fa5eb273-e8bc-4fb9-b807-9c9008f51672": "https://img.yugipedia.com/f/fd/SagesStone-LG01-JP-C.png",
+          "691726f6-3ddf-4bfa-8106-7b0155a06fcb": "https://img.yugipedia.com/f/f1/WonderWand-LG01-JP-C.png",
+          "5655fd3f-db41-46f0-9321-4a48c19e0e40": "https://img.yugipedia.com/1/19/AutonomousActionUnit-LG01-JP-C.png",
+          "25cc7ea7-f911-4afa-bd5b-858672a1ffa2": "https://img.yugipedia.com/3/34/MagicalHats-LG01-JP-C.png",
+          "606d0a76-5050-4082-a645-38ff9079d5cb": "https://img.yugipedia.com/f/f0/MagiciansCircle-LG01-JP-C.png",
+          "06eb4597-f06e-4081-8374-0fbc20724b9a": "https://img.yugipedia.com/8/8a/BlueEyesWhiteDragon-LG02-JP-NPR.png",
+          "78a1c14c-4c59-447b-af82-3801ef3f9f76": "https://img.yugipedia.com/f/fa/Seiyaryu-LG02-JP-C.png",
+          "cd9c8f92-e877-472b-ae48-3b1fdb077211": "https://img.yugipedia.com/7/7a/JudgeMan-LG02-JP-C.png",
+          "1e027747-d0e9-4e64-be20-446d275eaf2c": "https://img.yugipedia.com/4/4d/BattleOx-LG02-JP-C.png",
+          "4d3d67fd-185a-478d-b6cc-81737dd92123": "https://img.yugipedia.com/e/e8/AncientDragon-LG02-JP-C.png",
+          "ef634caa-8be3-4156-b939-cc6f57a16476": "https://img.yugipedia.com/0/0e/ElementDragon-LG02-JP-C.png",
+          "ed70093f-1d9e-47db-8f55-21dd5bcdc97e": "https://img.yugipedia.com/4/40/TwinHeadedBehemoth-LG02-JP-C.png",
+          "94f41af4-c836-4d6e-ad9a-dff330848c27": "https://img.yugipedia.com/e/e2/DwellerintheDepths-LG02-JP-C.png",
+          "71edc44d-85cb-4193-91e2-75c670ef1809": "https://img.yugipedia.com/c/c9/KaiserSeaHorse-LG02-JP-C.png",
+          "1d38b909-c89d-4b31-82b1-8ea6a1504093": "https://img.yugipedia.com/e/e2/BurstStreamofDestruction-LG02-JP-C.png",
+          "c589b28d-d3f7-4fbb-9cdd-d7b0ee70de64": "https://img.yugipedia.com/9/98/EnemyController-LG02-JP-C.png",
+          "8992f0df-cc11-4837-b858-11938ce1c09c": "https://img.yugipedia.com/b/be/SoulExchange-LG02-JP-C.png",
+          "952770c9-2ff0-4c56-bfe4-fd3ffa3401cf": "https://img.yugipedia.com/5/5d/CostDown-LG02-JP-C.png",
+          "9173f726-76cd-4a28-b56d-d88d3aa85a9a": "https://img.yugipedia.com/1/12/ShardofGreed-LG02-JP-C.png",
+          "f36e70c3-f981-4f27-a11c-2e0469695436": "https://img.yugipedia.com/9/9a/BannerofCourage-LG02-JP-C.png",
+          "a36a46c2-eeb9-4f29-8cc8-06d14d9a86ea": "https://img.yugipedia.com/a/aa/InterdimensionalMatterTransporter-LG02-JP-C.png",
+          "4aecb77e-040e-488b-a483-feedcb9811a3": "https://img.yugipedia.com/6/68/Cloning-LG02-JP-C.png",
+          "5b94f59a-0137-437e-a2b3-6931fd8f7aa7": "https://img.yugipedia.com/3/31/ChampionsVigilance-LG02-JP-C.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "71edc44d-85cb-4193-91e2-75c670ef1809": {
+            "image": "https://img.yugipedia.com/c/c9/KaiserSeaHorse-LG02-JP-C.png"
+          },
+          "22cd39ab-17f8-40ad-b852-35dfdbd1cda2": {
+            "image": "https://img.yugipedia.com/b/b9/LegiontheFiendJester-LG01-JP-C.png"
+          },
+          "1d38b909-c89d-4b31-82b1-8ea6a1504093": {
+            "image": "https://img.yugipedia.com/e/e2/BurstStreamofDestruction-LG02-JP-C.png"
+          },
+          "2904248d-d0d1-4c09-8c10-0fd5d05245b9": {
+            "image": "https://img.yugipedia.com/b/b2/TheSternMystic-LG01-JP-C.png"
+          },
+          "c589b28d-d3f7-4fbb-9cdd-d7b0ee70de64": {
+            "image": "https://img.yugipedia.com/9/98/EnemyController-LG02-JP-C.png"
+          },
+          "4dd18c6b-0978-4502-b4cf-ca1b81165773": {
+            "image": "https://img.yugipedia.com/a/af/ArsenalSummoner-LG01-JP-C.png"
+          },
+          "8992f0df-cc11-4837-b858-11938ce1c09c": {
+            "image": "https://img.yugipedia.com/b/be/SoulExchange-LG02-JP-C.png"
+          },
+          "dd6df812-09db-40d7-ba8f-aadf5f822e90": {
+            "image": "https://img.yugipedia.com/d/dc/DoubleCoston-LG01-JP-C.png"
+          },
+          "952770c9-2ff0-4c56-bfe4-fd3ffa3401cf": {
+            "image": "https://img.yugipedia.com/5/5d/CostDown-LG02-JP-C.png"
+          },
+          "3ba99023-d04e-44c6-b2ec-ec1874d4ab07": {
+            "image": "https://img.yugipedia.com/a/af/BlueDragonSummoner-LG02-JP-C.png"
+          },
+          "9173f726-76cd-4a28-b56d-d88d3aa85a9a": {
+            "image": "https://img.yugipedia.com/1/12/ShardofGreed-LG02-JP-C.png"
+          },
+          "b3f10c55-06b1-4c45-b619-2e194b08a91b": {
+            "image": "https://img.yugipedia.com/2/2e/DarkMagicAttack-LG01-JP-C.png"
+          },
+          "f36e70c3-f981-4f27-a11c-2e0469695436": {
+            "image": "https://img.yugipedia.com/9/9a/BannerofCourage-LG02-JP-C.png"
+          },
+          "729d10c7-e784-4fe4-94fb-a55437599b31": {
+            "image": "https://img.yugipedia.com/8/89/MysticBox-LG01-JP-C.png"
+          },
+          "a36a46c2-eeb9-4f29-8cc8-06d14d9a86ea": {
+            "image": "https://img.yugipedia.com/a/aa/InterdimensionalMatterTransporter-LG02-JP-C.png"
+          },
+          "f9d8140a-431c-45d5-a2fc-c797ec655707": {
+            "image": "https://img.yugipedia.com/7/77/MagiciansUnite-LG01-JP-C.png"
+          },
+          "4aecb77e-040e-488b-a483-feedcb9811a3": {
+            "image": "https://img.yugipedia.com/6/68/Cloning-LG02-JP-C.png"
+          },
+          "fa5eb273-e8bc-4fb9-b807-9c9008f51672": {
+            "image": "https://img.yugipedia.com/f/fd/SagesStone-LG01-JP-C.png"
+          },
+          "5b94f59a-0137-437e-a2b3-6931fd8f7aa7": {
+            "image": "https://img.yugipedia.com/3/31/ChampionsVigilance-LG02-JP-C.png"
+          },
+          "691726f6-3ddf-4bfa-8106-7b0155a06fcb": {
+            "image": "https://img.yugipedia.com/f/f1/WonderWand-LG01-JP-C.png"
+          },
+          "5655fd3f-db41-46f0-9321-4a48c19e0e40": {
+            "image": "https://img.yugipedia.com/1/19/AutonomousActionUnit-LG01-JP-C.png"
+          },
+          "25cc7ea7-f911-4afa-bd5b-858672a1ffa2": {
+            "image": "https://img.yugipedia.com/3/34/MagicalHats-LG01-JP-C.png"
+          },
+          "606d0a76-5050-4082-a645-38ff9079d5cb": {
+            "image": "https://img.yugipedia.com/f/f0/MagiciansCircle-LG01-JP-C.png"
+          },
+          "06eb4597-f06e-4081-8374-0fbc20724b9a": {
+            "image": "https://img.yugipedia.com/8/8a/BlueEyesWhiteDragon-LG02-JP-NPR.png"
+          },
+          "78a1c14c-4c59-447b-af82-3801ef3f9f76": {
+            "image": "https://img.yugipedia.com/f/fa/Seiyaryu-LG02-JP-C.png"
+          },
+          "cd9c8f92-e877-472b-ae48-3b1fdb077211": {
+            "image": "https://img.yugipedia.com/7/7a/JudgeMan-LG02-JP-C.png"
+          },
+          "1e027747-d0e9-4e64-be20-446d275eaf2c": {
+            "image": "https://img.yugipedia.com/4/4d/BattleOx-LG02-JP-C.png"
+          },
+          "545e63f1-e6f6-4f3c-ad86-a338885ff7d8": {
+            "image": "https://img.yugipedia.com/6/6d/DarkMagician-LG01-JP-NPR.png"
+          },
+          "4d3d67fd-185a-478d-b6cc-81737dd92123": {
+            "image": "https://img.yugipedia.com/e/e8/AncientDragon-LG02-JP-C.png"
+          },
+          "983380a3-f476-4426-8454-ab1fcfc6f9c1": {
+            "image": "https://img.yugipedia.com/6/6c/SummonedSkull-LG01-JP-C.png"
+          },
+          "ef634caa-8be3-4156-b939-cc6f57a16476": {
+            "image": "https://img.yugipedia.com/0/0e/ElementDragon-LG02-JP-C.png"
+          },
+          "1501a4e7-46b6-4cce-bc2a-10db66427ff8": {
+            "image": "https://img.yugipedia.com/1/18/DarkMagicianGirl-LG01-JP-C.png"
+          },
+          "ed70093f-1d9e-47db-8f55-21dd5bcdc97e": {
+            "image": "https://img.yugipedia.com/4/40/TwinHeadedBehemoth-LG02-JP-C.png"
+          },
+          "5485647b-15b5-487d-9ab9-7fad5c694fe7": {
+            "image": "https://img.yugipedia.com/d/da/BigShieldGardna-LG01-JP-C.png"
+          },
+          "94f41af4-c836-4d6e-ad9a-dff330848c27": {
+            "image": "https://img.yugipedia.com/e/e2/DwellerintheDepths-LG02-JP-C.png"
+          },
+          "b94c4ffb-c10f-434a-8b06-d071f85e7873": {
+            "image": "https://img.yugipedia.com/2/23/ObnoxiousCelticGuard-LG01-JP-C.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          121219005
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/1/1d/LG01-PromoJP.png",
+      "cards": [
+        {
+          "id": "545e63f1-e6f6-4f3c-ad86-a338885ff7d8",
+          "card": "c0285d04-cadd-402d-a865-799a182d7510",
+          "suffix": "001",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "983380a3-f476-4426-8454-ab1fcfc6f9c1",
+          "card": "a0265517-063f-4ffa-8b4e-31acd1512992",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "1501a4e7-46b6-4cce-bc2a-10db66427ff8",
+          "card": "6cb08e9f-e85c-464b-b3ec-71fe7790ceb7",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "5485647b-15b5-487d-9ab9-7fad5c694fe7",
+          "card": "08745df0-e964-43c2-9b3e-7614087f2780",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "b94c4ffb-c10f-434a-8b06-d071f85e7873",
+          "card": "a67cdc23-1c24-4efd-926e-a34f249d130a",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "22cd39ab-17f8-40ad-b852-35dfdbd1cda2",
+          "card": "1f2bbd8f-d38a-4651-a9be-f68b28adeffa",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "2904248d-d0d1-4c09-8c10-0fd5d05245b9",
+          "card": "812fc9eb-02ac-494f-81c1-2f45bc059275",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "4dd18c6b-0978-4502-b4cf-ca1b81165773",
+          "card": "055fb60a-dbe6-4f43-8923-ef5ae26e899d",
+          "suffix": "008",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "dd6df812-09db-40d7-ba8f-aadf5f822e90",
+          "card": "cc1ae3cf-70a8-455d-ab78-a9c9f4b6f806",
+          "suffix": "009",
+          "rarity": "common"
+        },
+        {
+          "id": "3ba99023-d04e-44c6-b2ec-ec1874d4ab07",
+          "card": "aab3230f-89fc-4fba-8440-82b2de2dd818",
+          "suffix": "010",
+          "rarity": "common"
+        },
+        {
+          "id": "b3f10c55-06b1-4c45-b619-2e194b08a91b",
+          "card": "519ce219-15c3-49e2-a6ca-51bd6a227595",
+          "suffix": "011",
+          "rarity": "common"
+        },
+        {
+          "id": "729d10c7-e784-4fe4-94fb-a55437599b31",
+          "card": "1c33e63e-ae7a-450a-a7af-ba8ebdde8ac6",
+          "suffix": "012",
+          "rarity": "common"
+        },
+        {
+          "id": "f9d8140a-431c-45d5-a2fc-c797ec655707",
+          "card": "cc584485-f5fa-4029-8b47-4ab9954da11d",
+          "suffix": "013",
+          "rarity": "common"
+        },
+        {
+          "id": "fa5eb273-e8bc-4fb9-b807-9c9008f51672",
+          "card": "20005dc5-854a-4be3-944b-c3b884c9842e",
+          "suffix": "014",
+          "rarity": "common"
+        },
+        {
+          "id": "691726f6-3ddf-4bfa-8106-7b0155a06fcb",
+          "card": "d7ba98dd-ce9b-48e0-a6e1-087d8ca68862",
+          "suffix": "015",
+          "rarity": "common"
+        },
+        {
+          "id": "5655fd3f-db41-46f0-9321-4a48c19e0e40",
+          "card": "1bdf9cdb-8988-4959-befe-9ae44b37a978",
+          "suffix": "016",
+          "rarity": "common"
+        },
+        {
+          "id": "25cc7ea7-f911-4afa-bd5b-858672a1ffa2",
+          "card": "eb34614c-4494-4df7-a7b5-e239dc3713b8",
+          "suffix": "017",
+          "rarity": "common"
+        },
+        {
+          "id": "606d0a76-5050-4082-a645-38ff9079d5cb",
+          "card": "b11a4d58-8d0f-4ac1-9378-a7785617e4f7",
+          "suffix": "018",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "06eb4597-f06e-4081-8374-0fbc20724b9a",
+          "card": "e0404755-1ade-4c7c-9a2a-b29b7755d860",
+          "suffix": "001",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "78a1c14c-4c59-447b-af82-3801ef3f9f76",
+          "card": "726afb12-a6d5-4d24-b2ed-f830d5e3761b",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "cd9c8f92-e877-472b-ae48-3b1fdb077211",
+          "card": "ecb7223b-ff89-4fa4-abed-4a3415006892",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "1e027747-d0e9-4e64-be20-446d275eaf2c",
+          "card": "c1dda3fd-e5fb-4fac-9f10-96b1fdf525cd",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "4d3d67fd-185a-478d-b6cc-81737dd92123",
+          "card": "972f2399-d5cb-44bd-8d8b-69fdeb3ec70c",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "ef634caa-8be3-4156-b939-cc6f57a16476",
+          "card": "1a9617af-2473-4cd1-be7f-ce8d2b19d4a5",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "ed70093f-1d9e-47db-8f55-21dd5bcdc97e",
+          "card": "530f38db-882f-457c-894f-56599bc1ee12",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "94f41af4-c836-4d6e-ad9a-dff330848c27",
+          "card": "43663ed6-8e73-4e48-a734-86fe9ada0fbd",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "71edc44d-85cb-4193-91e2-75c670ef1809",
+          "card": "e4061114-6300-4be9-ac56-1ceb6fc53c30",
+          "suffix": "009",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "1d38b909-c89d-4b31-82b1-8ea6a1504093",
+          "card": "fbc48b6e-8763-41cc-8ac5-58648c3f01e1",
+          "suffix": "011",
+          "rarity": "common"
+        },
+        {
+          "id": "c589b28d-d3f7-4fbb-9cdd-d7b0ee70de64",
+          "card": "a4cbeef5-b0cb-42f3-9f43-baa542f76e6c",
+          "suffix": "012",
+          "rarity": "common"
+        },
+        {
+          "id": "8992f0df-cc11-4837-b858-11938ce1c09c",
+          "card": "80446784-e5db-444e-93ed-b4fc934eff29",
+          "suffix": "013",
+          "rarity": "common"
+        },
+        {
+          "id": "952770c9-2ff0-4c56-bfe4-fd3ffa3401cf",
+          "card": "5d9d712e-de91-4fe7-96d1-e5631901401d",
+          "suffix": "014",
+          "rarity": "common"
+        },
+        {
+          "id": "9173f726-76cd-4a28-b56d-d88d3aa85a9a",
+          "card": "89d326f1-3798-4915-a3f0-b206fdabaebd",
+          "suffix": "015",
+          "rarity": "common"
+        },
+        {
+          "id": "f36e70c3-f981-4f27-a11c-2e0469695436",
+          "card": "27f5fbcc-710b-4819-86cc-7baf54d75829",
+          "suffix": "016",
+          "rarity": "common"
+        },
+        {
+          "id": "a36a46c2-eeb9-4f29-8cc8-06d14d9a86ea",
+          "card": "50081c47-2c66-4d7e-a5dc-e454a16aa857",
+          "suffix": "017",
+          "rarity": "common"
+        },
+        {
+          "id": "4aecb77e-040e-488b-a483-feedcb9811a3",
+          "card": "b24172f7-1d83-4c34-85cc-75663d58810b",
+          "suffix": "018",
+          "rarity": "common"
+        },
+        {
+          "id": "5b94f59a-0137-437e-a2b3-6931fd8f7aa7",
+          "card": "719cfc66-66a6-4fb9-9b59-9abfe88acf78",
+          "suffix": "019",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Duel Links Legend Deck Guide: Yami Yugi VS Seto Kaiba promotional cards",
+      "id": 496791
+    }
+  }
+}

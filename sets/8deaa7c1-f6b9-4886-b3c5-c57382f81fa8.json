@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "8deaa7c1-f6b9-4886-b3c5-c57382f81fa8",
+  "name": {
+    "en": "Tournament Pack 2026 Vol.4",
+    "ja": "\u30c8\u30fc\u30ca\u30e1\u30f3\u30c8\u30d1\u30c3\u30af \uff12\uff10\uff12\uff16 \uff36\uff4f\uff4c\uff0e\uff13"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "26TP-JP",
+      "date": "2027-01-01",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "91bb896e-f2a2-47a2-bf51-dee0ec2ea00f",
+          "card": "404a7df9-ef39-43dc-8ac0-bbaf2f4e47f5",
+          "suffix": "403",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "df778193-4b05-42e9-85f1-e6a67cb37200",
+          "card": "88d631bb-8a84-483c-b4c8-5d032559590b",
+          "suffix": "404",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "2fc2b144-bd1e-4387-821c-5d73c198e280",
+          "card": "ebc58157-eb21-4ac1-8927-cedf11479f31",
+          "suffix": "407",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "63ff5a33-5adb-4369-9f25-d3c7553d2bd9",
+          "card": "c3cacaa0-242b-46d0-ba20-1e761fbc7780",
+          "suffix": "409",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Tournament Pack 2026 Vol.4",
+      "id": 1248702
+    }
+  }
+}

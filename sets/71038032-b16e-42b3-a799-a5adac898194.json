@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "71038032-b16e-42b3-a799-a5adac898194",
+  "name": {
+    "en": "V Jump August 2026",
+    "ja": "\uff36\u30b8\u30e3\u30f3\u30d7 \uff12\uff10\uff12\uff16\u5e74 \uff18\u6708\u53f7 \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "VJMP-JP",
+      "date": "2026-06-19",
+      "image": "https://img.yugipedia.com/a/ac/VJMP-2026-8-Cover.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009599000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/a/ac/VJMP-2026-8-Cover.png",
+      "cards": [
+        {
+          "id": "c35e8f1f-5714-48d9-a35a-5f184308ee07",
+          "card": "8c9ef29f-f7fc-4299-a8ac-384c117dca5a",
+          "suffix": "291",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "V Jump August 2026 promotional card",
+      "id": 1194770
+    }
+  }
+}

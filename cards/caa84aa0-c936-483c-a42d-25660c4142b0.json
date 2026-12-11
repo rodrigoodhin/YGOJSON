@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "caa84aa0-c936-483c-a42d-25660c4142b0",
+  "text": {
+    "en": {
+      "name": "Happi\u00f1a! Pupupunicore!!",
+      "effect": "2+ Level 8 monsters\nIf a Token is on the field, you can also Xyz Summon this card by using 1 Level 8 \"Pi\u00f1a\" monster you control. Once per turn: You can target up to 3 other \"Pi\u00f1a\" monsters you control; attach them to this card. Once per Chain, when your opponent activates a monster effect (Quick Effect): You can detach 1 material from this card; the activated effect becomes \"Destroy 1 \"Happi\u00f1a Token\" on the field\".",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30cf\u30c3\u30d4\u30a3\u30cb\u30e3\uff01\u30d7\u30d7\u30d7\u30cb\u30b3\u30fc\u30eb\uff01\uff01"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "monsterCardTypes": [
+    "xyz"
+  ],
+  "type": "illusion",
+  "classifications": [
+    "effect"
+  ],
+  "rank": 8,
+  "atk": 3000,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "9d17c13c-5b1d-4ada-a997-8614ff428176",
+      "card": "https://img.yugipedia.com/e/e4/Happi%C3%B1aPupupunicore-PASO-JP-OP.png"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Happi\u00f1a! Pupupunicore!!",
+        "id": 1248678
+      }
+    ]
+  },
+  "series": []
+}

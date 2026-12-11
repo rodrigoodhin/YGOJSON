@@ -1,0 +1,192 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "fefdc7f5-bc05-4bc8-890a-eaa87e4cfa92",
+  "name": {
+    "en": "Master Guide"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "MG05-JP",
+      "image": "https://img.yugipedia.com/2/2e/MG06-PromoJP.png",
+      "cardImages": {
+        "unlimited": {
+          "cd48cadf-1b35-446a-99ef-0244700fa825": "https://img.yugipedia.com/b/b7/ZomatheSpirit-MG1-JP-UR.png",
+          "2d5925f3-958a-4069-b08c-d0b0434f330a": "https://img.yugipedia.com/b/b8/CalloftheEarthbound-MG1-JP-UR.png",
+          "f3ed5c3a-2ea9-4412-87dd-93e72119d293": "https://img.yugipedia.com/4/43/NeosWiseman-MG02-JP-UR.png",
+          "2ad3a47d-806a-4e93-8d15-ec78258443a0": "https://img.yugipedia.com/9/9a/ElementalHERODivineNeos-MG02-JP-UR.png",
+          "0e7b0f88-f572-4cf3-bf3d-241d1df47c98": "https://img.yugipedia.com/8/8b/SephylontheUltimateTimelord-MG03-JP-UR.png",
+          "35662d9a-4791-4246-bdee-8bdede3e219d": "https://img.yugipedia.com/e/e4/ShootingQuasarDragon-MG03-JP-UR.png",
+          "435dc615-1ec4-48e0-a543-9993a8bff59e": "https://img.yugipedia.com/c/c1/GemKnightPearl-DTC4-JP-DUPR-DT.png",
+          "25aa733e-19fb-4f4a-867c-f057f316875a": "https://img.yugipedia.com/b/b2/DaigustoEmeral-DTC4-JP-DUPR-DT.png",
+          "a56c80a6-5605-450d-8e20-653e332d8540": "https://img.yugipedia.com/6/67/Number39UtopiaBeyond-MG04-JP-UR.png",
+          "f3009204-cd0f-4734-bdfe-9295e5447b53": "https://img.yugipedia.com/0/0d/CXyzBarianHope-MG04-JP-UR.png",
+          "bc33eb4d-f378-446e-9ca5-cc34971ebe54": "https://img.yugipedia.com/a/a5/OddEyesWingDragon-MG05-JP-UR.png",
+          "81fc3edd-6c3e-455a-a2ee-34ff0993b14c": "https://img.yugipedia.com/a/ac/DDDSuperDoomKingPurpleArmageddon-MG05-JP-UR.png",
+          "be94acde-5034-46b3-83c5-a577bf6ab247": "https://img.yugipedia.com/3/35/GussariIgnister-MG06-JP-UR.png",
+          "8d169b9d-bab2-46b2-8f98-965a65c329ca": "https://img.yugipedia.com/b/b7/GatchiriIgnister-MG06-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "bc33eb4d-f378-446e-9ca5-cc34971ebe54": {
+            "image": "https://img.yugipedia.com/a/a5/OddEyesWingDragon-MG05-JP-UR.png"
+          },
+          "35662d9a-4791-4246-bdee-8bdede3e219d": {
+            "image": "https://img.yugipedia.com/e/e4/ShootingQuasarDragon-MG03-JP-UR.png"
+          },
+          "cd48cadf-1b35-446a-99ef-0244700fa825": {
+            "image": "https://img.yugipedia.com/b/b7/ZomatheSpirit-MG1-JP-UR.png"
+          },
+          "81fc3edd-6c3e-455a-a2ee-34ff0993b14c": {
+            "image": "https://img.yugipedia.com/a/ac/DDDSuperDoomKingPurpleArmageddon-MG05-JP-UR.png"
+          },
+          "435dc615-1ec4-48e0-a543-9993a8bff59e": {
+            "image": "https://img.yugipedia.com/c/c1/GemKnightPearl-DTC4-JP-DUPR-DT.png"
+          },
+          "2d5925f3-958a-4069-b08c-d0b0434f330a": {
+            "image": "https://img.yugipedia.com/b/b8/CalloftheEarthbound-MG1-JP-UR.png"
+          },
+          "be94acde-5034-46b3-83c5-a577bf6ab247": {
+            "image": "https://img.yugipedia.com/3/35/GussariIgnister-MG06-JP-UR.png"
+          },
+          "25aa733e-19fb-4f4a-867c-f057f316875a": {
+            "image": "https://img.yugipedia.com/b/b2/DaigustoEmeral-DTC4-JP-DUPR-DT.png"
+          },
+          "f3ed5c3a-2ea9-4412-87dd-93e72119d293": {
+            "image": "https://img.yugipedia.com/4/43/NeosWiseman-MG02-JP-UR.png"
+          },
+          "8d169b9d-bab2-46b2-8f98-965a65c329ca": {
+            "image": "https://img.yugipedia.com/b/b7/GatchiriIgnister-MG06-JP-UR.png"
+          },
+          "a56c80a6-5605-450d-8e20-653e332d8540": {
+            "image": "https://img.yugipedia.com/6/67/Number39UtopiaBeyond-MG04-JP-UR.png"
+          },
+          "2ad3a47d-806a-4e93-8d15-ec78258443a0": {
+            "image": "https://img.yugipedia.com/9/9a/ElementalHERODivineNeos-MG02-JP-UR.png"
+          },
+          "f3009204-cd0f-4734-bdfe-9295e5447b53": {
+            "image": "https://img.yugipedia.com/0/0d/CXyzBarianHope-MG04-JP-UR.png"
+          },
+          "0e7b0f88-f572-4cf3-bf3d-241d1df47c98": {
+            "image": "https://img.yugipedia.com/8/8b/SephylontheUltimateTimelord-MG03-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/2/2e/MG06-PromoJP.png",
+      "cards": [
+        {
+          "id": "cd48cadf-1b35-446a-99ef-0244700fa825",
+          "card": "ab03d04f-2f9f-49e1-8d86-ffeeef3dbf34",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2d5925f3-958a-4069-b08c-d0b0434f330a",
+          "card": "8fc5ef35-503e-4b78-bef8-32350725366e",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "f3ed5c3a-2ea9-4412-87dd-93e72119d293",
+          "card": "660958f3-4bd5-49df-aae4-088428d677f3",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2ad3a47d-806a-4e93-8d15-ec78258443a0",
+          "card": "6307bc79-4cc1-4fe9-8739-f4658a48b5df",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0e7b0f88-f572-4cf3-bf3d-241d1df47c98",
+          "card": "f227a8ea-50f5-4f23-bc59-0f8998c93b41",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "35662d9a-4791-4246-bdee-8bdede3e219d",
+          "card": "dceecd50-8227-4b39-a80f-6df69e25dfb2",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "435dc615-1ec4-48e0-a543-9993a8bff59e",
+          "card": "e9362002-d181-4397-a80b-313b29f13295",
+          "suffix": "01",
+          "rarity": "dtupr"
+        },
+        {
+          "id": "25aa733e-19fb-4f4a-867c-f057f316875a",
+          "card": "c988db9f-ddc0-4bba-a996-48e43e61d86c",
+          "suffix": "02",
+          "rarity": "dtupr"
+        },
+        {
+          "id": "a56c80a6-5605-450d-8e20-653e332d8540",
+          "card": "39b661cb-9cfd-40fa-abbc-933845e121a0",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "f3009204-cd0f-4734-bdfe-9295e5447b53",
+          "card": "886e77f0-4798-4e4e-9c0d-f4c8d74fcab4",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "bc33eb4d-f378-446e-9ca5-cc34971ebe54",
+          "card": "db76446c-24b7-411a-ae86-4aaae11a6c83",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "81fc3edd-6c3e-455a-a2ee-34ff0993b14c",
+          "card": "dbbe20c5-75e3-46af-981d-5a42ffd52667",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "be94acde-5034-46b3-83c5-a577bf6ab247",
+          "card": "80c536a2-c600-4f74-a3c4-31437a7fad91",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8d169b9d-bab2-46b2-8f98-965a65c329ca",
+          "card": "e503b511-b3e5-4180-8239-c51028c98ea6",
+          "suffix": "002",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Master Guide promotional cards (series)",
+      "id": 8215
+    }
+  }
+}

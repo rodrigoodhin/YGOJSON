@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "8e6c22c5-ce8a-4cf9-b4cc-b2759f90a5a2",
+  "date": "2026-05-11",
+  "name": {
+    "en": "Structure Deck: Quest of Transam"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/4/49/QuestofTransam.png",
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Structure Deck: Quest of Transam",
+      "id": 1194510
+    }
+  }
+}

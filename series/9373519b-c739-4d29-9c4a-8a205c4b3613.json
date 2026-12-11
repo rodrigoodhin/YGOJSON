@@ -1,0 +1,17 @@
+{
+  "id": "9373519b-c739-4d29-9c4a-8a205c4b3613",
+  "name": {
+    "en": "Satisfaction",
+    "ja": "\u30b5\u30c6\u30a3\u30b9\u30d5\u30a1\u30af\u30b7\u30e7\u30f3"
+  },
+  "archetype": true,
+  "members": [
+    "6319a7d3-aeb3-4435-8896-2cbb0b053b18"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Satisfaction",
+      "id": 1248080
+    }
+  }
+}

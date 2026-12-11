@@ -1,0 +1,206 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "01227bf2-a5cb-491c-aa8c-f2d9a73314af",
+  "name": {
+    "en": "Advanced Event Pack 2026 Vol.1 Version 2",
+    "ko": "\uc5b4\ub4dc\ubc34\uc2a4\ub4dc \uc774\ubca4\ud2b8 \ud329 2026 Vol.1 Version2"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "AE24-KRS",
+      "date": "2026-06-06",
+      "image": "https://img.yugipedia.com/c/cf/AE24S-BoosterKR.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1010001622000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/c/cf/AE24S-BoosterKR.png",
+      "cards": [
+        {
+          "id": "38f66c57-d494-4e3f-8491-6345bfa0b7de",
+          "card": "431b2bf0-cb93-40b1-862a-568295c7b377",
+          "suffix": "01",
+          "rarity": "secret"
+        },
+        {
+          "id": "41d25d13-d928-43ab-99ea-bfba66047bc0",
+          "card": "895b2ec5-7c3a-4970-9170-d174e25b38a0",
+          "suffix": "02",
+          "rarity": "secret"
+        },
+        {
+          "id": "d268df66-325f-4d5d-b9f8-f108f64205d3",
+          "card": "ee45f4a7-0d05-4ce2-bb65-77aee0b90aa3",
+          "suffix": "03",
+          "rarity": "secret"
+        },
+        {
+          "id": "a55d39d8-6b07-4b83-bcb1-5ee68f5c3ff1",
+          "card": "6dd8467d-872a-47b1-a125-ee07a2671565",
+          "suffix": "04",
+          "rarity": "super"
+        },
+        {
+          "id": "c467d6ad-ed3e-468a-8262-828a5db50bfc",
+          "card": "fa1b3d1a-bacc-4934-8189-22199754bac8",
+          "suffix": "05",
+          "rarity": "super"
+        },
+        {
+          "id": "05946799-c71d-4b8a-85e1-34dd4d70671f",
+          "card": "fe5637d6-8106-4562-bc1a-82a84c312ff4",
+          "suffix": "06",
+          "rarity": "super"
+        },
+        {
+          "id": "17385d09-de7a-4430-bf1b-c1579841c2d4",
+          "card": "6a2f1db8-26ee-458e-8cb6-fa12faf56e8c",
+          "suffix": "07",
+          "rarity": "super"
+        },
+        {
+          "id": "0ec2c9a1-94df-46ab-94cd-d49361c25dc1",
+          "card": "90915894-08aa-4729-9024-6e1171fb0bc8",
+          "suffix": "08",
+          "rarity": "super"
+        },
+        {
+          "id": "939b249f-df13-4d08-9724-7f7411e9a811",
+          "card": "c025eab4-0cf8-4a32-bf0e-a7402499e6ea",
+          "suffix": "09",
+          "rarity": "super"
+        },
+        {
+          "id": "6bb16636-b5d4-4abe-a35f-a28e99139787",
+          "card": "9aeb6aec-4499-46f9-a709-f075d2ffc7bc",
+          "suffix": "10",
+          "rarity": "super"
+        },
+        {
+          "id": "c2f5d817-c2e6-4235-991a-6dfbdaea9cfa",
+          "card": "e7875e16-2782-4f1a-b8c6-5fed3dbbaf66",
+          "suffix": "11",
+          "rarity": "super"
+        },
+        {
+          "id": "727a094b-8ad1-4f37-b2df-649bc0e2395a",
+          "card": "b8e692c0-e3ad-4dfe-bb61-44430c232997",
+          "suffix": "12",
+          "rarity": "super"
+        },
+        {
+          "id": "f3281f53-15ba-4cc0-90c5-c403b048c5b0",
+          "card": "9d609d9b-8bbc-43e4-9f42-f1b2e5af2be1",
+          "suffix": "13",
+          "rarity": "common"
+        },
+        {
+          "id": "85477314-090f-4484-9b8f-8de93d140a5b",
+          "card": "405afade-6877-4e2d-ae3f-c9de04d6ae53",
+          "suffix": "14",
+          "rarity": "common"
+        },
+        {
+          "id": "9e72d01c-0504-4d57-b0e7-a8268c7d0898",
+          "card": "4f83fef2-b949-48ca-b95f-e1161c7bd9c5",
+          "suffix": "15",
+          "rarity": "common"
+        },
+        {
+          "id": "307bcaee-0745-4bc5-8c1d-099e04f40c69",
+          "card": "7b540ed1-ad98-4f90-b667-2292eecb2e34",
+          "suffix": "16",
+          "rarity": "common"
+        },
+        {
+          "id": "90b9764b-8e29-49e9-9c72-3b8c143da655",
+          "card": "29335e6c-ea71-4d14-99c2-525a4665de2b",
+          "suffix": "17",
+          "rarity": "common"
+        },
+        {
+          "id": "2b16472b-87cc-4507-ba68-acaa54b5522f",
+          "card": "4de65d4e-debb-49d2-8f75-71df581b87d7",
+          "suffix": "18",
+          "rarity": "common"
+        },
+        {
+          "id": "619e503a-2cf3-4fcf-bdb7-45c7ff044e4d",
+          "card": "84690775-963d-4d2d-951f-23a0e98b0db9",
+          "suffix": "19",
+          "rarity": "common"
+        },
+        {
+          "id": "42d7fb80-c016-437c-b830-d3b0b0557956",
+          "card": "2f160f42-8b00-440b-a504-e80cbaa711e4",
+          "suffix": "20",
+          "rarity": "common"
+        },
+        {
+          "id": "0e27af39-eab2-4904-aac1-6cf5416f23e3",
+          "card": "463c3ef6-6565-435a-a18b-9d1b6c5cc61c",
+          "suffix": "21",
+          "rarity": "common"
+        },
+        {
+          "id": "38ed02c3-0847-4a87-9f38-234941f570a7",
+          "card": "be2183e4-5683-453a-8eb1-071bbf22f07b",
+          "suffix": "22",
+          "rarity": "common"
+        },
+        {
+          "id": "6e14eef9-d6bf-4cd0-a7cb-adc301c78479",
+          "card": "ec01293d-3039-47ea-aedf-183bf9720b63",
+          "suffix": "23",
+          "rarity": "common"
+        },
+        {
+          "id": "52fbbcc7-d912-463e-b9c9-43a7c4ba49fe",
+          "card": "63c89c49-0255-46a0-9565-051dfc5f61c2",
+          "suffix": "24",
+          "rarity": "common"
+        },
+        {
+          "id": "97f0db42-19ab-481f-9229-abf211a03a19",
+          "card": "d15ea879-903e-481a-9ad1-774823a8518b",
+          "suffix": "25",
+          "rarity": "secret-blue"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Advanced Event Pack 2026 Vol.1 Version 2",
+      "id": 1198076
+    }
+  }
+}

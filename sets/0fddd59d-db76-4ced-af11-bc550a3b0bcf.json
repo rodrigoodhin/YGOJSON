@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "0fddd59d-db76-4ced-af11-bc550a3b0bcf",
+  "name": {
+    "en": "Top Ranked COSSY Duelists promotional cards"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "TKN4-EN",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "f413598d-3527-46b1-a490-ae449230acdf",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "7498d12a-6402-459b-869e-58f55ab6e6fd",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "bc3a0cdb-0220-480b-be4c-f10561286286",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "aab7a53c-6808-4a8c-a8af-d92ea613d787",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Top Ranked COSSY Duelists promotional cards",
+      "id": 496114
+    }
+  }
+}

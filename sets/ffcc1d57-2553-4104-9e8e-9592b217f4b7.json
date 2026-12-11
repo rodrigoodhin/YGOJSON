@@ -1,0 +1,206 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "ffcc1d57-2553-4104-9e8e-9592b217f4b7",
+  "name": {
+    "en": "Advanced Event Pack 2026 Vol.1 Version 1",
+    "ko": "\uc5b4\ub4dc\ubc34\uc2a4\ub4dc \uc774\ubca4\ud2b8 \ud329 2026 Vol.1 Version1"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "AE24-KR",
+      "date": "2026-04-11",
+      "image": "https://img.yugipedia.com/4/4b/AE24-BoosterKR.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1010001627000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/4/4b/AE24-BoosterKR.png",
+      "cards": [
+        {
+          "id": "77974ff0-4076-45ff-b39f-7c59efccddb6",
+          "card": "e12cd4da-c3fe-4214-8b0f-78488c044b2f",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "9da581e1-2a56-4d17-9917-0458b70cc1f1",
+          "card": "5dbf288a-43ed-46ec-b125-19dc9023ce7e",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "324f5cb2-bd70-4625-ac56-7b2643a44a54",
+          "card": "b8085660-fb9a-4a7f-94aa-df62bc4bfebc",
+          "suffix": "003",
+          "rarity": "secret"
+        },
+        {
+          "id": "4a75bf56-c323-4e34-878e-00176fd7852f",
+          "card": "6dd8467d-872a-47b1-a125-ee07a2671565",
+          "suffix": "004",
+          "rarity": "super"
+        },
+        {
+          "id": "71e6f614-6522-478a-a256-483203bed8bf",
+          "card": "fa1b3d1a-bacc-4934-8189-22199754bac8",
+          "suffix": "005",
+          "rarity": "super"
+        },
+        {
+          "id": "e6ed9cc5-21ae-49f5-a739-6f4034b4a93e",
+          "card": "6a2f1db8-26ee-458e-8cb6-fa12faf56e8c",
+          "suffix": "007",
+          "rarity": "super"
+        },
+        {
+          "id": "fa08ded4-e0c4-421e-988c-8817865dd71c",
+          "card": "90915894-08aa-4729-9024-6e1171fb0bc8",
+          "suffix": "008",
+          "rarity": "super"
+        },
+        {
+          "id": "2a2880e8-2fe1-456e-b35e-783478bd3876",
+          "card": "c025eab4-0cf8-4a32-bf0e-a7402499e6ea",
+          "suffix": "009",
+          "rarity": "super"
+        },
+        {
+          "id": "eff893e0-4799-4028-97eb-3b0437f6770a",
+          "card": "9aeb6aec-4499-46f9-a709-f075d2ffc7bc",
+          "suffix": "010",
+          "rarity": "super"
+        },
+        {
+          "id": "2fee6096-06de-4720-b40f-da217a5f66f5",
+          "card": "e7875e16-2782-4f1a-b8c6-5fed3dbbaf66",
+          "suffix": "011",
+          "rarity": "super"
+        },
+        {
+          "id": "4e7b48f4-393f-4111-98e7-64f67abe33b5",
+          "card": "b8e692c0-e3ad-4dfe-bb61-44430c232997",
+          "suffix": "012",
+          "rarity": "super"
+        },
+        {
+          "id": "af4f32ef-5822-4fd5-8e2b-8c58ee475ace",
+          "card": "9d609d9b-8bbc-43e4-9f42-f1b2e5af2be1",
+          "suffix": "013",
+          "rarity": "common"
+        },
+        {
+          "id": "41c02be4-5bd2-4afd-913f-185e20893527",
+          "card": "405afade-6877-4e2d-ae3f-c9de04d6ae53",
+          "suffix": "014",
+          "rarity": "common"
+        },
+        {
+          "id": "afea7971-a83b-4b21-9a9c-d237d24111eb",
+          "card": "4f83fef2-b949-48ca-b95f-e1161c7bd9c5",
+          "suffix": "015",
+          "rarity": "common"
+        },
+        {
+          "id": "308cc886-494f-41ce-94bb-aa2ee3d87692",
+          "card": "7b540ed1-ad98-4f90-b667-2292eecb2e34",
+          "suffix": "016",
+          "rarity": "common"
+        },
+        {
+          "id": "6ab96989-1702-4555-ad64-1d5e858ab835",
+          "card": "29335e6c-ea71-4d14-99c2-525a4665de2b",
+          "suffix": "017",
+          "rarity": "common"
+        },
+        {
+          "id": "820d0295-890e-4ff7-82dd-c0f26dc438d4",
+          "card": "4de65d4e-debb-49d2-8f75-71df581b87d7",
+          "suffix": "018",
+          "rarity": "common"
+        },
+        {
+          "id": "b3533592-6966-4c67-9558-dad5d21f24b4",
+          "card": "84690775-963d-4d2d-951f-23a0e98b0db9",
+          "suffix": "019",
+          "rarity": "common"
+        },
+        {
+          "id": "9c4bd8bc-69af-4863-be46-3fea7bbc2af2",
+          "card": "2f160f42-8b00-440b-a504-e80cbaa711e4",
+          "suffix": "020",
+          "rarity": "common"
+        },
+        {
+          "id": "729a681b-b5ef-459e-80f0-af6b9aad8701",
+          "card": "463c3ef6-6565-435a-a18b-9d1b6c5cc61c",
+          "suffix": "021",
+          "rarity": "common"
+        },
+        {
+          "id": "9815c59e-1242-494c-83c0-97a47706b41e",
+          "card": "be2183e4-5683-453a-8eb1-071bbf22f07b",
+          "suffix": "022",
+          "rarity": "common"
+        },
+        {
+          "id": "1551bd86-1cef-4406-b457-e6899bab2c94",
+          "card": "ec01293d-3039-47ea-aedf-183bf9720b63",
+          "suffix": "023",
+          "rarity": "common"
+        },
+        {
+          "id": "3693170a-c578-4bb4-8b0e-20f78320a3a3",
+          "card": "63c89c49-0255-46a0-9565-051dfc5f61c2",
+          "suffix": "024",
+          "rarity": "common"
+        },
+        {
+          "id": "c6be8c82-e6f2-4dde-b55c-15764e14ddec",
+          "card": "2f43df80-7d5a-4614-9689-c37661d61ff9",
+          "suffix": "025",
+          "rarity": "secret-blue"
+        },
+        {
+          "id": "59b2e15e-1712-4d02-9214-4214b03eeb55",
+          "card": "fe5637d6-8106-4562-bc1a-82a84c312ff4",
+          "suffix": "006",
+          "rarity": "super"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Advanced Event Pack 2026 Vol.1 Version 1",
+      "id": 1185368
+    }
+  }
+}

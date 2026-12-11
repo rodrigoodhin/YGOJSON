@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "96060f5e-18b0-40dd-bf8b-4bb562cc6a4c",
+  "text": {
+    "en": {
+      "name": "Max Satisfaction",
+      "effect": "If you have less cards in your hand than your opponent: Special Summon \"Satisfaction\" monsters and/or DARK Synchro Monsters from your hand and/or GY up to the difference between the number of cards in the hands, also you cannot Special Summon from the Extra Deck until the end of your next turn after this card resolves, except Synchro Monsters. If this card is in your GY and you have no cards in your hand: You can Set this card. You can only use 1 \"Max Satisfaction\" effect per turn, and only once that turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30de\u30c3\u30af\u30b9\u30fb\u30b5\u30c6\u30a3\u30b9\u30d5\u30a1\u30af\u30b7\u30e7\u30f3"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "461574be-a7f1-4491-ab9f-8e8e83b52ce7"
+    },
+    {
+      "id": "19205202-7b42-4706-9d4e-972073e332f9",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404074.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404074.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Max Satisfaction",
+        "id": 1248025
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404074,
+      "name": "max-satisfaction-16117"
+    }
+  },
+  "series": []
+}

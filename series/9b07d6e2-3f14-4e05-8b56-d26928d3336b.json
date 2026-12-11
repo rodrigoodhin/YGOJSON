@@ -1,0 +1,17 @@
+{
+  "id": "9b07d6e2-3f14-4e05-8b56-d26928d3336b",
+  "name": {
+    "en": "Spell Card",
+    "ja": "\u30de\u30b8\u30c3\u30af\u30ab\u30fc\u30c9"
+  },
+  "archetype": false,
+  "members": [
+    "b87ff958-a565-4a8b-a324-88aca4245188"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Spell Card (series)",
+      "id": 1222804
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "1d400505-4d88-4fe6-bef1-d2cf24263af1",
+  "name": {
+    "en": "Yu-Gi-Oh! World Championship prize cards",
+    "ja": "Yu-Gi-Oh! WORLD CHAMPIONSHIP"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "WCPS-EN",
+      "cardImages": {
+        "unlimited": {
+          "bd7ac65f-fa1a-4374-995b-75d8b5329794": "https://img.yugipedia.com/1/1d/Ulevo-WCS-EN-UR-UE.png",
+          "bc31bfa0-e98f-4e77-be8d-8b019e873555": "https://img.yugipedia.com/4/40/MeteotheMatchless-WCS-EN-UR-UE.png",
+          "c8e5a2df-1966-4549-b4be-59a6a3037960": "https://img.yugipedia.com/b/b1/KingofDestructionXexex-WCS-EN-UR-UE.jpg",
+          "4727433f-3fcc-458a-b8a2-481f3ede2c9c": "https://img.yugipedia.com/4/44/QueenofFateEternia-WCS-EN-UR-UE.png",
+          "372b3289-b123-46ff-89ba-26722d432def": "https://img.yugipedia.com/0/0c/TestamentoftheArcaneLords-WCPS-EN-UR-UE.jpg",
+          "190f4c39-818f-41f6-bf0d-f9b62768820c": "https://img.yugipedia.com/5/5f/ArmamentoftheLethalLords-WCPS-EN-UR-UE.jpg",
+          "a92c79b6-ee10-4655-850f-de89af398bdc": "https://img.yugipedia.com/3/38/ChimaeratheMasterofBeasts-WCPS-EN-UR-UE.png",
+          "2425c856-9a01-4607-818b-26ba7b099d9e": "https://img.yugipedia.com/e/e3/EmperorofLightning-WCPS-EN-UR-UE.png",
+          "87a3c7cd-9d90-4c70-ad7f-8be2107be8d0": "https://img.yugipedia.com/1/1a/TyrtheVanquishingWarlord-WCPS-EN-UR-UE.png",
+          "013ec2c5-a6b7-41bf-bbe6-86c7a71f8b5e": "https://img.yugipedia.com/0/09/LoreleitheSymphonicArsenal-WCPS-EN-UR-UE.png",
+          "8a3ddd30-5609-4b15-a13d-595b8d4f7ab5": "https://img.yugipedia.com/2/2f/AggibatheMalevolentShnnSyo-WCPS-EN-UR-UE.png",
+          "202c1755-14e7-4b58-9273-e385a01d94d4": "https://img.yugipedia.com/9/90/SkunatheLeonineRakan-WCPS-EN-UR-UE.png",
+          "ec7cd853-8b9b-40f1-9ce6-33a567b21add": "https://img.yugipedia.com/archive/7/7c/20190608103009%21StardustDivinity-2010-EN-UR-UE.png",
+          "60862231-edce-42a3-b49b-c1da9ef13e2c": "https://img.yugipedia.com/0/08/GrizzlytheRedStarBeast-2010-EN-UR-UE.jpg",
+          "eb937117-9d66-4912-814a-5de3c37bee85": "https://img.yugipedia.com/6/6a/KingLandiatheGoldfang-2011-EN-UR-UE.jpg",
+          "fab293e3-4d2c-400c-b10b-1e61643cceab": "https://img.yugipedia.com/e/e1/QueenNereiatheSilvercrown-2011-EN-UR-UE.jpg",
+          "d48d0e13-1a33-44c2-b537-006ae638d230": "https://img.yugipedia.com/9/98/LegendaryDragonofWhite-2012-EN-UR-UE.jpg",
+          "6c2a6418-2141-4e6e-96fe-4e1537a08a97": "https://img.yugipedia.com/3/3c/LegendaryMagicianofDark-2012-EN-UR-UE.png",
+          "13ef0e11-7738-4d33-b01e-ad9830e5fc27": "https://img.yugipedia.com/archive/6/6a/20180118195025%21GrandopolisTheEternalGoldenCity-2013-EN-UR-UE.png",
+          "6829433b-5f96-4576-a6d0-09744792689a": "https://img.yugipedia.com/8/89/EHEROPitBoss-2013-EN-UR-UE.png",
+          "3dbf2c6a-3ecf-41c1-aadf-18b2ae4f1659": "https://img.yugipedia.com/c/c0/TheTwinKingsFoundersoftheEmpire-2014-EN-UR-UE.png",
+          "5619da15-0819-42b7-a92c-9767670bee77": "https://img.yugipedia.com/4/4a/LeonardosSilverSkyship-2014-EN-UR-UE.png",
+          "02c49365-b4a1-4dab-8078-8f64759206d8": "https://img.yugipedia.com/b/b2/KuzunohatheOnmyojin-2015-EN-EScR-UE.png",
+          "f4a9ac51-3a87-43d9-bded-820c2dc82e44": "https://img.yugipedia.com/1/1a/SakyoSwordmasteroftheFarEast-2015-EN-EScR-UE.png",
+          "000406d8-0d60-4164-b8d4-25783fbcbd4c": "https://img.yugipedia.com/6/65/JunotheCelestialGoddess-2016-EN-EScR-UE.png",
+          "6b29b8d3-65c2-4c4e-8f28-6e183589bb3d": "https://img.yugipedia.com/6/67/ShelgatheTriWarlord-2016-EN-EScR-UE.png",
+          "1201e11f-85e5-4c43-93b8-ace938d7fbfe": "https://img.yugipedia.com/5/5c/SanctityofDragon-2017-EN-EScR-UE.png",
+          "44502a83-0602-495b-8a97-c43534b9c213": "https://img.yugipedia.com/c/ce/IronKnightofRevolution-2017-EN-EScR-UE.png",
+          "d6841cdd-dc81-42a6-92ff-49a059beeb92": "https://img.yugipedia.com/3/3d/NoritoshiinDarkestRainment-2018-EN-EScR-UE.png",
+          "72449b8f-de51-46fb-ade3-b182135d07fd": "https://img.yugipedia.com/d/dd/AmatsuOkamioftheDivinePeaks-2018-EN-EScR-UE.png",
+          "27739952-6bf8-467c-945d-4934fa920a5c": "https://img.yugipedia.com/f/f5/KaiserEagletheHeavensMandate-2019-EN-EScR-UE.png",
+          "6bed8580-b5de-40cd-81fb-5822b1dac56a": "https://img.yugipedia.com/a/a6/SkyfaringCastleoftheBlackForest-2019-EN-EScR-UE.png",
+          "12486846-5d9a-4cfd-bbd1-34fa004ed006": "https://img.yugipedia.com/1/19/MasterfulMagicianServantoftheSanctuary-2023-EN-EScR-UE.png",
+          "42da8fe4-b259-4a8e-a3dc-a2102813a9f6": "https://img.yugipedia.com/8/83/GatebridgeotheWaterfrontWarbeast-2023-EN-EScR-UE.png",
+          "923fef7e-7028-45e3-a10c-b36aaf5c1abb": "https://img.yugipedia.com/2/2f/DragonofIlluminationSanctuarysShield-2024-EN-EScR-UE.png",
+          "9fe7b89f-db15-48ef-ac2a-af6810cba716": "https://img.yugipedia.com/3/3a/ElttaestheMASTERofDUELS-2024-EN-EScR-UE.png",
+          "b6fe9a88-8aa2-4b28-a99a-aa21f466fc88": "https://img.yugipedia.com/2/2e/LightLeadingtheValiant-2025-EN-EScR-UE.png",
+          "e9f4a58f-fa78-4717-bbb4-b04e610443e1": "https://img.yugipedia.com/6/6a/TheLadysProtectors-2025-EN-EScR-UE.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "6829433b-5f96-4576-a6d0-09744792689a": {
+            "image": "https://img.yugipedia.com/8/89/EHEROPitBoss-2013-EN-UR-UE.png"
+          },
+          "3dbf2c6a-3ecf-41c1-aadf-18b2ae4f1659": {
+            "image": "https://img.yugipedia.com/c/c0/TheTwinKingsFoundersoftheEmpire-2014-EN-UR-UE.png"
+          },
+          "5619da15-0819-42b7-a92c-9767670bee77": {
+            "image": "https://img.yugipedia.com/4/4a/LeonardosSilverSkyship-2014-EN-UR-UE.png"
+          },
+          "bd7ac65f-fa1a-4374-995b-75d8b5329794": {
+            "image": "https://img.yugipedia.com/1/1d/Ulevo-WCS-EN-UR-UE.png"
+          },
+          "02c49365-b4a1-4dab-8078-8f64759206d8": {
+            "image": "https://img.yugipedia.com/b/b2/KuzunohatheOnmyojin-2015-EN-EScR-UE.png"
+          },
+          "bc31bfa0-e98f-4e77-be8d-8b019e873555": {
+            "image": "https://img.yugipedia.com/4/40/MeteotheMatchless-WCS-EN-UR-UE.png"
+          },
+          "f4a9ac51-3a87-43d9-bded-820c2dc82e44": {
+            "image": "https://img.yugipedia.com/1/1a/SakyoSwordmasteroftheFarEast-2015-EN-EScR-UE.png"
+          },
+          "c8e5a2df-1966-4549-b4be-59a6a3037960": {
+            "image": "https://img.yugipedia.com/b/b1/KingofDestructionXexex-WCS-EN-UR-UE.jpg"
+          },
+          "000406d8-0d60-4164-b8d4-25783fbcbd4c": {
+            "image": "https://img.yugipedia.com/6/65/JunotheCelestialGoddess-2016-EN-EScR-UE.png"
+          },
+          "4727433f-3fcc-458a-b8a2-481f3ede2c9c": {
+            "image": "https://img.yugipedia.com/4/44/QueenofFateEternia-WCS-EN-UR-UE.png"
+          },
+          "6b29b8d3-65c2-4c4e-8f28-6e183589bb3d": {
+            "image": "https://img.yugipedia.com/6/67/ShelgatheTriWarlord-2016-EN-EScR-UE.png"
+          },
+          "372b3289-b123-46ff-89ba-26722d432def": {
+            "image": "https://img.yugipedia.com/0/0c/TestamentoftheArcaneLords-WCPS-EN-UR-UE.jpg"
+          },
+          "1201e11f-85e5-4c43-93b8-ace938d7fbfe": {
+            "image": "https://img.yugipedia.com/5/5c/SanctityofDragon-2017-EN-EScR-UE.png"
+          },
+          "190f4c39-818f-41f6-bf0d-f9b62768820c": {
+            "image": "https://img.yugipedia.com/5/5f/ArmamentoftheLethalLords-WCPS-EN-UR-UE.jpg"
+          },
+          "44502a83-0602-495b-8a97-c43534b9c213": {
+            "image": "https://img.yugipedia.com/c/ce/IronKnightofRevolution-2017-EN-EScR-UE.png"
+          },
+          "a92c79b6-ee10-4655-850f-de89af398bdc": {
+            "image": "https://img.yugipedia.com/3/38/ChimaeratheMasterofBeasts-WCPS-EN-UR-UE.png"
+          },
+          "d6841cdd-dc81-42a6-92ff-49a059beeb92": {
+            "image": "https://img.yugipedia.com/3/3d/NoritoshiinDarkestRainment-2018-EN-EScR-UE.png"
+          },
+          "2425c856-9a01-4607-818b-26ba7b099d9e": {
+            "image": "https://img.yugipedia.com/e/e3/EmperorofLightning-WCPS-EN-UR-UE.png"
+          },
+          "72449b8f-de51-46fb-ade3-b182135d07fd": {
+            "image": "https://img.yugipedia.com/d/dd/AmatsuOkamioftheDivinePeaks-2018-EN-EScR-UE.png"
+          },
+          "87a3c7cd-9d90-4c70-ad7f-8be2107be8d0": {
+            "image": "https://img.yugipedia.com/1/1a/TyrtheVanquishingWarlord-WCPS-EN-UR-UE.png"
+          },
+          "27739952-6bf8-467c-945d-4934fa920a5c": {
+            "image": "https://img.yugipedia.com/f/f5/KaiserEagletheHeavensMandate-2019-EN-EScR-UE.png"
+          },
+          "013ec2c5-a6b7-41bf-bbe6-86c7a71f8b5e": {
+            "image": "https://img.yugipedia.com/0/09/LoreleitheSymphonicArsenal-WCPS-EN-UR-UE.png"
+          },
+          "6bed8580-b5de-40cd-81fb-5822b1dac56a": {
+            "image": "https://img.yugipedia.com/a/a6/SkyfaringCastleoftheBlackForest-2019-EN-EScR-UE.png"
+          },
+          "8a3ddd30-5609-4b15-a13d-595b8d4f7ab5": {
+            "image": "https://img.yugipedia.com/2/2f/AggibatheMalevolentShnnSyo-WCPS-EN-UR-UE.png"
+          },
+          "12486846-5d9a-4cfd-bbd1-34fa004ed006": {
+            "image": "https://img.yugipedia.com/1/19/MasterfulMagicianServantoftheSanctuary-2023-EN-EScR-UE.png"
+          },
+          "202c1755-14e7-4b58-9273-e385a01d94d4": {
+            "image": "https://img.yugipedia.com/9/90/SkunatheLeonineRakan-WCPS-EN-UR-UE.png"
+          },
+          "42da8fe4-b259-4a8e-a3dc-a2102813a9f6": {
+            "image": "https://img.yugipedia.com/8/83/GatebridgeotheWaterfrontWarbeast-2023-EN-EScR-UE.png"
+          },
+          "ec7cd853-8b9b-40f1-9ce6-33a567b21add": {
+            "image": "https://img.yugipedia.com/archive/7/7c/20190608103009%21StardustDivinity-2010-EN-UR-UE.png"
+          },
+          "923fef7e-7028-45e3-a10c-b36aaf5c1abb": {
+            "image": "https://img.yugipedia.com/2/2f/DragonofIlluminationSanctuarysShield-2024-EN-EScR-UE.png"
+          },
+          "60862231-edce-42a3-b49b-c1da9ef13e2c": {
+            "image": "https://img.yugipedia.com/0/08/GrizzlytheRedStarBeast-2010-EN-UR-UE.jpg"
+          },
+          "9fe7b89f-db15-48ef-ac2a-af6810cba716": {
+            "image": "https://img.yugipedia.com/3/3a/ElttaestheMASTERofDUELS-2024-EN-EScR-UE.png"
+          },
+          "eb937117-9d66-4912-814a-5de3c37bee85": {
+            "image": "https://img.yugipedia.com/6/6a/KingLandiatheGoldfang-2011-EN-UR-UE.jpg"
+          },
+          "b6fe9a88-8aa2-4b28-a99a-aa21f466fc88": {
+            "image": "https://img.yugipedia.com/2/2e/LightLeadingtheValiant-2025-EN-EScR-UE.png"
+          },
+          "fab293e3-4d2c-400c-b10b-1e61643cceab": {
+            "image": "https://img.yugipedia.com/e/e1/QueenNereiatheSilvercrown-2011-EN-UR-UE.jpg"
+          },
+          "e9f4a58f-fa78-4717-bbb4-b04e610443e1": {
+            "image": "https://img.yugipedia.com/6/6a/TheLadysProtectors-2025-EN-EScR-UE.png"
+          },
+          "d48d0e13-1a33-44c2-b537-006ae638d230": {
+            "image": "https://img.yugipedia.com/9/98/LegendaryDragonofWhite-2012-EN-UR-UE.jpg"
+          },
+          "6c2a6418-2141-4e6e-96fe-4e1537a08a97": {
+            "image": "https://img.yugipedia.com/3/3c/LegendaryMagicianofDark-2012-EN-UR-UE.png"
+          },
+          "13ef0e11-7738-4d33-b01e-ad9830e5fc27": {
+            "image": "https://img.yugipedia.com/archive/6/6a/20180118195025%21GrandopolisTheEternalGoldenCity-2013-EN-UR-UE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "bd7ac65f-fa1a-4374-995b-75d8b5329794",
+          "card": "3b49bbd3-a56a-4a84-946c-14fa2eaa50d4",
+          "suffix": "401",
+          "rarity": "ultra"
+        },
+        {
+          "id": "bc31bfa0-e98f-4e77-be8d-8b019e873555",
+          "card": "11096921-9955-4672-8be2-00402583bac8",
+          "suffix": "402",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c8e5a2df-1966-4549-b4be-59a6a3037960",
+          "card": "2bcd0637-d72d-4d3b-bc54-ae57fd1e6587",
+          "suffix": "501",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4727433f-3fcc-458a-b8a2-481f3ede2c9c",
+          "card": "49f00873-3739-4c2f-b006-229d27e7fa4c",
+          "suffix": "502",
+          "rarity": "ultra"
+        },
+        {
+          "id": "372b3289-b123-46ff-89ba-26722d432def",
+          "card": "1651787d-4457-47ef-8a70-5d9d07a7f552",
+          "suffix": "601",
+          "rarity": "ultra"
+        },
+        {
+          "id": "190f4c39-818f-41f6-bf0d-f9b62768820c",
+          "card": "14f0f12c-bbe6-4e84-9962-152d5f2a0604",
+          "suffix": "602",
+          "rarity": "ultra"
+        },
+        {
+          "id": "a92c79b6-ee10-4655-850f-de89af398bdc",
+          "card": "1c1f6109-0a61-430d-b22d-d63eae5c8fc1",
+          "suffix": "701",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2425c856-9a01-4607-818b-26ba7b099d9e",
+          "card": "2c01e0be-97ff-4005-baa2-07d3f82cb0a9",
+          "suffix": "702",
+          "rarity": "ultra"
+        },
+        {
+          "id": "87a3c7cd-9d90-4c70-ad7f-8be2107be8d0",
+          "card": "381fe370-89b2-44a1-88bc-4daa60d43542",
+          "suffix": "801",
+          "rarity": "ultra"
+        },
+        {
+          "id": "013ec2c5-a6b7-41bf-bbe6-86c7a71f8b5e",
+          "card": "3802264f-60ea-463e-bea5-f5bb5e21cef2",
+          "suffix": "802",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8a3ddd30-5609-4b15-a13d-595b8d4f7ab5",
+          "card": "9bdaa527-489a-47a6-b3dd-ca254e49fd61",
+          "suffix": "901",
+          "rarity": "ultra"
+        },
+        {
+          "id": "202c1755-14e7-4b58-9273-e385a01d94d4",
+          "card": "e68445d1-dbe9-44bf-8955-83b008f43713",
+          "suffix": "902",
+          "rarity": "ultra"
+        },
+        {
+          "id": "ec7cd853-8b9b-40f1-9ce6-33a567b21add",
+          "card": "74fd852f-d0f0-4207-919b-d0bb4d92ef7a",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "60862231-edce-42a3-b49b-c1da9ef13e2c",
+          "card": "cc3aea98-392e-4f4e-a895-211da51e260c",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "eb937117-9d66-4912-814a-5de3c37bee85",
+          "card": "41b5d7c3-d54c-41ee-93b8-dfc04d20ead3",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "fab293e3-4d2c-400c-b10b-1e61643cceab",
+          "card": "5f3ef411-5815-4c4b-8943-d1de9dac9268",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d48d0e13-1a33-44c2-b537-006ae638d230",
+          "card": "351b81e1-6f94-4294-b97b-2eed8588090f",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "6c2a6418-2141-4e6e-96fe-4e1537a08a97",
+          "card": "192c2da9-7a09-4971-9374-5d9b433b359c",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "13ef0e11-7738-4d33-b01e-ad9830e5fc27",
+          "card": "ad416592-30e2-40b1-9cd4-262fec44946a",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "6829433b-5f96-4576-a6d0-09744792689a",
+          "card": "66a3ec30-5126-4eb5-984c-597ec02c98f9",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "3dbf2c6a-3ecf-41c1-aadf-18b2ae4f1659",
+          "card": "d423a620-43e4-4c3c-b920-5766b10f2543",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5619da15-0819-42b7-a92c-9767670bee77",
+          "card": "105c0e3f-3e6b-44b4-aa80-6139d723dbfa",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "02c49365-b4a1-4dab-8078-8f64759206d8",
+          "card": "dd932588-5cd7-4748-be66-65e13bbba9a4",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "f4a9ac51-3a87-43d9-bded-820c2dc82e44",
+          "card": "97c16c0f-be99-4844-803b-0f27af2d8f6d",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "000406d8-0d60-4164-b8d4-25783fbcbd4c",
+          "card": "869c525c-cdf8-4e14-a6da-59d4c5497c2f",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "6b29b8d3-65c2-4c4e-8f28-6e183589bb3d",
+          "card": "fef2cd19-a228-4c42-9573-e1c3019bd0e2",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "1201e11f-85e5-4c43-93b8-ace938d7fbfe",
+          "card": "4afe3df1-11de-48b5-b6cb-17437ccf99ab",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "44502a83-0602-495b-8a97-c43534b9c213",
+          "card": "44201f73-8764-4f80-96ea-a7b397f47514",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "d6841cdd-dc81-42a6-92ff-49a059beeb92",
+          "card": "215161b0-d0ca-4002-86b4-19045c007487",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "72449b8f-de51-46fb-ade3-b182135d07fd",
+          "card": "a35e7c32-0439-41c6-aa6e-51641aae345c",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "27739952-6bf8-467c-945d-4934fa920a5c",
+          "card": "a334ab73-b801-4a87-b916-727493ea15b5",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "6bed8580-b5de-40cd-81fb-5822b1dac56a",
+          "card": "3903be73-8395-473e-bd14-797fef94e6f7",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "12486846-5d9a-4cfd-bbd1-34fa004ed006",
+          "card": "49ef708d-a9ef-421c-9240-33a407ef95f4",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "42da8fe4-b259-4a8e-a3dc-a2102813a9f6",
+          "card": "046a7449-0fbb-471d-9dad-ca2b5b9faad0",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "923fef7e-7028-45e3-a10c-b36aaf5c1abb",
+          "card": "aec18e49-7874-41da-b89c-0a6b164cd493",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "9fe7b89f-db15-48ef-ac2a-af6810cba716",
+          "card": "b46226d1-485f-4894-9e03-537574c36e09",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "b6fe9a88-8aa2-4b28-a99a-aa21f466fc88",
+          "card": "c7385881-3c6b-461e-8cdf-4362e8a5434a",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "e9f4a58f-fa78-4717-bbb4-b04e610443e1",
+          "card": "5aaef988-140d-4c8f-9d1f-441f013d331e",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! World Championship prize cards",
+      "id": 70768
+    }
+  }
+}

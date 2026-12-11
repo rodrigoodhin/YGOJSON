@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "f6480894-593c-4f9a-910f-480ecb788fbd",
+  "date": "2026-08-05",
+  "name": {
+    "en": "Fusion Cup Rewards"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/4/4c/Fusion_Cup_Rewards-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "4faf70bc-416f-4a22-8d26-b222112987af",
+          "card": "2ceb87e9-117d-47b2-86db-87d3259fffcf"
+        },
+        {
+          "id": "c78f3794-43b2-4c51-9566-d3f7663ce7d6",
+          "card": "fa8a5979-3964-4ceb-8b37-34f0e56d93d6"
+        },
+        {
+          "id": "081f48d2-dbf9-435d-a663-ff37e5e8694f",
+          "card": "83cf9a40-6a23-416a-a6c5-315a10c24fb2"
+        },
+        {
+          "id": "bc1dc339-6fb9-447e-b638-a1600cc18d9c",
+          "card": "1f6c9eb4-8813-43f4-bb1b-84a55aa86444"
+        },
+        {
+          "id": "f6c387be-ce6e-4b55-b3de-9b1965bde7ac",
+          "card": "d2cb0376-2370-4a5f-baa3-2da570f39d1a"
+        },
+        {
+          "id": "29b51ee7-a568-4126-b4cd-55d9c3b874d8",
+          "card": "dbaa5342-d566-4ca4-b254-fe1baf9771a2"
+        },
+        {
+          "id": "904a4fea-efa2-49fa-8f7d-14d8c20de7bd",
+          "card": "e244b293-97e8-4b72-8953-14362df9f1ff"
+        },
+        {
+          "id": "e68d5e3b-e2a4-4dc3-be15-e05336987770",
+          "card": "fdaf24f3-d46a-47c3-8429-867c499db88e"
+        },
+        {
+          "id": "86e7b6b6-1ea7-4558-ab6e-62eb300966b0",
+          "card": "e5f9f775-0fb2-4b65-836a-8b4739055d2e"
+        },
+        {
+          "id": "b242f30b-62ca-4521-9410-377a3010f431",
+          "card": "5d00cec2-f308-4ca1-a601-26766216cbde"
+        },
+        {
+          "id": "a68bf122-8c98-4d68-88cf-956d7ed058eb",
+          "card": "cc4bf72e-8314-4715-9c2d-b29f16f8d9e1"
+        },
+        {
+          "id": "908d99f9-cb6d-4333-aa71-95cc5afbb943",
+          "card": "2940f8c1-6d66-4ad2-a999-ef7c0cd963c0"
+        },
+        {
+          "id": "dfe484a9-cf36-450c-ad51-e14023123299",
+          "card": "e8511ae0-f67f-4768-93b1-0edc21358db0"
+        },
+        {
+          "id": "342b0cf3-7945-4cad-9ea7-909d551bc2bf",
+          "card": "a59a9dad-f5be-487a-8c4d-9b4ae35c5e0c"
+        },
+        {
+          "id": "261413a5-8348-41f3-b748-daca4e54e322",
+          "card": "f03a13bd-bd77-42bd-81d1-b0b3197d1426"
+        },
+        {
+          "id": "244ec02c-75a7-47a5-a58a-698b2b86158c",
+          "card": "eea66eea-be45-4396-bf37-33a3cd750dd8"
+        },
+        {
+          "id": "59033d7d-91f9-4ba1-b30a-22857f3628c7",
+          "card": "43d98c6e-9a00-4704-9ab3-8b2775d66a71"
+        },
+        {
+          "id": "aba0c1d8-5e46-4a36-9d74-f33d5dd99718",
+          "card": "567d817e-4673-4334-b2a1-a6560b29b75b"
+        },
+        {
+          "id": "ae8dc581-2186-4555-b6bb-b8588ef22ea8",
+          "card": "d9ea697c-5e0c-40bc-a9e0-10fd2f04b191"
+        },
+        {
+          "id": "3d197f76-2bf9-420b-b2fa-ac0b596ecc80",
+          "card": "433477dc-7689-4515-aa0e-a776cd7decad"
+        },
+        {
+          "id": "c9e75a13-ba10-41ed-8d1e-ae8fd4602ab5",
+          "card": "861cce0c-a1fb-4a7e-adc7-12f4cde612a4"
+        },
+        {
+          "id": "d2fe1f9f-e7bf-4ca2-b170-338cc501ccb9",
+          "card": "67677888-7b99-4c00-b365-5b46b5d2437e"
+        },
+        {
+          "id": "d9411082-cbe0-42d9-bc4e-7b738d637eb6",
+          "card": "ef60a424-06ad-4a65-98a6-d7abc916f73d"
+        },
+        {
+          "id": "fde43370-e3f9-4481-b415-8cf8748773fa",
+          "card": "d93cada1-3f0a-4515-a8ec-cb6f5ce8d0e0"
+        },
+        {
+          "id": "3191a82e-6190-46f4-8668-69315321e43f",
+          "card": "5dffce61-1f2d-4b14-9972-1d04711749c3"
+        },
+        {
+          "id": "3e4b6a27-7fda-4092-ab62-8ec4a6eb3a93",
+          "card": "5f2ebada-fed2-4713-8a84-a3a5cee2014d"
+        },
+        {
+          "id": "399ea477-613c-4b7e-b215-61af6281273f",
+          "card": "10f7dc3e-1e7c-4489-b860-9fcd7ee32fd3"
+        },
+        {
+          "id": "4db82a9b-d1f6-4c55-8a96-4a8ac4f9e074",
+          "card": "30789fb2-47bd-4cb7-92aa-8308aa944021"
+        },
+        {
+          "id": "988156ac-85d1-4bbb-ad44-4716ff821bcb",
+          "card": "0c63e15c-ce49-440d-8f9b-e0706ed2750a"
+        },
+        {
+          "id": "35a121b6-3ce0-401e-b279-2f109cce8e42",
+          "card": "2de7bf3b-0a94-4b53-b619-1f26e31710f3"
+        },
+        {
+          "id": "6aae998d-5949-4f76-9475-9ca18289609a",
+          "card": "338090cb-1638-49b6-be76-f4f4fc5765e2"
+        },
+        {
+          "id": "5251358a-06a8-424c-84ce-90c2d7fa34de",
+          "card": "9f81ba34-837c-4a62-afd4-ac483fcb795d"
+        },
+        {
+          "id": "58b3a1a3-faa1-4334-8a30-b4a0657ed251",
+          "card": "f2a4c75f-9f25-4a4f-94ba-2f120554a0aa"
+        },
+        {
+          "id": "21175817-aadd-4b64-b5f6-8a4441e63a13",
+          "card": "e069339f-dc78-4260-affa-ca97e9d9538d"
+        },
+        {
+          "id": "2cdf0b5f-c1f6-49d5-aadb-ab96aa379503",
+          "card": "9858036f-96df-451f-bc28-adc9232c61ca"
+        },
+        {
+          "id": "7a1d6d44-ed3c-47ae-b401-f34a07c3a3d0",
+          "card": "a6293f3e-22da-4497-bb44-1cadfcc217b8"
+        },
+        {
+          "id": "3b41754a-6962-4fd0-9867-bf58eb825e0a",
+          "card": "f5cc393e-ce5a-4c84-916f-18ffd7700eca"
+        },
+        {
+          "id": "3c2bd9a8-35e0-4444-9e35-e3df402a9898",
+          "card": "5f436ca7-8403-45a5-a27a-5bb3402c9e2d"
+        },
+        {
+          "id": "c8c3c833-9b9b-4956-a107-5fd6f129066a",
+          "card": "7ddf5714-67aa-40fc-a4f2-75d3db89935e"
+        },
+        {
+          "id": "571b396b-6b9c-44d7-97bb-c9c2c20a6c1d",
+          "card": "22fc49a4-04dd-456a-b25e-86dc9387ae87"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Fusion Cup Rewards",
+      "id": 1209750
+    }
+  }
+}

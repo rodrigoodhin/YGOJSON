@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "112262cc-5f3b-47e9-9a43-c199f5c1550a",
+  "text": {
+    "en": {
+      "name": "Pi\u00f1a Punicore",
+      "effect": "During the Main Phase, if this card is in your hand or GY (Quick Effect): You can target 1 \"Pi\u00f1a\" monster you control; Special Summon this card (but banish it when it leaves the field), and if you do, return that monster to the hand. You can only use this effect of \"Pi\u00f1a Punicore\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Place 1 \"Pi\u00f1a\" Pendulum Monster from your Extra Deck in your Pendulum Zone.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d4\u30a3\u30cb\u30e3\u30fb\u30d7\u30cb\u30b3\u30fc\u30eb"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "earth",
+  "type": "illusion",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 0,
+  "def": 3000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "0763676f-f189-44fe-b9e4-0ffdf280c833",
+      "card": "https://img.yugipedia.com/d/d9/Pi%C3%B1aPunicore-PASO-JP-OP.png"
+    }
+  ],
+  "sets": [],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Pi\u00f1a Punicore",
+        "id": 1248666
+      }
+    ]
+  },
+  "series": []
+}

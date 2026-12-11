@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "11b8513b-e81b-4823-97fd-182e0abe7b72",
+  "text": {
+    "en": {
+      "name": "Cubic Vajra",
+      "effect": "Add 1 card from your Deck to your hand that has an effect that places Cubic Counter(s), then if you added a monster, inflict 800 damage to your opponent. You can banish this card from your GY; Special Summon 1 \"Vijam the Cubic Seed\" from your GY, then you can Fusion Summon 1 \"Cubic\" Fusion Monster from your Extra Deck, using monsters from your hand or field. You can only use each effect of \"Cubic Vajra\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u65b9\u754c\u96f7\u9706"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "209ab9a2-3983-462a-9b89-17e8fcd08f6a",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100463004.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100463004.jpg"
+    }
+  ],
+  "sets": [
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6",
+    "1853a817-ab4a-44d6-9e82-cf9acb9e17b6"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Cubic Vajra",
+        "id": 1242827
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100463004,
+      "name": "cubic-vajra-16108"
+    }
+  },
+  "series": [
+    "bc212495-6fbe-472a-9721-abdca4c912fb"
+  ]
+}

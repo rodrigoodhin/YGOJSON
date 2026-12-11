@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "9f504f8a-1cc3-4262-a500-6ac51448221c",
+  "name": {
+    "en": "30th Anniversary Demon's Pack",
+    "ja": "\uff13\uff10\uff54\uff48 \uff21\uff2e\uff2e\uff29\uff36\uff25\uff32\uff33\uff21\uff32\uff39 \uff24\uff25\uff2d\uff2f\uff2e\uff07\uff33 \uff30\uff21\uff23\uff2b"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "VP26-JP",
+      "date": "2026-05-28",
+      "image": "https://img.yugipedia.com/archive/c/c6/20260507092647%21VP26-BoosterJP.png",
+      "cardImages": {
+        "unlimited": {
+          "32c038d0-1ab2-4fd9-b502-5afb1d424716": "https://img.yugipedia.com/c/c0/SummonedSkull-VP26-JP-PScR.png",
+          "81cdd9ae-d0c7-4c89-a729-3dcf799f9da8": "https://img.yugipedia.com/0/0c/ArchfiendsOrigin-VP26-JP-UR.png",
+          "4f57ed8d-2cf6-4928-9264-2125ce8ff5be": "https://img.yugipedia.com/e/e5/MakouraitheLightningStrike-VP26-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "4f57ed8d-2cf6-4928-9264-2125ce8ff5be": {
+            "image": "https://img.yugipedia.com/e/e5/MakouraitheLightningStrike-VP26-JP-UR.png"
+          },
+          "81cdd9ae-d0c7-4c89-a729-3dcf799f9da8": {
+            "image": "https://img.yugipedia.com/0/0c/ArchfiendsOrigin-VP26-JP-UR.png"
+          },
+          "32c038d0-1ab2-4fd9-b502-5afb1d424716": {
+            "image": "https://img.yugipedia.com/c/c0/SummonedSkull-VP26-JP-PScR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009597000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/archive/c/c6/20260507092647%21VP26-BoosterJP.png",
+      "cards": [
+        {
+          "id": "32c038d0-1ab2-4fd9-b502-5afb1d424716",
+          "card": "a0265517-063f-4ffa-8b4e-31acd1512992",
+          "suffix": "001",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "81cdd9ae-d0c7-4c89-a729-3dcf799f9da8",
+          "card": "e22e7d4a-3666-4a27-a5ee-9c1f136a79de",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4f57ed8d-2cf6-4928-9264-2125ce8ff5be",
+          "card": "99441865-8d45-40ea-911d-636ce5219270",
+          "suffix": "003",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "30th Anniversary Demon's Pack",
+      "id": 1188015
+    }
+  }
+}

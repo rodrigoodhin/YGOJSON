@@ -1,0 +1,29 @@
+{
+  "id": "e31c9210-6c7b-4b6d-bf9c-95163dd5bfd2",
+  "name": {
+    "en": "Trirealm Rift",
+    "ja": "\u7570\u89e3\u25b3",
+    "zh-CN": "\u5f02\u89e3\u25b3",
+    "fr": "Faille du Triroyaume",
+    "de": "Dreireich-Riss",
+    "it": "Fenditura Trireame",
+    "pt": "Fenda Trirreino",
+    "es": "Trirreino del Desgarro"
+  },
+  "archetype": true,
+  "members": [
+    "1412ba1e-de32-4b62-8243-e33f7dbd51a5",
+    "1e6344b2-197e-4a2b-bee4-9dc0e4fdcf5a",
+    "32871ec2-3743-41ba-b960-13bfb9d69ae3",
+    "7a72ef5e-dea5-494b-ba16-925f0d9eff20",
+    "ee60f261-d027-46ab-8cc5-1b602c555951",
+    "fdb42946-5fcc-462b-bc71-97edca050f95",
+    "fe1ee07c-8429-4dfa-848d-d4c55d42caf4"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Trirealm Rift",
+      "id": 1210506
+    }
+  }
+}

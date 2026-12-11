@@ -1,0 +1,123 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "06c22c06-356e-4b9d-a2b1-2b8273b59c66",
+  "name": {
+    "en": "Battle City Tournament Kit"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "TKN4-EN",
+      "cardImages": {
+        "unlimited": {
+          "ed92c70d-37d7-48ed-b3d1-03906bc5ae97": "https://img.yugipedia.com/2/25/Token-TKN4-EN-SR-UE-OjamaYellow.png",
+          "413ddcbd-f407-4ff8-9df4-10654cbb4096": "https://img.yugipedia.com/c/ce/Token-TKN4-EN-SR-UE-OjamaBlack.png",
+          "7e47e877-52c2-4cf9-82bc-10df5a831c3e": "https://img.yugipedia.com/a/ae/Token-TKN4-EN-SR-UE-OjamaGreen.png",
+          "cd98d3c2-11c5-43e1-a3ee-b69448d3af2c": "https://img.yugipedia.com/e/ea/Token-TKN4-EN-SR-UE-OjamaBlue.png",
+          "0a32e851-206c-4afa-806a-3c220b1bcc9d": "https://img.yugipedia.com/7/79/Token-TKN4-EN-SR-UE-OjamaRed.png",
+          "e44df8fd-2d5a-4b0c-9d71-f0f2217b314d": "https://img.yugipedia.com/1/14/Token-TKN4-EN-SR-UE-MechaPhantomBeast.png",
+          "ce93cd2a-4164-42f4-90d8-105e33508fb5": "https://img.yugipedia.com/7/78/Token-TKN4-EN-SR-UE-BattleCity.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "0a32e851-206c-4afa-806a-3c220b1bcc9d": {
+            "image": "https://img.yugipedia.com/7/79/Token-TKN4-EN-SR-UE-OjamaRed.png"
+          },
+          "e44df8fd-2d5a-4b0c-9d71-f0f2217b314d": {
+            "image": "https://img.yugipedia.com/1/14/Token-TKN4-EN-SR-UE-MechaPhantomBeast.png"
+          },
+          "ed92c70d-37d7-48ed-b3d1-03906bc5ae97": {
+            "image": "https://img.yugipedia.com/2/25/Token-TKN4-EN-SR-UE-OjamaYellow.png"
+          },
+          "ce93cd2a-4164-42f4-90d8-105e33508fb5": {
+            "image": "https://img.yugipedia.com/7/78/Token-TKN4-EN-SR-UE-BattleCity.png"
+          },
+          "413ddcbd-f407-4ff8-9df4-10654cbb4096": {
+            "image": "https://img.yugipedia.com/c/ce/Token-TKN4-EN-SR-UE-OjamaBlack.png"
+          },
+          "7e47e877-52c2-4cf9-82bc-10df5a831c3e": {
+            "image": "https://img.yugipedia.com/a/ae/Token-TKN4-EN-SR-UE-OjamaGreen.png"
+          },
+          "cd98d3c2-11c5-43e1-a3ee-b69448d3af2c": {
+            "image": "https://img.yugipedia.com/e/ea/Token-TKN4-EN-SR-UE-OjamaBlue.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "cbef3c5e-2ed0-4dae-8568-26577ad0564a",
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "ed92c70d-37d7-48ed-b3d1-03906bc5ae97",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "super"
+        },
+        {
+          "id": "413ddcbd-f407-4ff8-9df4-10654cbb4096",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "super"
+        },
+        {
+          "id": "7e47e877-52c2-4cf9-82bc-10df5a831c3e",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "010",
+          "rarity": "super"
+        },
+        {
+          "id": "cd98d3c2-11c5-43e1-a3ee-b69448d3af2c",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "011",
+          "rarity": "super"
+        },
+        {
+          "id": "0a32e851-206c-4afa-806a-3c220b1bcc9d",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "012",
+          "rarity": "super"
+        },
+        {
+          "id": "e44df8fd-2d5a-4b0c-9d71-f0f2217b314d",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "013",
+          "rarity": "super"
+        },
+        {
+          "id": "ce93cd2a-4164-42f4-90d8-105e33508fb5",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "014",
+          "rarity": "super"
+        }
+      ],
+      "externalIDs": {
+        "ygoprodeck": "Battle City Tournament Kit"
+      }
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Battle City Tournament Kit",
+      "id": 306959
+    }
+  }
+}

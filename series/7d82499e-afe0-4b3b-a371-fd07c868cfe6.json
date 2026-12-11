@@ -1,0 +1,33 @@
+{
+  "id": "7d82499e-afe0-4b3b-a371-fd07c868cfe6",
+  "name": {
+    "en": "GMX",
+    "fr": "GMX",
+    "de": "GMX",
+    "it": "GMX",
+    "pt": "GMX",
+    "es": "GMX",
+    "ja": "\uff27\uff2d\uff38",
+    "zh-CN": "GMX"
+  },
+  "archetype": true,
+  "members": [
+    "45e9a5c3-9cae-4a6e-b574-cbca5322eace",
+    "70dd593f-0cc8-4375-9014-a10899e6adf3",
+    "8bbe99c9-f68e-4492-b271-6c551db1f125",
+    "95d4e485-4b25-4847-966b-ee060089479b",
+    "97a97970-f491-4b5f-8ea9-9652f669b8ad",
+    "a7848d5d-6046-4732-a60e-3181bda3ff59",
+    "a7dfbe6f-9d83-4584-b447-b79dbff799d2",
+    "ab85409e-8842-4c49-87ff-c553a9774b3d",
+    "d7fd1def-de10-4e8c-bf06-16a3d106bf5c",
+    "e4e7e383-3970-43ae-aceb-ded2590b5201",
+    "f1a43a0b-bfe6-4fa8-addb-600aea318a2a"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "GMX",
+      "id": 1170924
+    }
+  }
+}

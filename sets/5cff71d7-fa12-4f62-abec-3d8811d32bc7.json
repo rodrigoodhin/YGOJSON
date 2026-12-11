@@ -1,0 +1,806 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "5cff71d7-fa12-4f62-abec-3d8811d32bc7",
+  "name": {
+    "en": "Limited Pack GX: Ra Yellow",
+    "ja": "\uff2c\uff29\uff2d\uff29\uff34\uff25\uff24 \uff30\uff21\uff23\uff2b \uff27\uff38 \uff0d\u30e9\u30fc\u30a4\u30a8\u30ed\u30fc\uff0d"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "LPG2-JP",
+      "date": "2026-07-25",
+      "image": "https://img.yugipedia.com/b/b0/LPG2-BoosterJP.png",
+      "cardImages": {
+        "unlimited": {
+          "29e01696-cf6c-46e7-abe2-a6f0a079905c": "https://img.yugipedia.com/1/1a/DarkTyranno-LPG2-JP-UR.png",
+          "fcefa35c-3744-4e03-9da2-d5a3bb545ce5": "https://img.yugipedia.com/e/ec/DarkTyranno-LPG2-JP-ScR.png",
+          "a1a4af46-c510-4e1e-b67c-8087779b703c": "https://img.yugipedia.com/c/ce/ArcanaForceXIITheHangman-LPG2-JP-UR.png",
+          "16c91026-5d7d-4641-bd92-dfa9d15be37d": "https://img.yugipedia.com/c/cd/ArcanaForceXIITheHangman-LPG2-JP-ScR.png",
+          "3418ac8f-dab3-4fa6-afd9-fe3a937a96d0": "https://img.yugipedia.com/7/76/ArcanaForceXIITheHangman-LPG2-JP-PScR.png",
+          "61ae351e-2147-4c83-a189-49b735b80f89": "https://img.yugipedia.com/1/14/CandelatotheBeastofLight-LPG2-JP-UR.png",
+          "b853bd1d-cb79-4447-b671-5265fe5a3db9": "https://img.yugipedia.com/6/64/CandelatotheBeastofLight-LPG2-JP-ScR.png",
+          "d6ccc538-e7bf-45d0-bfeb-54da9bd8021c": "https://img.yugipedia.com/4/45/CandelatotheBeastofLight-LPG2-JP-PScR.png",
+          "4ef37d41-7aad-401b-9bb3-b5345cc0a97a": "https://img.yugipedia.com/7/76/PlasmaWarriorEitom-LPG2-JP-UR.png",
+          "5b7e7668-ae13-41a8-ae21-63181c836a42": "https://img.yugipedia.com/0/09/PlasmaWarriorEitom-LPG2-JP-ScR.png",
+          "ac20bb14-8480-4241-b63c-bd8dd17352c0": "https://img.yugipedia.com/5/5f/PlasmaWarriorEitom-LPG2-JP-PScR.png",
+          "5e29d571-e69e-4456-8dc8-d4fbb8d8d0a7": "https://img.yugipedia.com/e/ec/WhiteKnightLord-LPG2-JP-UR.png",
+          "43e5d54b-b7df-444e-889a-3302d13ff5a8": "https://img.yugipedia.com/e/e7/WhiteKnightLord-LPG2-JP-ScR.png",
+          "45a38401-e743-4b32-8dab-11d73983bb60": "https://img.yugipedia.com/e/ea/InvincibleDemiseLord-LPG2-JP-UR.png",
+          "24ed77b5-6aea-4b2a-8433-5744406ff4c2": "https://img.yugipedia.com/9/9e/InvincibleDemiseLord-LPG2-JP-ScR.png",
+          "40bb5a2c-7cf6-4503-8daa-442f557a8f2c": "https://img.yugipedia.com/9/9b/InvincibleDemiseLord-LPG2-JP-PScR.png",
+          "fdd29ca3-6293-44ea-b631-b2593474be93": "https://img.yugipedia.com/b/b2/ElementalHEROClayGuardsman-LPG2-JP-UR.png",
+          "d8f36442-03ed-46ce-be2d-4939699d1732": "https://img.yugipedia.com/e/e3/ElementalHEROClayGuardsman-LPG2-JP-ScR.png",
+          "cde48ca1-2f79-4af0-b43a-a2042dc58767": "https://img.yugipedia.com/e/ee/ElementalHEROClayGuardsman-LPG2-JP-PScR.png",
+          "f3182b45-5b09-40e9-80e1-1f17b6874356": "https://img.yugipedia.com/7/75/DollHammer-LPG2-JP-UR.png",
+          "beb8c51b-82ea-44f5-a238-98d18038fa11": "https://img.yugipedia.com/6/69/DollHammer-LPG2-JP-ScR.png",
+          "1eaa4d13-bdfa-40ca-850e-1fad1881c889": "https://img.yugipedia.com/f/fa/QuickSummon-LPG2-JP-UR.png",
+          "73c7f3c7-447b-43f4-a283-923d944e58d6": "https://img.yugipedia.com/7/79/QuickSummon-LPG2-JP-ScR.png",
+          "243f52f8-35e7-4154-bed7-06b0da748e65": "https://img.yugipedia.com/4/47/QuickSummon-LPG2-JP-PScR.png",
+          "8acfd5fd-99cf-4c32-8443-e976bea5a45a": "https://img.yugipedia.com/2/26/DBurst-LPG2-JP-UR.png",
+          "298ccc0a-de9c-46b4-ae27-52e8f74b16d6": "https://img.yugipedia.com/c/ca/DBurst-LPG2-JP-ScR.png",
+          "c1d7004e-28a3-48f3-8b9c-d9ad56cf2474": "https://img.yugipedia.com/5/51/DBurst-LPG2-JP-PScR.png",
+          "c9aeb290-df00-4fbe-bba7-e35825e42f0d": "https://img.yugipedia.com/a/a2/ElementalHERONeos-LPG2-JP-UR.png",
+          "2cfc89ad-c309-4840-9f80-e8fc354b11c4": "https://img.yugipedia.com/2/2c/NeoSpacianAquaDolphin-LPG2-JP-UR.png",
+          "b723c39e-fb38-43a5-85e8-d50738647a66": "https://img.yugipedia.com/8/8e/NeoSpacianAquaDolphin-LPG2-JP-ScR.png",
+          "4661157b-67cf-4dc6-9425-8fc193d4660c": "https://img.yugipedia.com/d/df/NeoSpacianFlareScarab-LPG2-JP-UR.png",
+          "19c1d46d-5d30-40f1-b0cf-11c4f89dd5be": "https://img.yugipedia.com/c/c7/NeoSpacianFlareScarab-LPG2-JP-ScR.png",
+          "b22b9e85-dd73-44d1-86cd-19c14271d4aa": "https://img.yugipedia.com/8/82/NeoSpacianAirHummingbird-LPG2-JP-UR.png",
+          "e7539f13-d10f-4b02-85e5-e790f04780fc": "https://img.yugipedia.com/5/51/NeoSpacianAirHummingbird-LPG2-JP-ScR.png",
+          "e7759cd9-4b78-4010-be56-f75bfb314dea": "https://img.yugipedia.com/d/df/NeoSpacianGrandMole-LPG2-JP-UR.png",
+          "d8cd50a8-5a42-45d4-97d8-cbf9456588b1": "https://img.yugipedia.com/0/03/NeoSpacianGrandMole-LPG2-JP-ScR.png",
+          "6a0f74e5-2445-445f-808f-e06d03bcc38d": "https://img.yugipedia.com/c/cb/NeoSpacianGlowMoss-LPG2-JP-UR.png",
+          "6cf3a2ed-04c3-4ce8-a69e-a13b1dd90b76": "https://img.yugipedia.com/c/cd/NeoSpacianGlowMoss-LPG2-JP-ScR.png",
+          "5f1e9902-a356-403c-9b87-78a862f1403a": "https://img.yugipedia.com/a/a7/NeoSpacianDarkPanther-LPG2-JP-UR.png",
+          "54a781e9-cd19-4a0e-b03b-5243fb8f5942": "https://img.yugipedia.com/f/f0/NeoSpacianDarkPanther-LPG2-JP-ScR.png",
+          "2c39179f-4777-4e5d-9a85-974790927ad6": "https://img.yugipedia.com/d/d9/CardTrooper-LPG2-JP-UR.png",
+          "71f97d56-9309-42af-a967-bc4b5cacad44": "https://img.yugipedia.com/7/74/DestinyHERODoomLord-LPG2-JP-UR.png",
+          "419cc68e-5e7d-4d7d-8f2e-5992510aacaa": "https://img.yugipedia.com/2/2f/DestinyHEROCaptainTenacious-LPG2-JP-UR.png",
+          "1ba68830-dcd4-475a-8a6b-d8728bb5ae93": "https://img.yugipedia.com/e/ef/DestinyHERODiamondDude-LPG2-JP-UR.png",
+          "3c25241f-2735-48d5-b0ea-c2c3a967d557": "https://img.yugipedia.com/6/61/DestinyHERODiamondDude-LPG2-JP-ScR.png",
+          "f43cd1d7-a867-41a2-8e8a-7beed5a1a9ba": "https://img.yugipedia.com/1/1a/DestinyHERODreadmaster-LPG2-JP-UR.png",
+          "12f0d560-7707-4b48-a2c2-fb182befc65c": "https://img.yugipedia.com/f/fc/DestinyHERODreadmaster-LPG2-JP-ScR.png",
+          "06169667-f5d0-401a-9a66-2ae75eb26883": "https://img.yugipedia.com/d/dc/DestinyHERODoubleDude-LPG2-JP-UR.png",
+          "9881cc8f-308d-4ec3-86dc-e6fe50507439": "https://img.yugipedia.com/f/ff/DestinyHERODogma-LPG2-JP-UR.png",
+          "d93f9500-dc75-4521-989d-e8aed58d63f0": "https://img.yugipedia.com/4/46/DestinyHERODasher-LPG2-JP-UR.png",
+          "850adc88-86e9-4435-b143-07257b9a9db4": "https://img.yugipedia.com/8/88/DestinyHEROPlasma-LPG2-JP-UR.png",
+          "c03a0b4a-f50b-4fdb-b1af-2f62902e5a06": "https://img.yugipedia.com/d/d9/DestinyHEROMalicious-LPG2-JP-UR.png",
+          "4d77e5cd-2288-42b0-bc60-393fa3397568": "https://img.yugipedia.com/c/ce/DestinyHERODiskCommander-LPG2-JP-UR.png",
+          "5956a099-7487-4d4f-811b-61e67d29d5d5": "https://img.yugipedia.com/3/37/ArcanaForceXXITheWorld-LPG2-JP-UR.png",
+          "12380089-5daa-4dc3-bc60-037acb11b8da": "https://img.yugipedia.com/9/98/ArcanaForceXXITheWorld-LPG2-JP-ScR.png",
+          "6951efef-4bd4-4ba0-a23b-3a356836a59f": "https://img.yugipedia.com/3/3b/ArcanaForceXXITheWorld-LPG2-JP-PScR.png",
+          "13071e91-777a-4545-b03c-a48a42fab475": "https://img.yugipedia.com/d/de/ArcanaForceEXTheLightRuler-LPG2-JP-UR.png",
+          "b7b208be-c2a5-4e9d-bc81-89c48d40c9fd": "https://img.yugipedia.com/7/7b/ArcanaForceEXTheLightRuler-LPG2-JP-ScR.png",
+          "0bfc4858-05bf-424a-b873-f9eb6585771a": "https://img.yugipedia.com/0/02/WhiteNightDragon-LPG2-JP-UR.png",
+          "cc070c09-9f26-4b84-91b6-aff2034c0745": "https://img.yugipedia.com/6/6a/WhiteNightDragon-LPG2-JP-ScR.png",
+          "714932d2-7b98-4009-9fb0-250c3447c8f5": "https://img.yugipedia.com/1/12/ElementalHEROAquaNeos-LPG2-JP-UR.png",
+          "7306775a-fb73-40a0-ac33-a94285fa87ba": "https://img.yugipedia.com/6/68/ElementalHEROAquaNeos-LPG2-JP-ScR.png",
+          "29f8d123-adfb-481e-b7c5-163c49dd3ad1": "https://img.yugipedia.com/6/6b/ElementalHEROFlareNeos-LPG2-JP-UR.png",
+          "e654fe23-a290-4c2b-9fe5-d45c8f6335fe": "https://img.yugipedia.com/d/df/ElementalHEROGlowNeos-LPG2-JP-UR.png",
+          "0736eecf-3cf9-43b7-8d98-3c099d3afc9c": "https://img.yugipedia.com/0/07/ElementalHERODarkNeos-LPG2-JP-UR.png",
+          "0de30722-9e73-41c1-b950-74e2f7955e37": "https://img.yugipedia.com/0/06/ElementalHEROGrandNeos-LPG2-JP-UR.png",
+          "22194804-8324-4cc6-9aa7-4053a932eebc": "https://img.yugipedia.com/2/2a/ChimeratechOverdragon-LPG2-JP-UR.png",
+          "7e3db2ad-e648-44e5-941b-e0f07cee7514": "https://img.yugipedia.com/6/68/LightBarrier-LPG2-JP-UR.png",
+          "139be147-e57e-4fc9-8f5e-42b774c873b2": "https://img.yugipedia.com/9/9b/LightBarrier-LPG2-JP-ScR.png",
+          "3d2f1d53-5a7b-4c75-80e9-6b0ce9f16928": "https://img.yugipedia.com/f/f5/OverloadFusion-LPG2-JP-UR.png",
+          "38a3c657-74b1-427b-8912-8a26cf6a911f": "https://img.yugipedia.com/a/a1/HamonLordofStrikingThunder-LPG2-JP-UR.png",
+          "f7632a15-630b-4220-87d9-528df26bad5a": "https://img.yugipedia.com/2/29/HamonLordofStrikingThunder-LPG2-JP-ScR.png",
+          "e672db22-c91d-4d63-9bcf-57b3e6b9b007": "https://img.yugipedia.com/5/59/HamonLordofStrikingThunder-LPG2-JP-PScR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "c9aeb290-df00-4fbe-bba7-e35825e42f0d": {
+            "image": "https://img.yugipedia.com/a/a2/ElementalHERONeos-LPG2-JP-UR.png"
+          },
+          "4ef37d41-7aad-401b-9bb3-b5345cc0a97a": {
+            "image": "https://img.yugipedia.com/7/76/PlasmaWarriorEitom-LPG2-JP-UR.png"
+          },
+          "38a3c657-74b1-427b-8912-8a26cf6a911f": {
+            "image": "https://img.yugipedia.com/a/a1/HamonLordofStrikingThunder-LPG2-JP-UR.png"
+          },
+          "d93f9500-dc75-4521-989d-e8aed58d63f0": {
+            "image": "https://img.yugipedia.com/4/46/DestinyHERODasher-LPG2-JP-UR.png"
+          },
+          "2cfc89ad-c309-4840-9f80-e8fc354b11c4": {
+            "image": "https://img.yugipedia.com/2/2c/NeoSpacianAquaDolphin-LPG2-JP-UR.png"
+          },
+          "5b7e7668-ae13-41a8-ae21-63181c836a42": {
+            "image": "https://img.yugipedia.com/0/09/PlasmaWarriorEitom-LPG2-JP-ScR.png"
+          },
+          "f7632a15-630b-4220-87d9-528df26bad5a": {
+            "image": "https://img.yugipedia.com/2/29/HamonLordofStrikingThunder-LPG2-JP-ScR.png"
+          },
+          "850adc88-86e9-4435-b143-07257b9a9db4": {
+            "image": "https://img.yugipedia.com/8/88/DestinyHEROPlasma-LPG2-JP-UR.png"
+          },
+          "b723c39e-fb38-43a5-85e8-d50738647a66": {
+            "image": "https://img.yugipedia.com/8/8e/NeoSpacianAquaDolphin-LPG2-JP-ScR.png"
+          },
+          "ac20bb14-8480-4241-b63c-bd8dd17352c0": {
+            "image": "https://img.yugipedia.com/5/5f/PlasmaWarriorEitom-LPG2-JP-PScR.png"
+          },
+          "e672db22-c91d-4d63-9bcf-57b3e6b9b007": {
+            "image": "https://img.yugipedia.com/5/59/HamonLordofStrikingThunder-LPG2-JP-PScR.png"
+          },
+          "c03a0b4a-f50b-4fdb-b1af-2f62902e5a06": {
+            "image": "https://img.yugipedia.com/d/d9/DestinyHEROMalicious-LPG2-JP-UR.png"
+          },
+          "4661157b-67cf-4dc6-9425-8fc193d4660c": {
+            "image": "https://img.yugipedia.com/d/df/NeoSpacianFlareScarab-LPG2-JP-UR.png"
+          },
+          "5e29d571-e69e-4456-8dc8-d4fbb8d8d0a7": {
+            "image": "https://img.yugipedia.com/e/ec/WhiteKnightLord-LPG2-JP-UR.png"
+          },
+          "4d77e5cd-2288-42b0-bc60-393fa3397568": {
+            "image": "https://img.yugipedia.com/c/ce/DestinyHERODiskCommander-LPG2-JP-UR.png"
+          },
+          "19c1d46d-5d30-40f1-b0cf-11c4f89dd5be": {
+            "image": "https://img.yugipedia.com/c/c7/NeoSpacianFlareScarab-LPG2-JP-ScR.png"
+          },
+          "43e5d54b-b7df-444e-889a-3302d13ff5a8": {
+            "image": "https://img.yugipedia.com/e/e7/WhiteKnightLord-LPG2-JP-ScR.png"
+          },
+          "5956a099-7487-4d4f-811b-61e67d29d5d5": {
+            "image": "https://img.yugipedia.com/3/37/ArcanaForceXXITheWorld-LPG2-JP-UR.png"
+          },
+          "b22b9e85-dd73-44d1-86cd-19c14271d4aa": {
+            "image": "https://img.yugipedia.com/8/82/NeoSpacianAirHummingbird-LPG2-JP-UR.png"
+          },
+          "12380089-5daa-4dc3-bc60-037acb11b8da": {
+            "image": "https://img.yugipedia.com/9/98/ArcanaForceXXITheWorld-LPG2-JP-ScR.png"
+          },
+          "e7539f13-d10f-4b02-85e5-e790f04780fc": {
+            "image": "https://img.yugipedia.com/5/51/NeoSpacianAirHummingbird-LPG2-JP-ScR.png"
+          },
+          "45a38401-e743-4b32-8dab-11d73983bb60": {
+            "image": "https://img.yugipedia.com/e/ea/InvincibleDemiseLord-LPG2-JP-UR.png"
+          },
+          "6951efef-4bd4-4ba0-a23b-3a356836a59f": {
+            "image": "https://img.yugipedia.com/3/3b/ArcanaForceXXITheWorld-LPG2-JP-PScR.png"
+          },
+          "e7759cd9-4b78-4010-be56-f75bfb314dea": {
+            "image": "https://img.yugipedia.com/d/df/NeoSpacianGrandMole-LPG2-JP-UR.png"
+          },
+          "24ed77b5-6aea-4b2a-8433-5744406ff4c2": {
+            "image": "https://img.yugipedia.com/9/9e/InvincibleDemiseLord-LPG2-JP-ScR.png"
+          },
+          "13071e91-777a-4545-b03c-a48a42fab475": {
+            "image": "https://img.yugipedia.com/d/de/ArcanaForceEXTheLightRuler-LPG2-JP-UR.png"
+          },
+          "d8cd50a8-5a42-45d4-97d8-cbf9456588b1": {
+            "image": "https://img.yugipedia.com/0/03/NeoSpacianGrandMole-LPG2-JP-ScR.png"
+          },
+          "40bb5a2c-7cf6-4503-8daa-442f557a8f2c": {
+            "image": "https://img.yugipedia.com/9/9b/InvincibleDemiseLord-LPG2-JP-PScR.png"
+          },
+          "b7b208be-c2a5-4e9d-bc81-89c48d40c9fd": {
+            "image": "https://img.yugipedia.com/7/7b/ArcanaForceEXTheLightRuler-LPG2-JP-ScR.png"
+          },
+          "6a0f74e5-2445-445f-808f-e06d03bcc38d": {
+            "image": "https://img.yugipedia.com/c/cb/NeoSpacianGlowMoss-LPG2-JP-UR.png"
+          },
+          "fdd29ca3-6293-44ea-b631-b2593474be93": {
+            "image": "https://img.yugipedia.com/b/b2/ElementalHEROClayGuardsman-LPG2-JP-UR.png"
+          },
+          "0bfc4858-05bf-424a-b873-f9eb6585771a": {
+            "image": "https://img.yugipedia.com/0/02/WhiteNightDragon-LPG2-JP-UR.png"
+          },
+          "6cf3a2ed-04c3-4ce8-a69e-a13b1dd90b76": {
+            "image": "https://img.yugipedia.com/c/cd/NeoSpacianGlowMoss-LPG2-JP-ScR.png"
+          },
+          "d8f36442-03ed-46ce-be2d-4939699d1732": {
+            "image": "https://img.yugipedia.com/e/e3/ElementalHEROClayGuardsman-LPG2-JP-ScR.png"
+          },
+          "cc070c09-9f26-4b84-91b6-aff2034c0745": {
+            "image": "https://img.yugipedia.com/6/6a/WhiteNightDragon-LPG2-JP-ScR.png"
+          },
+          "5f1e9902-a356-403c-9b87-78a862f1403a": {
+            "image": "https://img.yugipedia.com/a/a7/NeoSpacianDarkPanther-LPG2-JP-UR.png"
+          },
+          "cde48ca1-2f79-4af0-b43a-a2042dc58767": {
+            "image": "https://img.yugipedia.com/e/ee/ElementalHEROClayGuardsman-LPG2-JP-PScR.png"
+          },
+          "714932d2-7b98-4009-9fb0-250c3447c8f5": {
+            "image": "https://img.yugipedia.com/1/12/ElementalHEROAquaNeos-LPG2-JP-UR.png"
+          },
+          "54a781e9-cd19-4a0e-b03b-5243fb8f5942": {
+            "image": "https://img.yugipedia.com/f/f0/NeoSpacianDarkPanther-LPG2-JP-ScR.png"
+          },
+          "f3182b45-5b09-40e9-80e1-1f17b6874356": {
+            "image": "https://img.yugipedia.com/7/75/DollHammer-LPG2-JP-UR.png"
+          },
+          "29e01696-cf6c-46e7-abe2-a6f0a079905c": {
+            "image": "https://img.yugipedia.com/1/1a/DarkTyranno-LPG2-JP-UR.png"
+          },
+          "7306775a-fb73-40a0-ac33-a94285fa87ba": {
+            "image": "https://img.yugipedia.com/6/68/ElementalHEROAquaNeos-LPG2-JP-ScR.png"
+          },
+          "2c39179f-4777-4e5d-9a85-974790927ad6": {
+            "image": "https://img.yugipedia.com/d/d9/CardTrooper-LPG2-JP-UR.png"
+          },
+          "beb8c51b-82ea-44f5-a238-98d18038fa11": {
+            "image": "https://img.yugipedia.com/6/69/DollHammer-LPG2-JP-ScR.png"
+          },
+          "fcefa35c-3744-4e03-9da2-d5a3bb545ce5": {
+            "image": "https://img.yugipedia.com/e/ec/DarkTyranno-LPG2-JP-ScR.png"
+          },
+          "29f8d123-adfb-481e-b7c5-163c49dd3ad1": {
+            "image": "https://img.yugipedia.com/6/6b/ElementalHEROFlareNeos-LPG2-JP-UR.png"
+          },
+          "71f97d56-9309-42af-a967-bc4b5cacad44": {
+            "image": "https://img.yugipedia.com/7/74/DestinyHERODoomLord-LPG2-JP-UR.png"
+          },
+          "e654fe23-a290-4c2b-9fe5-d45c8f6335fe": {
+            "image": "https://img.yugipedia.com/d/df/ElementalHEROGlowNeos-LPG2-JP-UR.png"
+          },
+          "419cc68e-5e7d-4d7d-8f2e-5992510aacaa": {
+            "image": "https://img.yugipedia.com/2/2f/DestinyHEROCaptainTenacious-LPG2-JP-UR.png"
+          },
+          "1eaa4d13-bdfa-40ca-850e-1fad1881c889": {
+            "image": "https://img.yugipedia.com/f/fa/QuickSummon-LPG2-JP-UR.png"
+          },
+          "a1a4af46-c510-4e1e-b67c-8087779b703c": {
+            "image": "https://img.yugipedia.com/c/ce/ArcanaForceXIITheHangman-LPG2-JP-UR.png"
+          },
+          "0736eecf-3cf9-43b7-8d98-3c099d3afc9c": {
+            "image": "https://img.yugipedia.com/0/07/ElementalHERODarkNeos-LPG2-JP-UR.png"
+          },
+          "1ba68830-dcd4-475a-8a6b-d8728bb5ae93": {
+            "image": "https://img.yugipedia.com/e/ef/DestinyHERODiamondDude-LPG2-JP-UR.png"
+          },
+          "73c7f3c7-447b-43f4-a283-923d944e58d6": {
+            "image": "https://img.yugipedia.com/7/79/QuickSummon-LPG2-JP-ScR.png"
+          },
+          "16c91026-5d7d-4641-bd92-dfa9d15be37d": {
+            "image": "https://img.yugipedia.com/c/cd/ArcanaForceXIITheHangman-LPG2-JP-ScR.png"
+          },
+          "0de30722-9e73-41c1-b950-74e2f7955e37": {
+            "image": "https://img.yugipedia.com/0/06/ElementalHEROGrandNeos-LPG2-JP-UR.png"
+          },
+          "3c25241f-2735-48d5-b0ea-c2c3a967d557": {
+            "image": "https://img.yugipedia.com/6/61/DestinyHERODiamondDude-LPG2-JP-ScR.png"
+          },
+          "3d2f1d53-5a7b-4c75-80e9-6b0ce9f16928": {
+            "image": "https://img.yugipedia.com/f/f5/OverloadFusion-LPG2-JP-UR.png"
+          },
+          "243f52f8-35e7-4154-bed7-06b0da748e65": {
+            "image": "https://img.yugipedia.com/4/47/QuickSummon-LPG2-JP-PScR.png"
+          },
+          "3418ac8f-dab3-4fa6-afd9-fe3a937a96d0": {
+            "image": "https://img.yugipedia.com/7/76/ArcanaForceXIITheHangman-LPG2-JP-PScR.png"
+          },
+          "22194804-8324-4cc6-9aa7-4053a932eebc": {
+            "image": "https://img.yugipedia.com/2/2a/ChimeratechOverdragon-LPG2-JP-UR.png"
+          },
+          "f43cd1d7-a867-41a2-8e8a-7beed5a1a9ba": {
+            "image": "https://img.yugipedia.com/1/1a/DestinyHERODreadmaster-LPG2-JP-UR.png"
+          },
+          "8acfd5fd-99cf-4c32-8443-e976bea5a45a": {
+            "image": "https://img.yugipedia.com/2/26/DBurst-LPG2-JP-UR.png"
+          },
+          "61ae351e-2147-4c83-a189-49b735b80f89": {
+            "image": "https://img.yugipedia.com/1/14/CandelatotheBeastofLight-LPG2-JP-UR.png"
+          },
+          "7e3db2ad-e648-44e5-941b-e0f07cee7514": {
+            "image": "https://img.yugipedia.com/6/68/LightBarrier-LPG2-JP-UR.png"
+          },
+          "12f0d560-7707-4b48-a2c2-fb182befc65c": {
+            "image": "https://img.yugipedia.com/f/fc/DestinyHERODreadmaster-LPG2-JP-ScR.png"
+          },
+          "298ccc0a-de9c-46b4-ae27-52e8f74b16d6": {
+            "image": "https://img.yugipedia.com/c/ca/DBurst-LPG2-JP-ScR.png"
+          },
+          "b853bd1d-cb79-4447-b671-5265fe5a3db9": {
+            "image": "https://img.yugipedia.com/6/64/CandelatotheBeastofLight-LPG2-JP-ScR.png"
+          },
+          "139be147-e57e-4fc9-8f5e-42b774c873b2": {
+            "image": "https://img.yugipedia.com/9/9b/LightBarrier-LPG2-JP-ScR.png"
+          },
+          "06169667-f5d0-401a-9a66-2ae75eb26883": {
+            "image": "https://img.yugipedia.com/d/dc/DestinyHERODoubleDude-LPG2-JP-UR.png"
+          },
+          "c1d7004e-28a3-48f3-8b9c-d9ad56cf2474": {
+            "image": "https://img.yugipedia.com/5/51/DBurst-LPG2-JP-PScR.png"
+          },
+          "d6ccc538-e7bf-45d0-bfeb-54da9bd8021c": {
+            "image": "https://img.yugipedia.com/4/45/CandelatotheBeastofLight-LPG2-JP-PScR.png"
+          },
+          "9881cc8f-308d-4ec3-86dc-e6fe50507439": {
+            "image": "https://img.yugipedia.com/f/ff/DestinyHERODogma-LPG2-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009588000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/b0/LPG2-BoosterJP.png",
+      "cards": [
+        {
+          "id": "29e01696-cf6c-46e7-abe2-a6f0a079905c",
+          "card": "c704db14-c4ec-4bae-94c3-ca7115655e15",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "fcefa35c-3744-4e03-9da2-d5a3bb545ce5",
+          "card": "c704db14-c4ec-4bae-94c3-ca7115655e15",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "315e6495-84ac-431a-937a-5cefff6d1ab3",
+          "card": "c704db14-c4ec-4bae-94c3-ca7115655e15",
+          "suffix": "001",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "a1a4af46-c510-4e1e-b67c-8087779b703c",
+          "card": "e438732c-9d18-4ad5-9be5-6c657dad36ed",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "16c91026-5d7d-4641-bd92-dfa9d15be37d",
+          "card": "e438732c-9d18-4ad5-9be5-6c657dad36ed",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "3418ac8f-dab3-4fa6-afd9-fe3a937a96d0",
+          "card": "e438732c-9d18-4ad5-9be5-6c657dad36ed",
+          "suffix": "002",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "61ae351e-2147-4c83-a189-49b735b80f89",
+          "card": "6eadd32b-613a-40b4-8d13-2abe198ffe50",
+          "suffix": "003",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b853bd1d-cb79-4447-b671-5265fe5a3db9",
+          "card": "6eadd32b-613a-40b4-8d13-2abe198ffe50",
+          "suffix": "003",
+          "rarity": "secret"
+        },
+        {
+          "id": "d6ccc538-e7bf-45d0-bfeb-54da9bd8021c",
+          "card": "6eadd32b-613a-40b4-8d13-2abe198ffe50",
+          "suffix": "003",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "4ef37d41-7aad-401b-9bb3-b5345cc0a97a",
+          "card": "c5c39e56-389a-4e7d-a070-05aa4b042093",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5b7e7668-ae13-41a8-ae21-63181c836a42",
+          "card": "c5c39e56-389a-4e7d-a070-05aa4b042093",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "ac20bb14-8480-4241-b63c-bd8dd17352c0",
+          "card": "c5c39e56-389a-4e7d-a070-05aa4b042093",
+          "suffix": "004",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "5e29d571-e69e-4456-8dc8-d4fbb8d8d0a7",
+          "card": "979e6315-df48-49a6-a2eb-5cc21432dfe1",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "43e5d54b-b7df-444e-889a-3302d13ff5a8",
+          "card": "979e6315-df48-49a6-a2eb-5cc21432dfe1",
+          "suffix": "005",
+          "rarity": "secret"
+        },
+        {
+          "id": "55b73311-7227-4d36-9837-27c82122a7fe",
+          "card": "979e6315-df48-49a6-a2eb-5cc21432dfe1",
+          "suffix": "005",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "45a38401-e743-4b32-8dab-11d73983bb60",
+          "card": "e4c88d5d-fb95-4a75-bace-5d6760c2b514",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "24ed77b5-6aea-4b2a-8433-5744406ff4c2",
+          "card": "e4c88d5d-fb95-4a75-bace-5d6760c2b514",
+          "suffix": "006",
+          "rarity": "secret"
+        },
+        {
+          "id": "40bb5a2c-7cf6-4503-8daa-442f557a8f2c",
+          "card": "e4c88d5d-fb95-4a75-bace-5d6760c2b514",
+          "suffix": "006",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "fdd29ca3-6293-44ea-b631-b2593474be93",
+          "card": "f94e8005-7907-4cf6-910f-9dedf2208ce1",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d8f36442-03ed-46ce-be2d-4939699d1732",
+          "card": "f94e8005-7907-4cf6-910f-9dedf2208ce1",
+          "suffix": "007",
+          "rarity": "secret"
+        },
+        {
+          "id": "cde48ca1-2f79-4af0-b43a-a2042dc58767",
+          "card": "f94e8005-7907-4cf6-910f-9dedf2208ce1",
+          "suffix": "007",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "f3182b45-5b09-40e9-80e1-1f17b6874356",
+          "card": "c4267bd6-e6ea-41fc-b981-2cd1b385991b",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "beb8c51b-82ea-44f5-a238-98d18038fa11",
+          "card": "c4267bd6-e6ea-41fc-b981-2cd1b385991b",
+          "suffix": "008",
+          "rarity": "secret"
+        },
+        {
+          "id": "b3daf79e-34e5-4508-b47a-a2ee18d37914",
+          "card": "c4267bd6-e6ea-41fc-b981-2cd1b385991b",
+          "suffix": "008",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "1eaa4d13-bdfa-40ca-850e-1fad1881c889",
+          "card": "57aa7698-72cb-4b88-8f40-a51e150c1497",
+          "suffix": "009",
+          "rarity": "ultra"
+        },
+        {
+          "id": "73c7f3c7-447b-43f4-a283-923d944e58d6",
+          "card": "57aa7698-72cb-4b88-8f40-a51e150c1497",
+          "suffix": "009",
+          "rarity": "secret"
+        },
+        {
+          "id": "243f52f8-35e7-4154-bed7-06b0da748e65",
+          "card": "57aa7698-72cb-4b88-8f40-a51e150c1497",
+          "suffix": "009",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "8acfd5fd-99cf-4c32-8443-e976bea5a45a",
+          "card": "84484691-3259-4715-9974-3ca9b612ba67",
+          "suffix": "010",
+          "rarity": "ultra"
+        },
+        {
+          "id": "298ccc0a-de9c-46b4-ae27-52e8f74b16d6",
+          "card": "84484691-3259-4715-9974-3ca9b612ba67",
+          "suffix": "010",
+          "rarity": "secret"
+        },
+        {
+          "id": "c1d7004e-28a3-48f3-8b9c-d9ad56cf2474",
+          "card": "84484691-3259-4715-9974-3ca9b612ba67",
+          "suffix": "010",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "c9aeb290-df00-4fbe-bba7-e35825e42f0d",
+          "card": "bda59be9-3aaa-44e9-8aa6-11e06c1bfffa",
+          "suffix": "011",
+          "rarity": "ultra"
+        },
+        {
+          "id": "2cfc89ad-c309-4840-9f80-e8fc354b11c4",
+          "card": "0ed55a2c-ead7-4c18-9863-31ca77fc938f",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b723c39e-fb38-43a5-85e8-d50738647a66",
+          "card": "0ed55a2c-ead7-4c18-9863-31ca77fc938f",
+          "suffix": "012",
+          "rarity": "secret"
+        },
+        {
+          "id": "4661157b-67cf-4dc6-9425-8fc193d4660c",
+          "card": "be15af9d-7095-4d9d-a704-5a0795e98e61",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "19c1d46d-5d30-40f1-b0cf-11c4f89dd5be",
+          "card": "be15af9d-7095-4d9d-a704-5a0795e98e61",
+          "suffix": "013",
+          "rarity": "secret"
+        },
+        {
+          "id": "b22b9e85-dd73-44d1-86cd-19c14271d4aa",
+          "card": "4632d191-d8a8-4d4f-ab12-bb1d14dadab3",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "e7539f13-d10f-4b02-85e5-e790f04780fc",
+          "card": "4632d191-d8a8-4d4f-ab12-bb1d14dadab3",
+          "suffix": "014",
+          "rarity": "secret"
+        },
+        {
+          "id": "e7759cd9-4b78-4010-be56-f75bfb314dea",
+          "card": "4397e819-cc4e-41ca-b649-7e2fb766aa01",
+          "suffix": "015",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d8cd50a8-5a42-45d4-97d8-cbf9456588b1",
+          "card": "4397e819-cc4e-41ca-b649-7e2fb766aa01",
+          "suffix": "015",
+          "rarity": "secret"
+        },
+        {
+          "id": "6a0f74e5-2445-445f-808f-e06d03bcc38d",
+          "card": "e87daea2-608f-446b-8556-3c5e128e39a9",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "6cf3a2ed-04c3-4ce8-a69e-a13b1dd90b76",
+          "card": "e87daea2-608f-446b-8556-3c5e128e39a9",
+          "suffix": "016",
+          "rarity": "secret"
+        },
+        {
+          "id": "5f1e9902-a356-403c-9b87-78a862f1403a",
+          "card": "33960db8-2509-4b1d-8af6-9f2b246786c8",
+          "suffix": "017",
+          "rarity": "ultra"
+        },
+        {
+          "id": "54a781e9-cd19-4a0e-b03b-5243fb8f5942",
+          "card": "33960db8-2509-4b1d-8af6-9f2b246786c8",
+          "suffix": "017",
+          "rarity": "secret"
+        },
+        {
+          "id": "2c39179f-4777-4e5d-9a85-974790927ad6",
+          "card": "56c09fe7-338b-48db-9e9f-cfd835b307fa",
+          "suffix": "018",
+          "rarity": "ultra"
+        },
+        {
+          "id": "71f97d56-9309-42af-a967-bc4b5cacad44",
+          "card": "bc20ae2a-d91b-4230-8405-c5be1de6ab13",
+          "suffix": "019",
+          "rarity": "ultra"
+        },
+        {
+          "id": "419cc68e-5e7d-4d7d-8f2e-5992510aacaa",
+          "card": "467fad02-1cd6-4b23-bd3d-956b688eb83f",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1ba68830-dcd4-475a-8a6b-d8728bb5ae93",
+          "card": "d4a39047-b8c1-4f09-a530-829dd7bb79a7",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "3c25241f-2735-48d5-b0ea-c2c3a967d557",
+          "card": "d4a39047-b8c1-4f09-a530-829dd7bb79a7",
+          "suffix": "021",
+          "rarity": "secret"
+        },
+        {
+          "id": "f43cd1d7-a867-41a2-8e8a-7beed5a1a9ba",
+          "card": "572fe04e-b667-49bf-8978-22b4042f9a02",
+          "suffix": "022",
+          "rarity": "ultra"
+        },
+        {
+          "id": "12f0d560-7707-4b48-a2c2-fb182befc65c",
+          "card": "572fe04e-b667-49bf-8978-22b4042f9a02",
+          "suffix": "022",
+          "rarity": "secret"
+        },
+        {
+          "id": "06169667-f5d0-401a-9a66-2ae75eb26883",
+          "card": "1bc2fca5-e5a2-4423-bdda-4ef9c7c9265d",
+          "suffix": "023",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9881cc8f-308d-4ec3-86dc-e6fe50507439",
+          "card": "578f56e8-39a9-484a-b81d-a3884d8110b2",
+          "suffix": "024",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d93f9500-dc75-4521-989d-e8aed58d63f0",
+          "card": "0547b541-c4c2-48ab-8777-12d5ba38d957",
+          "suffix": "025",
+          "rarity": "ultra"
+        },
+        {
+          "id": "850adc88-86e9-4435-b143-07257b9a9db4",
+          "card": "29ce385c-323c-465e-a91b-9d2ce6f15976",
+          "suffix": "026",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c03a0b4a-f50b-4fdb-b1af-2f62902e5a06",
+          "card": "741442e0-077f-45db-bf5a-c5e96302a4ea",
+          "suffix": "027",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4d77e5cd-2288-42b0-bc60-393fa3397568",
+          "card": "1d0f1703-675e-4e6c-b56b-99da34cc8633",
+          "suffix": "028",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5956a099-7487-4d4f-811b-61e67d29d5d5",
+          "card": "148ff8ee-889c-43e8-8aea-d57e5ab87992",
+          "suffix": "029",
+          "rarity": "ultra"
+        },
+        {
+          "id": "12380089-5daa-4dc3-bc60-037acb11b8da",
+          "card": "148ff8ee-889c-43e8-8aea-d57e5ab87992",
+          "suffix": "029",
+          "rarity": "secret"
+        },
+        {
+          "id": "6951efef-4bd4-4ba0-a23b-3a356836a59f",
+          "card": "148ff8ee-889c-43e8-8aea-d57e5ab87992",
+          "suffix": "029",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "13071e91-777a-4545-b03c-a48a42fab475",
+          "card": "da80cedf-f83a-441c-8cf3-46094145f448",
+          "suffix": "030",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b7b208be-c2a5-4e9d-bc81-89c48d40c9fd",
+          "card": "da80cedf-f83a-441c-8cf3-46094145f448",
+          "suffix": "030",
+          "rarity": "secret"
+        },
+        {
+          "id": "0bfc4858-05bf-424a-b873-f9eb6585771a",
+          "card": "74452c68-8cb2-4988-8866-a08b0ff10304",
+          "suffix": "031",
+          "rarity": "ultra"
+        },
+        {
+          "id": "cc070c09-9f26-4b84-91b6-aff2034c0745",
+          "card": "74452c68-8cb2-4988-8866-a08b0ff10304",
+          "suffix": "031",
+          "rarity": "secret"
+        },
+        {
+          "id": "714932d2-7b98-4009-9fb0-250c3447c8f5",
+          "card": "40b393d6-58d4-4fa3-91fc-fbe0704144b6",
+          "suffix": "032",
+          "rarity": "ultra"
+        },
+        {
+          "id": "7306775a-fb73-40a0-ac33-a94285fa87ba",
+          "card": "40b393d6-58d4-4fa3-91fc-fbe0704144b6",
+          "suffix": "032",
+          "rarity": "secret"
+        },
+        {
+          "id": "29f8d123-adfb-481e-b7c5-163c49dd3ad1",
+          "card": "4c86127f-263e-4d0b-9508-0a9e0e934758",
+          "suffix": "033",
+          "rarity": "ultra"
+        },
+        {
+          "id": "e654fe23-a290-4c2b-9fe5-d45c8f6335fe",
+          "card": "bca0d94e-9961-4c7a-9f8a-34070a70eb45",
+          "suffix": "034",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0736eecf-3cf9-43b7-8d98-3c099d3afc9c",
+          "card": "fbc33f74-75ad-442f-afb5-8c18b12b9d10",
+          "suffix": "035",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0de30722-9e73-41c1-b950-74e2f7955e37",
+          "card": "dcd894fa-50a3-4aa7-a02b-3e784c1a1a06",
+          "suffix": "036",
+          "rarity": "ultra"
+        },
+        {
+          "id": "22194804-8324-4cc6-9aa7-4053a932eebc",
+          "card": "aa97e07a-b6e5-466e-a4ce-5f983be340eb",
+          "suffix": "037",
+          "rarity": "ultra"
+        },
+        {
+          "id": "7e3db2ad-e648-44e5-941b-e0f07cee7514",
+          "card": "d2a18c64-f5c8-471a-b4e5-ea830629f730",
+          "suffix": "038",
+          "rarity": "ultra"
+        },
+        {
+          "id": "139be147-e57e-4fc9-8f5e-42b774c873b2",
+          "card": "d2a18c64-f5c8-471a-b4e5-ea830629f730",
+          "suffix": "038",
+          "rarity": "secret"
+        },
+        {
+          "id": "3d2f1d53-5a7b-4c75-80e9-6b0ce9f16928",
+          "card": "f8040a36-6bc6-4b1b-8364-645553002c62",
+          "suffix": "039",
+          "rarity": "ultra"
+        },
+        {
+          "id": "38a3c657-74b1-427b-8912-8a26cf6a911f",
+          "card": "004e01f3-2883-47dd-bc3b-9563528a0a38",
+          "suffix": "040",
+          "rarity": "ultra"
+        },
+        {
+          "id": "f7632a15-630b-4220-87d9-528df26bad5a",
+          "card": "004e01f3-2883-47dd-bc3b-9563528a0a38",
+          "suffix": "040",
+          "rarity": "secret"
+        },
+        {
+          "id": "e672db22-c91d-4d63-9bcf-57b3e6b9b007",
+          "card": "004e01f3-2883-47dd-bc3b-9563528a0a38",
+          "suffix": "040",
+          "rarity": "prismaticsecret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Limited Pack GX: Ra Yellow",
+      "id": 1185707
+    }
+  }
+}

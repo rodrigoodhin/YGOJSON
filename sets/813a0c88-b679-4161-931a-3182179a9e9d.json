@@ -1,0 +1,525 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "813a0c88-b679-4161-931a-3182179a9e9d",
+  "date": "2026-05-21",
+  "name": {
+    "en": "Anniversary BOX WCS2026"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/d/df/AnniversaryBOXWCS2026.png",
+      "cards": [
+        {
+          "id": "e178901f-d73b-4daa-8829-b2283a69a667",
+          "card": "b9785528-5f2e-4eb2-a021-9713d252a96b"
+        },
+        {
+          "id": "0cd1c85f-d084-4c4f-8583-4e6effde700f",
+          "card": "29ce385c-323c-465e-a91b-9d2ce6f15976"
+        },
+        {
+          "id": "dbca3680-c06e-45a6-b648-988029826ba6",
+          "card": "6c8c49a6-f514-4b0f-844b-ffc3832f1481"
+        },
+        {
+          "id": "88cf89e2-fd27-4702-a6e1-9b32a5651ba9",
+          "card": "1013f4e0-a7f2-4834-a422-49ea75d2bbff"
+        },
+        {
+          "id": "f60c5b8c-0a74-4d1a-add5-2f11c862e94b",
+          "card": "9cde9884-d84f-476e-b48f-8a49ea64e837"
+        },
+        {
+          "id": "2bc29a40-36a4-4578-95e6-de806b1bb8da",
+          "card": "dceecd50-8227-4b39-a80f-6df69e25dfb2"
+        },
+        {
+          "id": "f31dc951-fd7e-43d7-828b-c57c635d5db2",
+          "card": "42c58592-6328-47ef-956c-c54dfbe5cfef"
+        },
+        {
+          "id": "30218ede-1475-442a-b0d3-886d8dfb6796",
+          "card": "a20de163-e557-4d9e-a14f-92672c58a072"
+        },
+        {
+          "id": "99e42b57-47b1-4448-b910-a87a9018feed",
+          "card": "463a6b0c-be8c-43aa-a74f-55068777f75d"
+        },
+        {
+          "id": "344f84da-ceb3-45c0-84fe-d12e2e06104a",
+          "card": "a62af1e3-739a-4ced-a69f-59cbf401baa0"
+        },
+        {
+          "id": "f45d93e1-1c3f-43a4-b1dc-c8e0cf6e4366",
+          "card": "90f2ac60-a3ec-4105-8320-2b376595b22a"
+        },
+        {
+          "id": "37a29d7c-5013-4bf6-96b8-a8f56e0c9284",
+          "card": "4942dbe2-0f22-40f0-af5a-fc59e50de047"
+        },
+        {
+          "id": "c032c99e-529f-4989-ae7d-2ae5dbbeec9b",
+          "card": "d1bdaf12-d1dd-47c6-9fb1-44764e027f56"
+        },
+        {
+          "id": "d2f35046-0486-424d-85bc-2cda8691d54e",
+          "card": "80c860f4-5677-47a8-b5b8-3cec8513ecaf"
+        },
+        {
+          "id": "79311450-599f-49c9-8cec-382b7f9a0d99",
+          "card": "ba8f49ef-07fb-436d-975f-ab0fed36696f"
+        },
+        {
+          "id": "afed5375-af45-4509-b175-c06d8571a80e",
+          "card": "a46f2c57-ed53-42e6-b54f-d84293448908"
+        },
+        {
+          "id": "2d3429fe-46a7-4a90-9a34-c34a0a5d4ee9",
+          "card": "f552cf0e-232c-4873-b909-e1f7456a2834"
+        },
+        {
+          "id": "f51c2088-2342-4b9d-ad1b-74b9c17be4b5",
+          "card": "3c69249e-ce3f-4744-bec2-9dd8aca7340f"
+        },
+        {
+          "id": "e12ca169-7f80-4ee1-8244-1f158cf0a016",
+          "card": "04e28bb1-fdd7-47fd-811b-0c0f8f617639"
+        },
+        {
+          "id": "6082fe31-5920-429a-88c2-188179e3d76f",
+          "card": "dec37ad8-69a4-4ffe-a4e3-bed1397a27c2"
+        },
+        {
+          "id": "380ef1b7-c179-4016-ac87-cb8461bcc212",
+          "card": "801f4fca-20b6-4c21-9f51-5369db8c7acb"
+        },
+        {
+          "id": "b2cf9fa4-8b8b-4f82-99b8-cf86ff06ff1f",
+          "card": "5eb7680e-1073-4b65-95d7-271b46af090e"
+        },
+        {
+          "id": "59a3b5a5-c280-48c5-a85e-018cc9a996ae",
+          "card": "56b8c776-01ac-446a-9650-2c7bd9c42a95"
+        },
+        {
+          "id": "11e7edd1-1390-4320-9e41-ccd8f922b3a5",
+          "card": "1d26b8f3-6233-4e46-99c6-76e8e3622581"
+        },
+        {
+          "id": "6d0cde8b-e22b-40d8-a56c-1c1332b93159",
+          "card": "b083f0a9-8e53-4c66-81c7-691ce53dbcf6"
+        },
+        {
+          "id": "2d56f101-06c1-4247-a206-d4d8d3fc3af6",
+          "card": "d8461f2c-a41b-4b19-94c7-a474c14c5ec2"
+        },
+        {
+          "id": "95d0f1d3-561b-429c-881e-b2d655cd458e",
+          "card": "1be93def-897a-4742-b6ca-81e769bb8777"
+        },
+        {
+          "id": "932a981c-d930-42c4-b74b-2cb3c595af1d",
+          "card": "664b14cc-1309-43de-86cd-8507aec0afdf"
+        },
+        {
+          "id": "e032e49d-5e53-414d-8ba8-e48099afe4e4",
+          "card": "f7dc6359-2b8c-430c-9c21-ac901fc8bfa8"
+        },
+        {
+          "id": "e0dd50b5-24d0-42f0-8239-9c0e88a4d90a",
+          "card": "4d23b945-115b-4577-947e-701c0e13193c"
+        },
+        {
+          "id": "b47faf8f-5999-499a-ab9c-ddd80d5de311",
+          "card": "47609fbc-eddb-46df-adfa-3137a318f579"
+        },
+        {
+          "id": "51900d55-85af-45f9-b24b-f7dac80d76a0",
+          "card": "5093816a-8bcb-47bb-8397-157d02d0de44"
+        },
+        {
+          "id": "40700374-03dc-4cc7-92e9-bf42e8568c03",
+          "card": "fae682cd-00b9-4245-a1b6-f06894ee1ad9"
+        },
+        {
+          "id": "e9845be6-6f96-44ce-ad0f-95651ad9ef02",
+          "card": "f197c9e4-8d91-4710-b20c-3375eeef7818"
+        },
+        {
+          "id": "d05b0c8b-a3ed-4841-b353-ef242659e06f",
+          "card": "d52bec41-24c8-4c94-858f-16c442a1e2d6"
+        },
+        {
+          "id": "2fb0d94d-cecd-4eb7-8fd8-4c52c517aa10",
+          "card": "7186d164-c867-4390-9d47-8211a18b0fa3"
+        },
+        {
+          "id": "0546e3a2-b5ff-424c-8a22-f6c3749f245a",
+          "card": "7dfc3ba6-8ef8-478c-8d6b-926381bb9e45"
+        },
+        {
+          "id": "dd193011-788a-48c3-a0b0-bf0edc6e4a7b",
+          "card": "fc3c68ae-e5ce-4cf5-9c91-a4e4664fce89"
+        },
+        {
+          "id": "c226c22d-72f3-450b-ad45-dfaf1916fbf7",
+          "card": "a9922b68-0808-4a75-89eb-a21baf482615"
+        },
+        {
+          "id": "01a4df70-46f1-4a4a-b7f1-0729c86bbf85",
+          "card": "f369ed86-fe04-4d84-8975-c87fdfbf2b4f"
+        },
+        {
+          "id": "819309db-60c7-4860-86dd-dadc425a77e2",
+          "card": "91ab8ac7-6557-4493-870e-01c6c07a0271"
+        },
+        {
+          "id": "393a3192-7c00-4a16-b3ea-81b4d2eac3e0",
+          "card": "04a23933-9cf5-4470-954b-6e0c62b76c93"
+        },
+        {
+          "id": "7c6a87fe-d9ca-4c8d-9c6a-1e25d338edb6",
+          "card": "5343e30f-24cc-4d96-a079-404e0c4fb3cc"
+        },
+        {
+          "id": "c4348f76-90ea-4447-945e-c7d3c0944c67",
+          "card": "ef3157b0-e2f7-447f-ae18-89f584397baf"
+        },
+        {
+          "id": "ae5337c2-169a-4e68-9725-53e40700971b",
+          "card": "b17f11e3-8a47-4f4a-8e1f-9c70f883fa1e"
+        },
+        {
+          "id": "46da7aa3-5720-42b3-9eb8-8fbc0cf8370f",
+          "card": "5b77d7e6-104a-477d-9d88-77fba5fae20e"
+        },
+        {
+          "id": "c9a4866c-6f4a-4309-b3b1-3e765b91622a",
+          "card": "c4001246-599e-4854-9ed3-64224740d6eb"
+        },
+        {
+          "id": "df1029ae-cea1-481e-a229-3d0dcbc362c9",
+          "card": "dc084cc4-7f9d-4b6e-8912-d7905b89da44"
+        },
+        {
+          "id": "b6e21b56-c063-479c-8dc9-b175cfa52ef1",
+          "card": "1d450587-c715-4f39-b476-acac46457e88"
+        },
+        {
+          "id": "6e4304b9-a7f2-44d0-81ad-5e67d1963ac7",
+          "card": "bcd9cf93-6fae-4b00-80dc-54a0da50a9e8"
+        },
+        {
+          "id": "2f99fa7e-a1d9-45f2-a182-ec82579bfa5d",
+          "card": "56cd38dd-214d-439b-8194-4c791ddba8e7"
+        },
+        {
+          "id": "62f9ea7c-faaf-450a-a93c-79603a54f364",
+          "card": "5a8ae5aa-e674-4810-90a3-e507b734a645"
+        },
+        {
+          "id": "0dc08b84-0b4a-4490-9897-34bf7fc998db",
+          "card": "7bdbbfd5-ad4c-4026-9704-294bce40f007"
+        },
+        {
+          "id": "f1b546aa-51aa-4a38-af67-ef603c11886a",
+          "card": "45480eb7-4714-4d89-95ce-0928d1dfe87f"
+        },
+        {
+          "id": "9add61a6-9f73-4919-84a8-b2b76161be97",
+          "card": "85b71fad-36fe-4cbd-a161-ffc2620dfdf3"
+        },
+        {
+          "id": "70de1b56-228f-49f0-9498-a5e460acd739",
+          "card": "fc86aea9-8cf9-468a-af91-acce403f2035"
+        },
+        {
+          "id": "c797d160-6e68-4de5-a84a-ea9963180d1c",
+          "card": "ee5c986b-0967-428b-a251-401e3c4b25a2"
+        },
+        {
+          "id": "9cf89b3b-9869-42ba-a70f-a3dacb140e2f",
+          "card": "55b9f319-4de5-46b0-9107-c83222277fbb"
+        },
+        {
+          "id": "6348d966-4911-4542-9671-4e9d996b76db",
+          "card": "125cebb9-bce6-42f4-86c4-82b9484d0c8e"
+        },
+        {
+          "id": "bb3fe513-130e-4e7c-99a5-ecfc28559183",
+          "card": "bb96b567-0c28-46db-b705-a3cbe5dca28c"
+        },
+        {
+          "id": "c824b21d-cfc3-471a-873e-36944df92583",
+          "card": "a8897fe2-28a2-4d1b-b2a9-79fb911bb3dc"
+        },
+        {
+          "id": "49e83d03-1618-4bbb-93cb-9c51493f8625",
+          "card": "6f1eb1f4-3154-4736-b4a1-ab7377ccc7dd"
+        },
+        {
+          "id": "117bca2c-2646-4644-a894-6ee759aa1a93",
+          "card": "7cc0b126-5d40-4d37-a609-c2c93d8affe4"
+        },
+        {
+          "id": "69e8a0d2-a862-4ee6-a93e-8294c4331709",
+          "card": "a8287a5f-2e3f-48da-8afc-2b85f1de4cad"
+        },
+        {
+          "id": "bc0cb8fd-28f4-40ba-b7de-9980846e03d8",
+          "card": "92df1d4c-1378-440f-9756-9ff3d0839110"
+        },
+        {
+          "id": "ce72b532-f496-4153-b7c7-d3d08c78a0a8",
+          "card": "ebebc314-bb14-4217-8451-67722e65b12d"
+        },
+        {
+          "id": "d0faa945-c22a-471b-955e-5dfbdad0afbc",
+          "card": "34486448-1997-4204-a204-13f412b0ccce"
+        },
+        {
+          "id": "37738b3e-ece1-48ad-a3e1-38e47f7d0055",
+          "card": "289f83f3-1e49-4817-bdc3-166f2a77ed70"
+        },
+        {
+          "id": "08a40d00-87a7-4b07-a049-7ab748d2aa82",
+          "card": "146afd90-08ee-4a73-96b6-3fe9200fdbdd"
+        },
+        {
+          "id": "e08d28dc-52d5-493b-a6a4-164204326521",
+          "card": "08f080f3-7bcc-460a-ab70-b869f60d8519"
+        },
+        {
+          "id": "f0efc4ed-bcc2-4b11-8fe1-b68e6bfac09b",
+          "card": "04741d71-93b0-4a31-87a4-883c96c58528"
+        },
+        {
+          "id": "277123f8-ee5e-4e04-864c-64185ba2d20b",
+          "card": "3f566837-df4b-4826-8883-d3b85a03bed2"
+        },
+        {
+          "id": "22efd98a-c640-43e1-bbbd-0df34ef08568",
+          "card": "5d9f5dab-aee1-4e6d-ac5d-f9fcc2ed0d53"
+        },
+        {
+          "id": "329180f6-cd7a-4d31-8456-1d153494704a",
+          "card": "2a673a59-db24-4afd-a765-655fa1b714d9"
+        },
+        {
+          "id": "63970df1-2b4e-4727-9817-53f9bd6d27f7",
+          "card": "68057071-5fb8-4aaa-8808-1109282d418a"
+        },
+        {
+          "id": "15be35eb-f9c4-457e-961e-76f26ff6e82d",
+          "card": "99a4d379-ef22-441b-936b-9ed4f6a4666e"
+        },
+        {
+          "id": "91648b74-8f33-4603-9a9f-b254b9048850",
+          "card": "b3b1d902-dd4a-4775-921b-a6ea913d5632"
+        },
+        {
+          "id": "dad633cb-6f6f-4755-87d0-43e9a9bd596b",
+          "card": "0598e1ae-91a7-4e29-a72b-13ccf6a5f4e0"
+        },
+        {
+          "id": "9ce6db83-948b-41d6-a776-dc654b781a02",
+          "card": "9ccd0316-4a5f-4803-9c1d-6fa48ccb44d2"
+        },
+        {
+          "id": "7d83f406-911e-4aff-b671-8f509d8a3b4b",
+          "card": "00c09a80-cf16-4ebd-ba7d-b417ef1ca888"
+        },
+        {
+          "id": "2255aa9a-db53-4afa-8022-879f3fb230e0",
+          "card": "55c31473-1351-46b0-8f31-497f7616e156"
+        },
+        {
+          "id": "7b234075-9489-4829-9f14-4e53329cf060",
+          "card": "7045c1bb-cf35-4708-b6e7-d64a6d53d1e4"
+        },
+        {
+          "id": "b4888f48-5c8c-4b5f-9f51-a6a962d311ee",
+          "card": "e916ab1d-f2a4-4450-abbb-a479b329fd2e"
+        },
+        {
+          "id": "12e20b7d-04a0-4bcb-af69-584f963f4614",
+          "card": "7278f15a-bbb7-4179-aee6-85b8a1a8bb67"
+        },
+        {
+          "id": "38543518-975d-45ef-b4fa-8e43758604f2",
+          "card": "5bb9037a-f837-4059-9f05-8375df184651"
+        },
+        {
+          "id": "553f625e-6034-469b-a847-9e692668e638",
+          "card": "839d1ae8-affa-4cd1-8fbc-50f63fd697e3"
+        },
+        {
+          "id": "1876f2a4-bf88-494b-b75e-4ac9517a5532",
+          "card": "ecb9ad7a-cf86-451b-9a93-ebd4761288c4"
+        },
+        {
+          "id": "4ac73d31-8b15-4cab-8b7a-54f4859aa53d",
+          "card": "76d3e9b6-5a6a-415b-a56a-b788b749565b"
+        },
+        {
+          "id": "cef92697-8b73-4306-85d6-a8c91629dbfd",
+          "card": "dfbfccce-eeb7-4358-8d08-e1b8c428767b"
+        },
+        {
+          "id": "75ca7f1f-ba22-4d9b-bc10-ea36b7bf1b3d",
+          "card": "b9d275ac-6dba-419c-a382-4119162bc804"
+        },
+        {
+          "id": "cbcf392f-a29c-4523-a748-d9229a6784f0",
+          "card": "400c66c0-22ec-4bc9-ba4a-32d8479fa8ef"
+        },
+        {
+          "id": "d65679bd-7877-4df3-baf4-e16a6cbb0b4a",
+          "card": "9b7c08e5-daf4-4010-8aba-a0a99dfade08"
+        },
+        {
+          "id": "b5ad60e4-0dda-4fe9-a331-9c215402cf9c",
+          "card": "de16ddfa-aeb8-4e7a-a3f0-aa4c560263cb"
+        },
+        {
+          "id": "1c2d6a76-4fa7-41a9-9f99-1010ea6e4183",
+          "card": "0c1125e2-8543-4fc8-9ec3-dea3c86eefe8"
+        },
+        {
+          "id": "0ed2fc14-f0f0-4651-ae55-d027ce1ddf80",
+          "card": "0cf929a2-8898-45a4-85b3-b66f6a5f4098"
+        },
+        {
+          "id": "1392b1f7-6036-4c2e-b9bf-95ac3237d675",
+          "card": "696795b3-60e4-4449-9445-555ec2a6c2d2"
+        },
+        {
+          "id": "2d76bc70-56fa-4dd0-9291-f493c56fe3c4",
+          "card": "641d10b8-73f2-4677-9d4d-532c2836818c"
+        },
+        {
+          "id": "a70095de-cea8-4532-a6c8-afae4a944b4c",
+          "card": "ccddeb5b-e758-43ac-97b3-eda409e9d1be"
+        },
+        {
+          "id": "2b9fb060-1c45-40a5-bfee-4386599ebab9",
+          "card": "de1f8ad4-e48b-4d1b-8a63-f8899e1e4c06"
+        },
+        {
+          "id": "f2bcf9fd-faaa-4945-bbe3-455c15ee16fb",
+          "card": "099088cb-5be2-4404-84dd-5d7e4c401d36"
+        },
+        {
+          "id": "3f7fa27c-3a67-4295-910b-2e7d3e6c0ec3",
+          "card": "0c104944-fc1c-4249-a098-ffa7c9690ec7"
+        },
+        {
+          "id": "78dbf6a8-db84-4273-9d87-7f4f81ff8d1b",
+          "card": "c13c9535-c945-4754-b910-8388fa2d50d9"
+        },
+        {
+          "id": "f001dcdf-1570-44a0-9efe-75ef9857e832",
+          "card": "7d1f314a-2842-4900-a544-3b3abd5fcd98"
+        },
+        {
+          "id": "56047fe1-4a2b-40c3-ab17-3244af40f235",
+          "card": "4c0a3343-7e98-466a-958f-7c27b5a33834"
+        },
+        {
+          "id": "1cd88680-5028-4996-907d-12aed957f01b",
+          "card": "2931c07f-46cd-4cb1-ae42-a1749d3e8565"
+        },
+        {
+          "id": "4bbfcb3a-b5e6-47f9-a9e9-edfd02f67d62",
+          "card": "731fe54f-225f-4b5d-a039-4bff7b581629"
+        },
+        {
+          "id": "f62a1093-9f4a-4124-89c9-05590ece336b",
+          "card": "7a50d11b-7d00-40c2-9d85-ba0abcd8ec2f"
+        },
+        {
+          "id": "8d6a4cf2-afcc-43aa-86c6-34e16f6763fe",
+          "card": "210b57b5-1cff-4db4-b479-b9231660b45b"
+        },
+        {
+          "id": "57a5acda-fb4e-4228-a567-bdbf3b9a1d1f",
+          "card": "d120d98e-87e4-41c3-94aa-945df9d5ff2d"
+        },
+        {
+          "id": "4873cac2-41e0-4013-ad1c-070c555e3117",
+          "card": "e109b96a-89b9-45b2-a579-8e815d97ece8"
+        },
+        {
+          "id": "ab112f66-0800-43ff-9fc7-5bda017bf8c6",
+          "card": "4d4d4f5d-d596-496e-b62a-e7fda8209d64"
+        },
+        {
+          "id": "cbb4de6f-f768-4ab8-9a5a-b22403124be8",
+          "card": "f229aac1-3369-41a9-82d0-e0fb68af4725"
+        },
+        {
+          "id": "27b66f9e-edc6-40be-aa36-4d8c9af7638c",
+          "card": "9da8571d-1723-4466-ad00-3318d7c823ce"
+        },
+        {
+          "id": "e350b005-fc21-4d9d-9824-87280f643130",
+          "card": "af9528c9-6d3a-4340-a478-fa044a87c0a7"
+        },
+        {
+          "id": "451b5fba-e956-4435-9642-1f5357d163df",
+          "card": "69c7d087-0060-4e70-a9b5-aac64ca93f98"
+        },
+        {
+          "id": "d4b6ff7d-0add-4bf8-a05a-9069956b900d",
+          "card": "6de8bf0b-35a5-48bd-a930-42c9b85100b3"
+        },
+        {
+          "id": "ec2d266a-14ff-4e9c-886e-5887d520d281",
+          "card": "7ed1a3f9-7cf7-497f-a842-20bd748a0d04"
+        },
+        {
+          "id": "a3647206-ba71-4bf1-b12f-7b2096e7a383",
+          "card": "c894b4ac-9cbb-4ae1-b3ca-2aae168f4daa"
+        },
+        {
+          "id": "463c8f81-56b1-4c6d-9606-8c65c3c64b27",
+          "card": "d1faff2d-ff27-487c-90cb-eabc038bb321"
+        },
+        {
+          "id": "8501f455-c134-4b84-b67e-19e46e526b56",
+          "card": "1ed4f4af-9f9c-4d34-bef8-ae712d0ea7cf"
+        },
+        {
+          "id": "e1c9f64b-e172-46e1-89b6-312009e44802",
+          "card": "30a7a829-7b7d-4cbf-8aad-7910c98b6f3a"
+        },
+        {
+          "id": "09cd81a0-9f42-4068-9bb8-012e25ac1755",
+          "card": "dd84e3f9-92dc-4eb2-9955-e66182fea9c8"
+        },
+        {
+          "id": "955adcd5-b626-41d5-93c0-b33c10c75678",
+          "card": "fc144866-e617-4ab6-a393-e5985c27b2b8"
+        },
+        {
+          "id": "542126a1-75d0-4754-8389-ff5e8bb7f7d5",
+          "card": "5c9a3ad2-3c98-40d7-95e9-51c8fe11fe64"
+        },
+        {
+          "id": "9c13d68b-86d2-41ea-8e39-92aaa2255224",
+          "card": "8cf5bcf6-375b-495e-8b58-5caf5e98040a"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Anniversary BOX WCS2026",
+      "id": 1195827
+    }
+  }
+}

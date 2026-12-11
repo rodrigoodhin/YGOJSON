@@ -1,0 +1,32 @@
+{
+  "id": "f2dc2ed6-3c05-4010-bd85-66be3bed8b37",
+  "name": {
+    "en": "Dark Time Wizard",
+    "fr": "Magicien du Temps des T\u00e9n\u00e8bres",
+    "de": "Dunkler Zeitzauberer",
+    "it": "Stregone del Tempo Oscuro",
+    "pt": "Mago do Tempo Negro",
+    "es": "Mago del Tiempo Oscuro",
+    "ja": "\u6642\u306e\u9ed2\u9b54\u8853\u5e2b",
+    "ko": "\uc2dc\uac04\uc758 \ud751\ub9c8\uc220\uc0ac",
+    "zh-CN": "\u65f6\u95f4\u9ed1\u9b54\u672f\u5e08"
+  },
+  "archetype": false,
+  "members": [
+    "1344a504-5abc-47bf-b0aa-ba690fa9654f",
+    "1f526ae8-2cb4-4290-bde3-ee8a68dbc8f0",
+    "21617fa8-cee6-4fc5-a258-c74738e3e1a6",
+    "46183ab6-e8e4-4c28-8ca7-4c16b12f14f1",
+    "497f513c-8d5b-4b77-a9b8-b11dd12271de",
+    "53819d66-c501-4f2f-a166-456637defc97",
+    "b69af42a-9a8e-4020-bd90-eff0e20988f9",
+    "c45ea9f4-04cb-4b90-bc4d-f809e176bcbd",
+    "efa2f163-38a5-4673-bb56-1fefdfe4a475"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Dark Time Wizard (series)",
+      "id": 1191214
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "fd6eb80a-47a1-49b8-8365-8b4e4412ca08",
+  "name": {
+    "en": "V Jump Fall 2026 subscription bonus",
+    "ja": "\uff36\u30b8\u30e3\u30f3\u30d7 \u5b9a\u671f\u8cfc\u8aad\u7279\u5178 \uff12\uff10\uff12\uff16\u5e74 \u79cb"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "VJMP-JP",
+      "date": "2026-09-18",
+      "image": "https://img.yugipedia.com/4/49/VJMPSubscriptionBonus-Fall2026-Booster.png",
+      "cardImages": {
+        "unlimited": {
+          "5352cfd8-9dab-4650-8272-28161db31992": "https://img.yugipedia.com/1/14/ThoroughbredElf-VJMP-JP-UR.png",
+          "ae2c1eab-3756-47c4-8ad8-44644b6f175e": "https://img.yugipedia.com/e/e4/AssaultLion-VJMP-JP-UR.png",
+          "1bee254d-9d5b-4ac4-9aa5-dd4f6716f070": "https://img.yugipedia.com/5/56/PowerConnection-VJMP-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "5352cfd8-9dab-4650-8272-28161db31992": {
+            "image": "https://img.yugipedia.com/1/14/ThoroughbredElf-VJMP-JP-UR.png"
+          },
+          "1bee254d-9d5b-4ac4-9aa5-dd4f6716f070": {
+            "image": "https://img.yugipedia.com/5/56/PowerConnection-VJMP-JP-UR.png"
+          },
+          "ae2c1eab-3756-47c4-8ad8-44644b6f175e": {
+            "image": "https://img.yugipedia.com/e/e4/AssaultLion-VJMP-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009600000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/4/49/VJMPSubscriptionBonus-Fall2026-Booster.png",
+      "cards": [
+        {
+          "id": "5352cfd8-9dab-4650-8272-28161db31992",
+          "card": "26013b02-8cc7-4475-868b-ed1479d67524",
+          "suffix": "292",
+          "rarity": "ultra"
+        },
+        {
+          "id": "ae2c1eab-3756-47c4-8ad8-44644b6f175e",
+          "card": "3b6307bb-4629-4ec3-80a4-973c0974821f",
+          "suffix": "293",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1bee254d-9d5b-4ac4-9aa5-dd4f6716f070",
+          "card": "20cd5bac-930e-43d7-a09c-f25ad2b1cc58",
+          "suffix": "294",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "V Jump Fall 2026 subscription bonus",
+      "id": 1187486
+    }
+  }
+}

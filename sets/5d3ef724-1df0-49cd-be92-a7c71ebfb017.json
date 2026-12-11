@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "5d3ef724-1df0-49cd-be92-a7c71ebfb017",
+  "date": "2025-12-04",
+  "name": {
+    "en": "Special Pack Vol.03 (Rush)"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Special Pack Vol.03 (Rush)",
+      "id": 1248048
+    }
+  }
+}

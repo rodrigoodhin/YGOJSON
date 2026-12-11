@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "17232c16-7f18-4773-aace-9861d9356750",
+  "date": "2026-12-04",
+  "name": {
+    "en": "Lament of Unyielding Steel"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/8/86/Lament_of_Unyielding_Steel-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "ed9c22cf-11fa-4646-b485-436c0c222107",
+          "card": "4b7244bf-873b-457a-9485-f3fc005fc399"
+        },
+        {
+          "id": "f8c69493-765d-44f5-86ad-c9197595361a",
+          "card": "95aca165-b334-4756-89b7-efe272578821"
+        },
+        {
+          "id": "471e565a-27f0-4828-beea-63e3e4abd94a",
+          "card": "91185899-4c91-4647-a67e-0d48d3832d21"
+        },
+        {
+          "id": "bc0b89e2-bab4-456b-85d0-a82d3e7b7039",
+          "card": "d47f92a5-3a68-4c7e-aef0-896a4cc9089b"
+        },
+        {
+          "id": "06e56438-c51f-4751-9ca5-01b9a6c17028",
+          "card": "b35408cf-ee34-4d05-ac97-c30ce6372b64"
+        },
+        {
+          "id": "318cfc11-dea5-4264-adfc-55e253eaddab",
+          "card": "84bb02fa-d5eb-4821-b8f5-a196deb84416"
+        },
+        {
+          "id": "5640c844-4474-4538-adac-8aaea4109eaa",
+          "card": "efa20b7d-a3e9-4c95-86ab-fbe80132cfe9"
+        },
+        {
+          "id": "2b0e8f49-eddd-45c8-9a4f-c638d3d63a95",
+          "card": "2c59d0fb-537e-4662-a134-c7a5547d4836"
+        },
+        {
+          "id": "e777fe5b-5fd6-4551-b387-cf6c1880b49b",
+          "card": "7714f460-a10f-4a3d-9c4b-512d96fe67ec"
+        },
+        {
+          "id": "a62984e5-4bd7-45bb-b9ed-cf14caf98f10",
+          "card": "0e27a7fb-4995-4964-acab-aefe25a9d3d2"
+        },
+        {
+          "id": "2a55d43e-322d-4c1c-8b8f-0828962ca749",
+          "card": "25ee7ceb-e2a5-4629-88b9-dd6f3c6abbf5"
+        },
+        {
+          "id": "68636bf6-34ae-41de-ac4e-df8a924982c2",
+          "card": "81c572f9-765a-4e21-8ea7-b9c02f5930b8"
+        },
+        {
+          "id": "a5a4e3ca-dd1c-47c3-a3e5-bafb56880a77",
+          "card": "95e98b4f-c013-4daf-8b8b-67edb1b7fef7"
+        },
+        {
+          "id": "b6e6ca33-efeb-4193-99a9-2c00f18c5a5f",
+          "card": "8e3f149c-5dcd-4997-8f7b-6de85ab7287e"
+        },
+        {
+          "id": "80d36abb-b03d-4edf-b32d-b6a59ba2cbf1",
+          "card": "47d72b4e-7d95-4dd6-ad07-130c5056fcfe"
+        },
+        {
+          "id": "6f8ce355-d4ef-4e19-b3ab-1e35c357b731",
+          "card": "a5f7e822-af25-4bab-84bf-04543fe10df5"
+        },
+        {
+          "id": "be9fe040-74f4-4c64-97f1-e6b0eb113f73",
+          "card": "214409bf-3923-4733-9245-74328bc0dede"
+        },
+        {
+          "id": "9625cee8-9714-4f53-8eb5-184c0f0d7bbd",
+          "card": "fbbbfbb7-d164-46dc-a995-7af2f09ffb4e"
+        },
+        {
+          "id": "ce36188c-0661-4ca8-8c65-c05a9238a2ac",
+          "card": "6cc206ac-706d-4b5c-81e2-507251b9ac88"
+        },
+        {
+          "id": "67a49588-5803-4a38-9dc7-df54df346f91",
+          "card": "9f8718ba-2488-4c3c-8c1b-43f46a6b45aa"
+        },
+        {
+          "id": "a1afc905-1dce-4949-8a67-7f5282ca3c2f",
+          "card": "2ca2633e-b5e8-4a22-99c0-c53d28842717"
+        },
+        {
+          "id": "65f460e4-5b8e-479c-a5de-66f910d0f8d2",
+          "card": "916e956b-b23d-4c6f-988e-076d58d663ad"
+        },
+        {
+          "id": "49715dae-9cce-4403-90be-f7deedfd204a",
+          "card": "ef683f25-de7a-45ae-92fe-f825ce0d2284"
+        },
+        {
+          "id": "f4c317b0-78a7-42d9-a40f-d2d1695936d0",
+          "card": "09f09385-87e3-42f6-bfaf-0add1e706a48"
+        },
+        {
+          "id": "7931bf9b-55f4-4b54-b3fe-dfaa1ed03683",
+          "card": "eee3d976-9a41-4927-9817-97e29bb05a22"
+        },
+        {
+          "id": "5ed9d1a2-d7d5-466c-8e03-e3faa0dd6311",
+          "card": "3403864c-43ed-4381-87de-270b5c73f794"
+        },
+        {
+          "id": "0be923c4-5f4c-4850-994c-c271473d1f33",
+          "card": "73c24612-65a3-457a-91fa-fbc47715d480"
+        },
+        {
+          "id": "ba2d992b-3c1c-45f6-a460-21ef2a3257b6",
+          "card": "36267dc2-0396-484d-abf6-c7c2c5f5ed64"
+        },
+        {
+          "id": "e0e1d1ee-da04-42aa-a954-c2253cf18d1f",
+          "card": "7b75d38c-6db6-46b7-a02e-c9b8785d534a"
+        },
+        {
+          "id": "a424300e-6f2b-4d3c-9e8d-7fa79d95d333",
+          "card": "1f78bc9a-68bf-4ee9-9f08-29bd5666ee7a"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Lament of Unyielding Steel",
+      "id": 1245284
+    }
+  }
+}

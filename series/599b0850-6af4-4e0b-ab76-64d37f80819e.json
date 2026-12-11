@@ -1,0 +1,23 @@
+{
+  "id": "599b0850-6af4-4e0b-ab76-64d37f80819e",
+  "name": {
+    "en": "Void Sea",
+    "ja": "\u865a\u7a7a\u6d77"
+  },
+  "archetype": false,
+  "members": [
+    "0548c3c2-aca3-491b-97c2-c86e7fd863ef",
+    "2825e8cb-730a-48c9-b7a0-ba7f8c9edcb3",
+    "386c1da0-3a62-470b-a074-14404b58c7ed",
+    "554c7662-a3a9-45ea-b819-121716923b11",
+    "61f8e4b7-169a-421f-a00f-574b68effc9c",
+    "7a571739-dbc0-4061-826d-7c2b4a2b7d4a",
+    "9e1ce952-20c4-416f-a6be-982f980c3bf0"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Void Sea",
+      "id": 1233773
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "4565bac6-aae6-4a76-a50e-04adce7d0296",
+  "date": "2026-07-09",
+  "name": {
+    "en": "The Ultimate Weapon: Flame and Thunder"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/1/1a/The_Ultimate_Weapon_Flame_and_Thunder-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "6d6f4c04-109a-43cf-a853-586605902a7a",
+          "card": "50cc9d06-21fa-4eef-b911-e80632e1a3b6"
+        },
+        {
+          "id": "013cfd22-92c6-4ab1-950e-ac166030bb74",
+          "card": "7c2b5675-1868-42aa-a13e-e931457c7d74"
+        },
+        {
+          "id": "dce8ee53-02e2-45b6-b697-a0c2f4b5b0dd",
+          "card": "4f1d792b-e720-46a1-a4b6-df64e1664b4d"
+        },
+        {
+          "id": "fa800047-5935-4741-8283-d0848a9df179",
+          "card": "e44648cf-ca27-4223-915a-1f7dd4f92a44"
+        },
+        {
+          "id": "b820c45f-6cb3-41bc-bd76-5e4b14c91ab1",
+          "card": "f7a05d1b-7bb6-42eb-9456-a2e79b0d078c"
+        },
+        {
+          "id": "24c5dd8e-4c64-4c8b-9f4f-5e2c03a060ad",
+          "card": "d145c5a1-40fe-4ca3-b36f-70e17b033e8e"
+        },
+        {
+          "id": "45930f19-b99d-4aca-a002-546772a98202",
+          "card": "160342d0-692d-409d-bbbf-5f4272cb5b25"
+        },
+        {
+          "id": "45a9255b-128a-4ff7-9260-208fd831d7b6",
+          "card": "4b70162d-16eb-495a-a3ca-0aa0cb295ccb"
+        },
+        {
+          "id": "1746f7bc-573d-42b9-8c59-3f688af276b4",
+          "card": "09cd724e-5e14-4cca-b03a-8b705a66bd4c"
+        },
+        {
+          "id": "3f0a4a6c-8cb2-4bec-a0a7-30c4261e56eb",
+          "card": "9d07e7a8-a292-4444-b707-db9c19b49341"
+        },
+        {
+          "id": "32556274-c548-4e79-aed4-291e7a0c3f91",
+          "card": "68b1ceff-43a9-4e72-90e9-cc9861ba7ac2"
+        },
+        {
+          "id": "1999ff92-5c2e-4451-9ffc-7c40ee95f243",
+          "card": "92e45539-8e13-4072-9223-e0c799a9be9e"
+        },
+        {
+          "id": "48bc3b15-ee92-429c-b19d-f620231f6ce5",
+          "card": "51e0fd26-8d51-494b-b9c8-6f1a7fe8c103"
+        },
+        {
+          "id": "7afad36f-365d-4992-a75f-9d1d3a6939af",
+          "card": "7cee657e-0cf3-45f4-974b-b0925fa87e63"
+        },
+        {
+          "id": "f2f68f89-48a9-41f3-b92c-d4e094b0b5de",
+          "card": "9f07d751-b450-4a62-a027-010feb9e00b0"
+        },
+        {
+          "id": "ec743b52-272b-4486-b4cf-109f8d343396",
+          "card": "7e986630-1ba5-4574-be40-1c71f3792d3f"
+        },
+        {
+          "id": "c6a017be-51f3-4fcb-a756-4d89ff32ec47",
+          "card": "b9289dba-0d70-44d4-954a-ec999b1a8b19"
+        },
+        {
+          "id": "eb8cf1c6-5418-4d04-9479-3b76267af405",
+          "card": "7e6c9f8e-d16e-4327-801f-ab30e73f8a63"
+        },
+        {
+          "id": "09d77e54-0c1b-4378-adae-04c8ee9efb39",
+          "card": "8b45391e-7e18-4369-aac4-801907445edc"
+        },
+        {
+          "id": "2929e90d-a359-4402-84ec-b82508407399",
+          "card": "bfaa5be7-154d-4331-9295-2c6861a7d606"
+        },
+        {
+          "id": "081ef328-d6cb-49f4-a025-453aee7d7a97",
+          "card": "e9362002-d181-4397-a80b-313b29f13295"
+        },
+        {
+          "id": "ede4c972-c6de-41e9-819b-86b5a166f962",
+          "card": "03fff3c1-6848-4257-b98e-a3f79bcad842"
+        },
+        {
+          "id": "1aeba258-4b93-4d65-b3db-104ef20168c6",
+          "card": "e91dac3d-5b19-487c-a027-fecf32d85ef1"
+        },
+        {
+          "id": "c709ee2f-a952-4624-a367-2db6741a4f36",
+          "card": "20f72e3e-da77-4cc5-9c81-b8ed281fbc81"
+        },
+        {
+          "id": "bd54faa6-6ece-42ba-8b6c-66fa3bba3a23",
+          "card": "460c8399-b524-40cd-bf61-905311343277"
+        },
+        {
+          "id": "5072fb29-4d21-46ba-9d69-d097a88f1991",
+          "card": "5e88dc44-41d7-4584-853f-28cfea372a46"
+        },
+        {
+          "id": "ef351d4f-8ddb-4222-b797-9668e1dc0088",
+          "card": "af7c79c1-e988-4a42-ad67-d65f09e51bad"
+        },
+        {
+          "id": "b45d520c-2d07-4e3c-a305-52ab5ae1b21a",
+          "card": "950a8db0-dd56-4e17-b44a-197fc828e10d"
+        },
+        {
+          "id": "6c2df57c-c8e3-41d9-9eea-c664394ab5f7",
+          "card": "b6ed8c53-5f4e-4ee1-8555-cacf265a40e7"
+        },
+        {
+          "id": "182ac995-6a74-4a73-9b88-32faf0a34b6e",
+          "card": "1ce4fc36-f6e3-446a-a86a-175a5b23e86d"
+        },
+        {
+          "id": "fd2bb69c-6522-44b9-926f-a8ba6261676b",
+          "card": "50db1395-8691-451f-8b7a-9642452f3304"
+        },
+        {
+          "id": "af498a6f-6c19-4393-9441-d9c682d8c83a",
+          "card": "5c20aad4-162a-459b-8549-ccc07410f5f9"
+        },
+        {
+          "id": "0fe1d72e-c5b3-41b3-9b0b-b27c58b1d095",
+          "card": "7d9676f6-f4d1-4ca2-af70-09b3b8728ed7"
+        },
+        {
+          "id": "390096cc-9e34-4bdc-908e-c3c42e1f279d",
+          "card": "0405d7b4-e453-443b-8ba9-8754fface157"
+        },
+        {
+          "id": "1edc5115-e821-4f3a-b099-2388c1f50fd0",
+          "card": "7b37168a-d578-4df4-bd78-e40e89ccd7e7"
+        },
+        {
+          "id": "43207f39-ecfd-4e6f-9cbd-318e56547186",
+          "card": "ea961125-4fe4-4ee6-ab5f-d73cec8c0979"
+        },
+        {
+          "id": "3b40f467-257b-4b49-b6a1-8bc1cb280687",
+          "card": "dc667d07-ee89-4673-aa26-f594a5d13258"
+        },
+        {
+          "id": "f6603e78-21c1-4d1b-8306-7effb3bfaf1c",
+          "card": "445d8428-1109-4205-9b72-d3097832a587"
+        },
+        {
+          "id": "890e0ef9-0955-4523-abf3-8ef470fe3896",
+          "card": "351f8c71-de7b-47ff-a1e3-133bf5d8e678"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Ultimate Weapon: Flame and Thunder",
+      "id": 1205472
+    }
+  }
+}

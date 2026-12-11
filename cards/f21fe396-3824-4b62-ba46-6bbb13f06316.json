@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "f21fe396-3824-4b62-ba46-6bbb13f06316",
+  "text": {
+    "en": {
+      "name": "Craydeath the Four Dimensional Dragon",
+      "effect": "1 Tuner + 1+ non-Tuners\nWhen the fourth attack of each turn is declared: You can make this card's ATK become 4000. You can banish up to 4 cards from your hand, then activate this effect based on the number banished (but you can only use each of these effects of \"Craydeath the Four Dimensional Dragon\" once per turn);\n\u25cf 1: Special Summon 1 Level 4 or lower monster from your hand.\n\u25cf 2: Banish 1 Level 4 or lower monster on the field.\n\u25cf 3: Send 1 DARK monster from your Deck to the GY.\n\u25cf 4: Draw 5 cards instead of 1 for your normal draw during your next Draw Phase.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u56db\u6b21\u5143\u7adc\u30af\u30ec\u30a4\u30c7\u30b9"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "monsterCardTypes": [
+    "synchro"
+  ],
+  "type": "dragon",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 2400,
+  "def": 2400,
+  "passwords": [],
+  "images": [
+    {
+      "id": "64bd5e5c-f285-4027-b6f0-b383aac48673",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100464003.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100464003.jpg"
+    }
+  ],
+  "sets": [
+    "26f63162-db2a-4967-954a-dd50cb420a30"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Craydeath the Four Dimensional Dragon",
+        "id": 1239866
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100464003,
+      "name": "craydeath-the-four-dimensional-dragon-16061"
+    }
+  },
+  "series": []
+}

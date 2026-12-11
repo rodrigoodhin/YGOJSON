@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "47385ecd-6937-4ce7-ad7f-506433b21fe5",
+  "text": {
+    "en": {
+      "name": "Giltia the D. Spear Knight",
+      "official": false
+    },
+    "ja": {
+      "name": "\u9b54\u69cd\u9a0e\u58eb\u30ae\u30eb\u30c6\u30a3\u30a2"
+    }
+  },
+  "cardType": "monster",
+  "passwords": [],
+  "images": [
+    {
+      "id": "7edf3385-73f1-416d-9760-b977db5fad19"
+    }
+  ],
+  "sets": [
+    "4528594d-f4de-40ae-b0ce-0b96cd18bfef"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Giltia the D. Spear Knight",
+        "id": 1246695
+      }
+    ]
+  },
+  "series": []
+}

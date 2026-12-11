@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "a6f283ea-bfb1-430e-bf6a-f928b82adfec",
+  "text": {
+    "en": {
+      "name": "Pendulum Machine of Misery",
+      "effect": "",
+      "official": false
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "machine",
+  "classifications": [
+    "effect"
+  ],
+  "level": 6,
+  "atk": 1750,
+  "def": 2000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "b0217f29-fae0-403e-b85b-70f84caee187",
+      "card": "https://img.yugipedia.com/7/72/PendulumMachineofMisery-OW.png"
+    }
+  ],
+  "sets": [
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Pendulum Machine of Misery",
+        "id": 1237326
+      }
+    ]
+  },
+  "series": []
+}

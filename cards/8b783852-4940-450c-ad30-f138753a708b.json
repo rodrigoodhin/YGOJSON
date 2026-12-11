@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "8b783852-4940-450c-ad30-f138753a708b",
+  "text": {
+    "en": {
+      "name": "Conviction of the Unchained",
+      "effect": "Target up to 2 Spells/Traps on the field, including a card you control; destroy them, then if you destroyed a face-down card, you can send 1 \"Unchained\" monster from your Deck to the GY. If this card on the field is destroyed by an \"Unchained\" card's effect: You can Special Summon 1 Level 8 \"Unchained\" monster from your Deck, then you can shuffle 1 card each from both your hand and your opponent's GY into the Deck. You can only use each effect of \"Conviction of the Unchained\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u7834\u68b0\u65ad\u7344"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "d2f79c10-a926-42de-8704-4db46de033c4",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100295131.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100295131.jpg"
+    }
+  ],
+  "sets": [
+    "6ccf6bd9-5c10-4883-b468-a31c575633eb"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Conviction of the Unchained",
+        "id": 1240328
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100295131,
+      "name": "conviction-of-the-unchained-16083"
+    }
+  },
+  "series": []
+}

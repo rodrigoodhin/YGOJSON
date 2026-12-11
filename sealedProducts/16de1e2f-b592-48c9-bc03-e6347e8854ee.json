@@ -1,0 +1,49 @@
+{
+  "id": "16de1e2f-b592-48c9-bc03-e6347e8854ee",
+  "name": {
+    "en": "Duelist Pack: Special Edition"
+  },
+  "locales": {
+    "en": {
+      "image": "https://ms.yugipedia.com//1/1d/DPK-BoxEN.jpg",
+      "externalIDs": {}
+    },
+    "fr": {
+      "externalIDs": {}
+    },
+    "de": {
+      "externalIDs": {}
+    },
+    "it": {
+      "externalIDs": {}
+    },
+    "sp": {
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en",
+        "fr",
+        "de",
+        "it",
+        "sp"
+      ],
+      "packs": [
+        {
+          "set": "d459f691-d043-4713-94fe-27c5bc3f3733"
+        },
+        {
+          "set": "be3979d1-e5dc-4ae4-b546-f020e8973e01",
+          "qty": 3
+        },
+        {
+          "set": "f7838269-1241-42ed-a106-23965ecf523c",
+          "qty": 3
+        }
+      ]
+    }
+  ],
+  "externalIDs": {}
+}

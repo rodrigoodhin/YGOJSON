@@ -1,0 +1,30 @@
+{
+  "id": "fa8b6452-aa3c-4bdc-9acd-f5b18cf83ed5",
+  "name": {
+    "en": "Atlantis, City of the Sea Dragon",
+    "fr": "Atlantis, Cit\u00e9 du Dragon des Mers",
+    "de": "Atlantis, Stadt des Seedrachen",
+    "it": "Atlantide, Citt\u00e0 del Drago del Mare",
+    "pt": "Atl\u00e2ntida, a Cidade do Drag\u00e3o Marinho",
+    "es": "Atl\u00e1ntida, Ciudad del Drag\u00f3n Marino",
+    "ja": "\u7adc\u90fd\u30a2\u30c8\u30e9\u30f3\u30c6\u30a3\u30b9",
+    "zh-CN": "\u9f99\u90fd \u4e9a\u7279\u5170\u8482\u65af"
+  },
+  "archetype": false,
+  "members": [
+    "34ef0e6b-376d-4c44-af34-b6433c239eb3",
+    "4ea25d05-58d2-4dc5-9741-b546c14b1abb",
+    "83e221bc-2618-45e6-b3f9-0b936e3eb1a1",
+    "8b4b039c-4e1d-4438-9ee5-5bed06805ec5",
+    "95e55465-6f4a-4b7a-b2a0-e5ef61a17311",
+    "befb92af-6da4-4985-8742-cbaec2616ef6",
+    "e30c4757-bd7c-4202-b0d2-b89e7c822f89",
+    "fe498f2a-245c-4637-b6ed-24796336a594"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Atlantis, City of the Sea Dragon (series)",
+      "id": 1201828
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "e6e36d08-c271-460b-a99e-c82cfce22f17",
+  "text": {
+    "en": {
+      "name": "Pi\u00f1a Planet",
+      "effect": "When this card is activated: You can add 1 \"Pi\u00f1a\" card from your Deck to your hand, except \"Pi\u00f1a Planet\". Once per turn: You can target 1 Illusion monster you control; it gains 400 ATK for each \"Pi\u00f1a\" monster currently on the field. Once per turn, during the End Phase, if the turn player controls a \"Happi\u00f1a Token\": They can draw 1 card. You can only activate 1 \"Pi\u00f1a Planet\" per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d4\u30a3\u30cb\u30e3\u30fb\u30d7\u30e9\u30cd\u30c3\u30c8"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "field",
+  "passwords": [],
+  "images": [
+    {
+      "id": "0c663b43-b2d4-45b2-9a85-cef02d5ecad7",
+      "card": "https://img.yugipedia.com/5/5b/Pi%C3%B1aPlanet-PASO-JP-OP.png"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Pi\u00f1a Planet",
+        "id": 1248681
+      }
+    ]
+  },
+  "series": []
+}

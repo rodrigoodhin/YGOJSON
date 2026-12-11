@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "2ff4b82e-4408-479b-bde3-da1a864c0b7c",
+  "text": {
+    "en": {
+      "name": "Zero Satisfaction",
+      "effect": "During your Main Phase: You can Special Summon 1 DARK monster with 0 ATK/DEF from your hand or GY. You can send this face-up card from your Spell & Trap Zone to the GY; discard your entire hand, then add \"Satisfaction\" cards with different names from each other from your Deck to your hand, except \"Zero Satisfaction\", up to the number of cards discarded. You can only use each effect of \"Zero Satisfaction\" once per turn, also you cannot Special Summon from the Extra Deck the turn you activate either of this card's effects, except Synchro Monsters.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30bc\u30ed\u30fb\u30b5\u30c6\u30a3\u30b9\u30d5\u30a1\u30af\u30b7\u30e7\u30f3"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "continuous",
+  "passwords": [],
+  "images": [
+    {
+      "id": "1751a939-8c7e-4da1-acde-b79712300c94"
+    },
+    {
+      "id": "e9a78976-90be-4c97-bf5d-f853e8a7f466",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404055.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404055.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Zero Satisfaction",
+        "id": 1248014
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404055,
+      "name": "zero-satisfaction-16118"
+    }
+  },
+  "series": []
+}

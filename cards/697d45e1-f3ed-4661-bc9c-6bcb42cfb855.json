@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "697d45e1-f3ed-4661-bc9c-6bcb42cfb855",
+  "text": {
+    "en": {
+      "name": "Pi\u00f1a Peroro",
+      "effect": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happi\u00f1a Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0), also you cannot use Tokens as Link Material for the rest of this turn. You can only use each of the following effects of \"Pi\u00f1a Peroro\" once per turn. If your opponent controls a card: You can Special Summon this card from your hand. During your Main Phase: You can add 1 non-WATER \"Pi\u00f1a\" monster from your Deck to your hand.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d4\u30a3\u30cb\u30e3\u30fb\u30da\u30ed\u30ed"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "water",
+  "type": "illusion",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 0,
+  "def": 2000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "b1f47aef-5107-4732-b3c1-a988c42eebf3",
+      "card": "https://img.yugipedia.com/6/66/Pi%C3%B1aPeroro-PASO-JP-OP.png"
+    }
+  ],
+  "sets": [],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Pi\u00f1a Peroro",
+        "id": 1248667
+      }
+    ]
+  },
+  "series": []
+}

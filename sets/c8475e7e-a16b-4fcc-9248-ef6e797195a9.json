@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "c8475e7e-a16b-4fcc-9248-ef6e797195a9",
+  "name": {
+    "en": "Yu-Gi-Oh! OCG Stories Volume 7 promotional card",
+    "ja": "\u904a\u622f\u738b\uff2f\uff23\uff27\u30b9\u30c8\u30fc\u30ea\u30fc\u30ba \u7b2c\uff17\u5dfb \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "YOS3-JP",
+      "date": "2026-07-03",
+      "image": "https://img.yugipedia.com/c/cc/YOS3-PromoJP-Volume7.png",
+      "cardImages": {
+        "unlimited": {
+          "f3c809d9-6360-4ec8-9082-0d88d7416e2d": "https://img.yugipedia.com/4/4c/WitchcrafterSeed-YOS3-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "f3c809d9-6360-4ec8-9082-0d88d7416e2d": {
+            "image": "https://img.yugipedia.com/4/4c/WitchcrafterSeed-YOS3-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009607000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/c/cc/YOS3-PromoJP-Volume7.png",
+      "cards": [
+        {
+          "id": "f3c809d9-6360-4ec8-9082-0d88d7416e2d",
+          "card": "45fba346-0857-4231-b4e5-9c7fb672665a",
+          "suffix": "002",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! OCG Stories Volume 7 promotional card",
+      "id": 1192503
+    }
+  }
+}

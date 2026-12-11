@@ -1,0 +1,26 @@
+{
+  "id": "bccff57b-b23a-44d0-88a4-69a22af82b39",
+  "name": {
+    "en": "Nightmare",
+    "fr": "Cauchemar",
+    "de": "Albtraum",
+    "it": "Incubo",
+    "pt": "Pesadelo",
+    "es": "Pesadilla",
+    "ja": "\u5e7b\u60d1",
+    "ko": "\ub098\uc774\ud2b8\uba54\uc5b4",
+    "zh-CN": "\u5e7b\u60d1"
+  },
+  "archetype": false,
+  "members": [
+    "954cc587-15fc-441d-9045-c1a18feb0156",
+    "c9a2f758-bc16-4174-9042-e1b44a8401b8",
+    "fe5637d6-8106-4562-bc1a-82a84c312ff4"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Nightmare",
+      "id": 1236682
+    }
+  }
+}

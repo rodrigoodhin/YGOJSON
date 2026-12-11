@@ -1,0 +1,1174 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "35f1b18f-088f-406c-b90c-ed6472d500b8",
+  "name": {
+    "en": "Limited Pack World Championship 2026",
+    "ja": "\uff2c\uff29\uff2d\uff29\uff34\uff25\uff24 \uff30\uff21\uff23\uff2b \uff37\uff2f\uff32\uff2c\uff24 \uff23\uff28\uff21\uff2d\uff30\uff29\uff2f\uff2e\uff33\uff28\uff29\uff30 \uff12\uff10\uff12\uff16",
+    "ko": "LIMITED PACK WORLD CHAMPIONSHIP 2026"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "26LP-KR",
+      "date": "2026-08-29",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1010001709000
+        ]
+      }
+    },
+    "en": {
+      "language": "en",
+      "prefix": "26LP-EN",
+      "date": "2026-08-29",
+      "image": "https://img.yugipedia.com/2/2c/26LP-BoosterEN.png",
+      "cardImages": {
+        "1st": {
+          "fabf6235-e868-4cd7-82a7-86947cd4852f": "https://img.yugipedia.com/9/91/MonsterReborn-26LP-EN-ScR-1E-Emblazoned.png",
+          "e4b9b757-37ea-4e1e-8955-a60f4bd4d51c": "https://img.yugipedia.com/3/30/MonsterReborn-26LP-EN-StR-1E-Emblazoned.png",
+          "df4116d6-cdd1-4b9f-b284-4ce7a1167ed0": "https://img.yugipedia.com/8/86/DracotailFaimena-26LP-EN-UR-1E.png",
+          "0b421cfc-f464-46c7-8f13-6dba1972519e": "https://img.yugipedia.com/b/b6/DracotailFaimena-26LP-EN-ScR-1E.png",
+          "f0cdf013-aa5c-431b-a970-4839eefdf509": "https://img.yugipedia.com/d/df/DracotailArthalion-26LP-EN-UR-1E.png",
+          "a1984189-da45-4365-bf6e-9c873b039342": "https://img.yugipedia.com/b/b3/DracotailArthalion-26LP-EN-ScR-1E.png",
+          "04757697-8816-4736-9a06-113c7a022ef6": "https://img.yugipedia.com/5/59/KetuDracotail-26LP-EN-UR-1E.png",
+          "c9746a06-c391-43d8-9281-c80bf7f6ff30": "https://img.yugipedia.com/6/66/KetuDracotail-26LP-EN-ScR-1E.png",
+          "02e2e112-c28f-417b-9a06-7b941cc990e4": "https://img.yugipedia.com/9/9b/YummySnatchy-26LP-EN-UR-1E.png",
+          "eef0a8f9-02ba-47b1-8e83-bb12ef78b40c": "https://img.yugipedia.com/a/a8/YummySnatchy-26LP-EN-ScR-1E.png",
+          "11b5c01e-1529-478d-8485-b3bb821f45da": "https://img.yugipedia.com/b/b8/YummyusmentMignon-26LP-EN-UR-1E.png",
+          "75754da0-cf4c-4084-9e49-27253bad0cb7": "https://img.yugipedia.com/0/0a/YummyusmentMignon-26LP-EN-ScR-1E.png",
+          "bf24e3df-0233-4ba1-9bb1-03b5cdeff75e": "https://img.yugipedia.com/7/78/YummyusmentAcroquey-26LP-EN-UR-1E.png",
+          "8c82be86-577d-4324-9bfb-407fa534b5e5": "https://img.yugipedia.com/3/36/YummyusmentAcroquey-26LP-EN-ScR-1E.png",
+          "72f33318-502c-4953-af94-da5cb567ae00": "https://img.yugipedia.com/1/15/VanquishSoulCaesarValius-26LP-EN-UR-1E.png",
+          "090457c9-9a6c-437b-acbb-42b451b01d12": "https://img.yugipedia.com/4/4e/VanquishSoulCaesarValius-26LP-EN-ScR-1E.png",
+          "aae6cc9b-fbbb-4d5a-8333-37af1fb0dc1a": "https://img.yugipedia.com/e/eb/VanquishSoulJiaolong-26LP-EN-UR-1E.png",
+          "29785071-5826-4be8-9377-8b006dc51985": "https://img.yugipedia.com/6/64/VanquishSoulJiaolong-26LP-EN-ScR-1E.png",
+          "613db427-8051-4e2b-bd67-dc6195caa139": "https://img.yugipedia.com/f/f0/K917Ripper-26LP-EN-UR-1E.png",
+          "203a346b-8c68-4230-bec9-1791a99df3b0": "https://img.yugipedia.com/1/15/K917Ripper-26LP-EN-ScR-1E.png",
+          "dc3dcf4d-feda-4862-87d1-06b435486344": "https://img.yugipedia.com/8/8c/ACaseforK9-26LP-EN-UR-1E.png",
+          "5d254c76-a112-4c3f-8950-4e948b0f177f": "https://img.yugipedia.com/f/f6/ACaseforK9-26LP-EN-ScR-1E.png",
+          "deb13478-5865-441c-b6bb-f14a31b964fd": "https://img.yugipedia.com/b/b5/LunalightSilverHound-26LP-EN-UR-1E.png",
+          "9596c3ba-e9e8-44a4-bd5b-889bbed04daf": "https://img.yugipedia.com/a/a1/LunalightSilverHound-26LP-EN-ScR-1E.png",
+          "20189644-4c30-4696-8c6d-13780bbe9362": "https://img.yugipedia.com/3/3f/LunalightMasquerade-26LP-EN-UR-1E.png",
+          "d32ba1ba-0f29-4a1e-baa7-79f3eaa49197": "https://img.yugipedia.com/2/21/LunalightMasquerade-26LP-EN-ScR-1E.png",
+          "0c9f9fd7-732a-4b59-b4ee-ba0766c5163a": "https://img.yugipedia.com/c/cd/RadiantTyphoonFonixtheGreatFlame-26LP-EN-UR-1E.png",
+          "dc0764e5-e0cd-4c41-9fbb-11ca962910c2": "https://img.yugipedia.com/9/9a/RadiantTyphoonFonixtheGreatFlame-26LP-EN-ScR-1E.png",
+          "e3ae0f78-cdbd-4326-b137-4c0087b43f1c": "https://img.yugipedia.com/c/c5/RadiantTyphoonMandate-26LP-EN-UR-1E.png",
+          "5051f619-1ecb-4e39-8e0a-b68bd360cbba": "https://img.yugipedia.com/7/7f/RadiantTyphoonMandate-26LP-EN-ScR-1E.png",
+          "b9dbe6b5-e796-4960-a95a-53fd3e123d2c": "https://img.yugipedia.com/6/6e/ExosisterElis-26LP-EN-UR-1E.png",
+          "229c8b44-4efb-4378-b21e-06716950bc0c": "https://img.yugipedia.com/1/10/ExosisterElis-26LP-EN-ScR-1E.png",
+          "236af80d-3662-4ef4-b46f-83654c004eca": "https://img.yugipedia.com/b/bd/RyzealDuoDrive-26LP-EN-UR-1E.png",
+          "4b3012a4-350d-4766-86ec-fc8881e465d0": "https://img.yugipedia.com/b/bc/RyzealDuoDrive-26LP-EN-ScR-1E.png",
+          "fd62e88a-8cff-48a2-93ad-225133b313a4": "https://img.yugipedia.com/8/8c/MalissPChessyCat-26LP-EN-UR-1E.png",
+          "5c6d081d-4b56-4d65-8869-fa4c62f4c975": "https://img.yugipedia.com/5/57/MalissPChessyCat-26LP-EN-ScR-1E.png",
+          "4ec640dd-eeb8-455b-aea6-5a047ca1ad41": "https://img.yugipedia.com/d/df/AlliedCodeTalkerIgnister-26LP-EN-UR-1E.png",
+          "140290fc-5410-445f-a54a-d9d3bb3f2fcf": "https://img.yugipedia.com/1/15/AlliedCodeTalkerIgnister-26LP-EN-ScR-1E.png",
+          "ca051e6b-b26b-4526-a2ae-cb89801a0098": "https://img.yugipedia.com/3/3e/GogogoGoblindbergh-26LP-EN-UR-1E.png",
+          "79189e1a-bace-498e-99c6-51e7b8a7e730": "https://img.yugipedia.com/2/20/GogogoGoblindbergh-26LP-EN-ScR-1E.png",
+          "a6f55f76-421e-4cee-b5c1-2d2288c48e67": "https://img.yugipedia.com/0/01/AmenoMurakumonoMitsurugi-26LP-EN-UR-1E.png",
+          "35045ab7-488c-4fdb-9eb2-46002012dc65": "https://img.yugipedia.com/2/23/AmenoMurakumonoMitsurugi-26LP-EN-ScR-1E.png"
+        }
+      },
+      "cardInfo": {
+        "1st": {
+          "0b421cfc-f464-46c7-8f13-6dba1972519e": {
+            "image": "https://img.yugipedia.com/b/b6/DracotailFaimena-26LP-EN-ScR-1E.png"
+          },
+          "d32ba1ba-0f29-4a1e-baa7-79f3eaa49197": {
+            "image": "https://img.yugipedia.com/2/21/LunalightMasquerade-26LP-EN-ScR-1E.png"
+          },
+          "f0cdf013-aa5c-431b-a970-4839eefdf509": {
+            "image": "https://img.yugipedia.com/d/df/DracotailArthalion-26LP-EN-UR-1E.png"
+          },
+          "0c9f9fd7-732a-4b59-b4ee-ba0766c5163a": {
+            "image": "https://img.yugipedia.com/c/cd/RadiantTyphoonFonixtheGreatFlame-26LP-EN-UR-1E.png"
+          },
+          "a1984189-da45-4365-bf6e-9c873b039342": {
+            "image": "https://img.yugipedia.com/b/b3/DracotailArthalion-26LP-EN-ScR-1E.png"
+          },
+          "dc0764e5-e0cd-4c41-9fbb-11ca962910c2": {
+            "image": "https://img.yugipedia.com/9/9a/RadiantTyphoonFonixtheGreatFlame-26LP-EN-ScR-1E.png"
+          },
+          "04757697-8816-4736-9a06-113c7a022ef6": {
+            "image": "https://img.yugipedia.com/5/59/KetuDracotail-26LP-EN-UR-1E.png"
+          },
+          "e3ae0f78-cdbd-4326-b137-4c0087b43f1c": {
+            "image": "https://img.yugipedia.com/c/c5/RadiantTyphoonMandate-26LP-EN-UR-1E.png"
+          },
+          "c9746a06-c391-43d8-9281-c80bf7f6ff30": {
+            "image": "https://img.yugipedia.com/6/66/KetuDracotail-26LP-EN-ScR-1E.png"
+          },
+          "5051f619-1ecb-4e39-8e0a-b68bd360cbba": {
+            "image": "https://img.yugipedia.com/7/7f/RadiantTyphoonMandate-26LP-EN-ScR-1E.png"
+          },
+          "02e2e112-c28f-417b-9a06-7b941cc990e4": {
+            "image": "https://img.yugipedia.com/9/9b/YummySnatchy-26LP-EN-UR-1E.png"
+          },
+          "b9dbe6b5-e796-4960-a95a-53fd3e123d2c": {
+            "image": "https://img.yugipedia.com/6/6e/ExosisterElis-26LP-EN-UR-1E.png"
+          },
+          "eef0a8f9-02ba-47b1-8e83-bb12ef78b40c": {
+            "image": "https://img.yugipedia.com/a/a8/YummySnatchy-26LP-EN-ScR-1E.png"
+          },
+          "229c8b44-4efb-4378-b21e-06716950bc0c": {
+            "image": "https://img.yugipedia.com/1/10/ExosisterElis-26LP-EN-ScR-1E.png"
+          },
+          "11b5c01e-1529-478d-8485-b3bb821f45da": {
+            "image": "https://img.yugipedia.com/b/b8/YummyusmentMignon-26LP-EN-UR-1E.png"
+          },
+          "236af80d-3662-4ef4-b46f-83654c004eca": {
+            "image": "https://img.yugipedia.com/b/bd/RyzealDuoDrive-26LP-EN-UR-1E.png"
+          },
+          "75754da0-cf4c-4084-9e49-27253bad0cb7": {
+            "image": "https://img.yugipedia.com/0/0a/YummyusmentMignon-26LP-EN-ScR-1E.png"
+          },
+          "4b3012a4-350d-4766-86ec-fc8881e465d0": {
+            "image": "https://img.yugipedia.com/b/bc/RyzealDuoDrive-26LP-EN-ScR-1E.png"
+          },
+          "bf24e3df-0233-4ba1-9bb1-03b5cdeff75e": {
+            "image": "https://img.yugipedia.com/7/78/YummyusmentAcroquey-26LP-EN-UR-1E.png"
+          },
+          "fd62e88a-8cff-48a2-93ad-225133b313a4": {
+            "image": "https://img.yugipedia.com/8/8c/MalissPChessyCat-26LP-EN-UR-1E.png"
+          },
+          "8c82be86-577d-4324-9bfb-407fa534b5e5": {
+            "image": "https://img.yugipedia.com/3/36/YummyusmentAcroquey-26LP-EN-ScR-1E.png"
+          },
+          "5c6d081d-4b56-4d65-8869-fa4c62f4c975": {
+            "image": "https://img.yugipedia.com/5/57/MalissPChessyCat-26LP-EN-ScR-1E.png"
+          },
+          "72f33318-502c-4953-af94-da5cb567ae00": {
+            "image": "https://img.yugipedia.com/1/15/VanquishSoulCaesarValius-26LP-EN-UR-1E.png"
+          },
+          "4ec640dd-eeb8-455b-aea6-5a047ca1ad41": {
+            "image": "https://img.yugipedia.com/d/df/AlliedCodeTalkerIgnister-26LP-EN-UR-1E.png"
+          },
+          "090457c9-9a6c-437b-acbb-42b451b01d12": {
+            "image": "https://img.yugipedia.com/4/4e/VanquishSoulCaesarValius-26LP-EN-ScR-1E.png"
+          },
+          "140290fc-5410-445f-a54a-d9d3bb3f2fcf": {
+            "image": "https://img.yugipedia.com/1/15/AlliedCodeTalkerIgnister-26LP-EN-ScR-1E.png"
+          },
+          "aae6cc9b-fbbb-4d5a-8333-37af1fb0dc1a": {
+            "image": "https://img.yugipedia.com/e/eb/VanquishSoulJiaolong-26LP-EN-UR-1E.png"
+          },
+          "ca051e6b-b26b-4526-a2ae-cb89801a0098": {
+            "image": "https://img.yugipedia.com/3/3e/GogogoGoblindbergh-26LP-EN-UR-1E.png"
+          },
+          "29785071-5826-4be8-9377-8b006dc51985": {
+            "image": "https://img.yugipedia.com/6/64/VanquishSoulJiaolong-26LP-EN-ScR-1E.png"
+          },
+          "79189e1a-bace-498e-99c6-51e7b8a7e730": {
+            "image": "https://img.yugipedia.com/2/20/GogogoGoblindbergh-26LP-EN-ScR-1E.png"
+          },
+          "613db427-8051-4e2b-bd67-dc6195caa139": {
+            "image": "https://img.yugipedia.com/f/f0/K917Ripper-26LP-EN-UR-1E.png"
+          },
+          "a6f55f76-421e-4cee-b5c1-2d2288c48e67": {
+            "image": "https://img.yugipedia.com/0/01/AmenoMurakumonoMitsurugi-26LP-EN-UR-1E.png"
+          },
+          "203a346b-8c68-4230-bec9-1791a99df3b0": {
+            "image": "https://img.yugipedia.com/1/15/K917Ripper-26LP-EN-ScR-1E.png"
+          },
+          "35045ab7-488c-4fdb-9eb2-46002012dc65": {
+            "image": "https://img.yugipedia.com/2/23/AmenoMurakumonoMitsurugi-26LP-EN-ScR-1E.png"
+          },
+          "dc3dcf4d-feda-4862-87d1-06b435486344": {
+            "image": "https://img.yugipedia.com/8/8c/ACaseforK9-26LP-EN-UR-1E.png"
+          },
+          "5d254c76-a112-4c3f-8950-4e948b0f177f": {
+            "image": "https://img.yugipedia.com/f/f6/ACaseforK9-26LP-EN-ScR-1E.png"
+          },
+          "fabf6235-e868-4cd7-82a7-86947cd4852f": {
+            "image": "https://img.yugipedia.com/9/91/MonsterReborn-26LP-EN-ScR-1E-Emblazoned.png"
+          },
+          "e4b9b757-37ea-4e1e-8955-a60f4bd4d51c": {
+            "image": "https://img.yugipedia.com/3/30/MonsterReborn-26LP-EN-StR-1E-Emblazoned.png"
+          },
+          "deb13478-5865-441c-b6bb-f14a31b964fd": {
+            "image": "https://img.yugipedia.com/b/b5/LunalightSilverHound-26LP-EN-UR-1E.png"
+          },
+          "9596c3ba-e9e8-44a4-bd5b-889bbed04daf": {
+            "image": "https://img.yugipedia.com/a/a1/LunalightSilverHound-26LP-EN-ScR-1E.png"
+          },
+          "df4116d6-cdd1-4b9f-b284-4ce7a1167ed0": {
+            "image": "https://img.yugipedia.com/8/86/DracotailFaimena-26LP-EN-UR-1E.png"
+          },
+          "20189644-4c30-4696-8c6d-13780bbe9362": {
+            "image": "https://img.yugipedia.com/3/3f/LunalightMasquerade-26LP-EN-UR-1E.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "1st"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          2000001689000
+        ]
+      }
+    },
+    "jp": {
+      "language": "ja",
+      "prefix": "26LP-JP",
+      "date": "2026-08-29",
+      "image": "https://img.yugipedia.com/b/bb/26LP-BoosterJP.png",
+      "cardImages": {
+        "unlimited": {
+          "fabf6235-e868-4cd7-82a7-86947cd4852f": "https://img.yugipedia.com/2/2a/MonsterReborn-26LP-JP-ScR-Emblazoned.png",
+          "affabccb-19f5-4f13-9679-c82af3ef0cd3": "https://img.yugipedia.com/4/41/MonsterReborn-26LP-JP-PScR.png",
+          "df4116d6-cdd1-4b9f-b284-4ce7a1167ed0": "https://img.yugipedia.com/3/3d/DracotailFaimena-26LP-JP-UR.png",
+          "0b421cfc-f464-46c7-8f13-6dba1972519e": "https://img.yugipedia.com/8/86/DracotailFaimena-26LP-JP-ScR-AA.png",
+          "f0cdf013-aa5c-431b-a970-4839eefdf509": "https://img.yugipedia.com/a/a9/DracotailArthalion-26LP-JP-UR.png",
+          "04757697-8816-4736-9a06-113c7a022ef6": "https://img.yugipedia.com/0/0f/KetuDracotail-26LP-JP-UR.png",
+          "02e2e112-c28f-417b-9a06-7b941cc990e4": "https://img.yugipedia.com/5/58/YummySnatchy-26LP-JP-UR.png",
+          "11b5c01e-1529-478d-8485-b3bb821f45da": "https://img.yugipedia.com/0/03/YummyusmentMignon-26LP-JP-UR.png",
+          "bf24e3df-0233-4ba1-9bb1-03b5cdeff75e": "https://img.yugipedia.com/a/a3/YummyusmentAcroquey-26LP-JP-UR.png",
+          "72f33318-502c-4953-af94-da5cb567ae00": "https://img.yugipedia.com/4/4c/VanquishSoulCaesarValius-26LP-JP-UR.png",
+          "aae6cc9b-fbbb-4d5a-8333-37af1fb0dc1a": "https://img.yugipedia.com/8/8f/VanquishSoulJiaolong-26LP-JP-UR.png",
+          "613db427-8051-4e2b-bd67-dc6195caa139": "https://img.yugipedia.com/a/a1/K917Ripper-26LP-JP-UR.png",
+          "203a346b-8c68-4230-bec9-1791a99df3b0": "https://img.yugipedia.com/b/b7/K917Ripper-26LP-JP-ScR-AA.png",
+          "dc3dcf4d-feda-4862-87d1-06b435486344": "https://img.yugipedia.com/a/a0/ACaseforK9-26LP-JP-UR.png",
+          "deb13478-5865-441c-b6bb-f14a31b964fd": "https://img.yugipedia.com/d/d1/LunalightSilverHound-26LP-JP-UR.png",
+          "20189644-4c30-4696-8c6d-13780bbe9362": "https://img.yugipedia.com/0/0d/LunalightMasquerade-26LP-JP-UR.png",
+          "0c9f9fd7-732a-4b59-b4ee-ba0766c5163a": "https://img.yugipedia.com/4/4b/RadiantTyphoonFonixtheGreatFlame-26LP-JP-UR.png",
+          "e3ae0f78-cdbd-4326-b137-4c0087b43f1c": "https://img.yugipedia.com/6/64/RadiantTyphoonMandate-26LP-JP-UR.png",
+          "b9dbe6b5-e796-4960-a95a-53fd3e123d2c": "https://img.yugipedia.com/1/18/ExosisterElis-26LP-JP-UR.png",
+          "236af80d-3662-4ef4-b46f-83654c004eca": "https://img.yugipedia.com/2/27/RyzealDuoDrive-26LP-JP-UR.png",
+          "fd62e88a-8cff-48a2-93ad-225133b313a4": "https://img.yugipedia.com/4/41/MalissPChessyCat-26LP-JP-UR.png",
+          "4ec640dd-eeb8-455b-aea6-5a047ca1ad41": "https://img.yugipedia.com/c/c7/AlliedCodeTalkerIgnister-26LP-JP-UR.png",
+          "ca051e6b-b26b-4526-a2ae-cb89801a0098": "https://img.yugipedia.com/5/5b/GogogoGoblindbergh-26LP-JP-UR.png",
+          "a6f55f76-421e-4cee-b5c1-2d2288c48e67": "https://img.yugipedia.com/2/29/AmenoMurakumonoMitsurugi-26LP-JP-UR.png",
+          "35045ab7-488c-4fdb-9eb2-46002012dc65": "https://img.yugipedia.com/a/ac/AmenoMurakumonoMitsurugi-26LP-JP-ScR-AA.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "0b421cfc-f464-46c7-8f13-6dba1972519e": {
+            "image": "https://img.yugipedia.com/8/86/DracotailFaimena-26LP-JP-ScR-AA.png"
+          },
+          "f0cdf013-aa5c-431b-a970-4839eefdf509": {
+            "image": "https://img.yugipedia.com/a/a9/DracotailArthalion-26LP-JP-UR.png"
+          },
+          "0c9f9fd7-732a-4b59-b4ee-ba0766c5163a": {
+            "image": "https://img.yugipedia.com/4/4b/RadiantTyphoonFonixtheGreatFlame-26LP-JP-UR.png"
+          },
+          "04757697-8816-4736-9a06-113c7a022ef6": {
+            "image": "https://img.yugipedia.com/0/0f/KetuDracotail-26LP-JP-UR.png"
+          },
+          "e3ae0f78-cdbd-4326-b137-4c0087b43f1c": {
+            "image": "https://img.yugipedia.com/6/64/RadiantTyphoonMandate-26LP-JP-UR.png"
+          },
+          "02e2e112-c28f-417b-9a06-7b941cc990e4": {
+            "image": "https://img.yugipedia.com/5/58/YummySnatchy-26LP-JP-UR.png"
+          },
+          "b9dbe6b5-e796-4960-a95a-53fd3e123d2c": {
+            "image": "https://img.yugipedia.com/1/18/ExosisterElis-26LP-JP-UR.png"
+          },
+          "11b5c01e-1529-478d-8485-b3bb821f45da": {
+            "image": "https://img.yugipedia.com/0/03/YummyusmentMignon-26LP-JP-UR.png"
+          },
+          "236af80d-3662-4ef4-b46f-83654c004eca": {
+            "image": "https://img.yugipedia.com/2/27/RyzealDuoDrive-26LP-JP-UR.png"
+          },
+          "bf24e3df-0233-4ba1-9bb1-03b5cdeff75e": {
+            "image": "https://img.yugipedia.com/a/a3/YummyusmentAcroquey-26LP-JP-UR.png"
+          },
+          "fd62e88a-8cff-48a2-93ad-225133b313a4": {
+            "image": "https://img.yugipedia.com/4/41/MalissPChessyCat-26LP-JP-UR.png"
+          },
+          "72f33318-502c-4953-af94-da5cb567ae00": {
+            "image": "https://img.yugipedia.com/4/4c/VanquishSoulCaesarValius-26LP-JP-UR.png"
+          },
+          "4ec640dd-eeb8-455b-aea6-5a047ca1ad41": {
+            "image": "https://img.yugipedia.com/c/c7/AlliedCodeTalkerIgnister-26LP-JP-UR.png"
+          },
+          "aae6cc9b-fbbb-4d5a-8333-37af1fb0dc1a": {
+            "image": "https://img.yugipedia.com/8/8f/VanquishSoulJiaolong-26LP-JP-UR.png"
+          },
+          "ca051e6b-b26b-4526-a2ae-cb89801a0098": {
+            "image": "https://img.yugipedia.com/5/5b/GogogoGoblindbergh-26LP-JP-UR.png"
+          },
+          "613db427-8051-4e2b-bd67-dc6195caa139": {
+            "image": "https://img.yugipedia.com/a/a1/K917Ripper-26LP-JP-UR.png"
+          },
+          "a6f55f76-421e-4cee-b5c1-2d2288c48e67": {
+            "image": "https://img.yugipedia.com/2/29/AmenoMurakumonoMitsurugi-26LP-JP-UR.png"
+          },
+          "203a346b-8c68-4230-bec9-1791a99df3b0": {
+            "image": "https://img.yugipedia.com/b/b7/K917Ripper-26LP-JP-ScR-AA.png"
+          },
+          "35045ab7-488c-4fdb-9eb2-46002012dc65": {
+            "image": "https://img.yugipedia.com/a/ac/AmenoMurakumonoMitsurugi-26LP-JP-ScR-AA.png"
+          },
+          "dc3dcf4d-feda-4862-87d1-06b435486344": {
+            "image": "https://img.yugipedia.com/a/a0/ACaseforK9-26LP-JP-UR.png"
+          },
+          "fabf6235-e868-4cd7-82a7-86947cd4852f": {
+            "image": "https://img.yugipedia.com/2/2a/MonsterReborn-26LP-JP-ScR-Emblazoned.png"
+          },
+          "deb13478-5865-441c-b6bb-f14a31b964fd": {
+            "image": "https://img.yugipedia.com/d/d1/LunalightSilverHound-26LP-JP-UR.png"
+          },
+          "affabccb-19f5-4f13-9679-c82af3ef0cd3": {
+            "image": "https://img.yugipedia.com/4/41/MonsterReborn-26LP-JP-PScR.png"
+          },
+          "df4116d6-cdd1-4b9f-b284-4ce7a1167ed0": {
+            "image": "https://img.yugipedia.com/3/3d/DracotailFaimena-26LP-JP-UR.png"
+          },
+          "20189644-4c30-4696-8c6d-13780bbe9362": {
+            "image": "https://img.yugipedia.com/0/0d/LunalightMasquerade-26LP-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009610000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "fabf6235-e868-4cd7-82a7-86947cd4852f",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "affabccb-19f5-4f13-9679-c82af3ef0cd3",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "df4116d6-cdd1-4b9f-b284-4ce7a1167ed0",
+          "card": "d9f796c5-c24e-4909-9fcb-7e8afc50004a",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0b421cfc-f464-46c7-8f13-6dba1972519e",
+          "card": "d9f796c5-c24e-4909-9fcb-7e8afc50004a",
+          "suffix": "002",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "f0cdf013-aa5c-431b-a970-4839eefdf509",
+          "card": "96525a21-8fa4-412b-83f9-b44aef5d539e",
+          "suffix": "003",
+          "rarity": "ultra"
+        },
+        {
+          "id": "a1984189-da45-4365-bf6e-9c873b039342",
+          "card": "96525a21-8fa4-412b-83f9-b44aef5d539e",
+          "suffix": "003",
+          "rarity": "secret"
+        },
+        {
+          "id": "04757697-8816-4736-9a06-113c7a022ef6",
+          "card": "c0b749db-9f3a-45a2-a505-068ea4a43094",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c9746a06-c391-43d8-9281-c80bf7f6ff30",
+          "card": "c0b749db-9f3a-45a2-a505-068ea4a43094",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "02e2e112-c28f-417b-9a06-7b941cc990e4",
+          "card": "908f8cc8-8366-4f3b-a78c-de090a8429a7",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "eef0a8f9-02ba-47b1-8e83-bb12ef78b40c",
+          "card": "908f8cc8-8366-4f3b-a78c-de090a8429a7",
+          "suffix": "005",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "11b5c01e-1529-478d-8485-b3bb821f45da",
+          "card": "cb53f614-5052-4fc9-8db2-47d9c9eed1c4",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "75754da0-cf4c-4084-9e49-27253bad0cb7",
+          "card": "cb53f614-5052-4fc9-8db2-47d9c9eed1c4",
+          "suffix": "006",
+          "rarity": "secret"
+        },
+        {
+          "id": "bf24e3df-0233-4ba1-9bb1-03b5cdeff75e",
+          "card": "49323db1-7ea7-4a17-8ea7-8245be603a4d",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8c82be86-577d-4324-9bfb-407fa534b5e5",
+          "card": "49323db1-7ea7-4a17-8ea7-8245be603a4d",
+          "suffix": "007",
+          "rarity": "secret"
+        },
+        {
+          "id": "72f33318-502c-4953-af94-da5cb567ae00",
+          "card": "7a4adfa7-dd1a-4d49-8f8d-5b42dab005e8",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "090457c9-9a6c-437b-acbb-42b451b01d12",
+          "card": "7a4adfa7-dd1a-4d49-8f8d-5b42dab005e8",
+          "suffix": "008",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "aae6cc9b-fbbb-4d5a-8333-37af1fb0dc1a",
+          "card": "7dcc8f84-78cf-487f-b266-632dc5416ee6",
+          "suffix": "009",
+          "rarity": "ultra"
+        },
+        {
+          "id": "29785071-5826-4be8-9377-8b006dc51985",
+          "card": "7dcc8f84-78cf-487f-b266-632dc5416ee6",
+          "suffix": "009",
+          "rarity": "secret"
+        },
+        {
+          "id": "613db427-8051-4e2b-bd67-dc6195caa139",
+          "card": "bacb727c-f82f-4c9e-8f33-6b283750c799",
+          "suffix": "010",
+          "rarity": "ultra"
+        },
+        {
+          "id": "203a346b-8c68-4230-bec9-1791a99df3b0",
+          "card": "bacb727c-f82f-4c9e-8f33-6b283750c799",
+          "suffix": "010",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "dc3dcf4d-feda-4862-87d1-06b435486344",
+          "card": "d916f281-175e-4190-9d32-e5a2402d86b1",
+          "suffix": "011",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5d254c76-a112-4c3f-8950-4e948b0f177f",
+          "card": "d916f281-175e-4190-9d32-e5a2402d86b1",
+          "suffix": "011",
+          "rarity": "secret"
+        },
+        {
+          "id": "deb13478-5865-441c-b6bb-f14a31b964fd",
+          "card": "43bb8698-1f83-40f9-a275-141372771710",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9596c3ba-e9e8-44a4-bd5b-889bbed04daf",
+          "card": "43bb8698-1f83-40f9-a275-141372771710",
+          "suffix": "012",
+          "rarity": "secret"
+        },
+        {
+          "id": "20189644-4c30-4696-8c6d-13780bbe9362",
+          "card": "3008f28b-9664-4cf0-a701-abf4e08e08ef",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d32ba1ba-0f29-4a1e-baa7-79f3eaa49197",
+          "card": "3008f28b-9664-4cf0-a701-abf4e08e08ef",
+          "suffix": "013",
+          "rarity": "secret"
+        },
+        {
+          "id": "0c9f9fd7-732a-4b59-b4ee-ba0766c5163a",
+          "card": "61537ed5-c27d-40a5-846f-b1f8a354ab00",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "dc0764e5-e0cd-4c41-9fbb-11ca962910c2",
+          "card": "61537ed5-c27d-40a5-846f-b1f8a354ab00",
+          "suffix": "014",
+          "rarity": "secret"
+        },
+        {
+          "id": "e3ae0f78-cdbd-4326-b137-4c0087b43f1c",
+          "card": "41bec1ed-4edf-4c81-b02a-3a6849e2e5b0",
+          "suffix": "015",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5051f619-1ecb-4e39-8e0a-b68bd360cbba",
+          "card": "41bec1ed-4edf-4c81-b02a-3a6849e2e5b0",
+          "suffix": "015",
+          "rarity": "secret"
+        },
+        {
+          "id": "b9dbe6b5-e796-4960-a95a-53fd3e123d2c",
+          "card": "a67d3cd1-91a9-4bab-9243-9d686e885466",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "229c8b44-4efb-4378-b21e-06716950bc0c",
+          "card": "a67d3cd1-91a9-4bab-9243-9d686e885466",
+          "suffix": "016",
+          "rarity": "secret"
+        },
+        {
+          "id": "236af80d-3662-4ef4-b46f-83654c004eca",
+          "card": "50cc9d06-21fa-4eef-b911-e80632e1a3b6",
+          "suffix": "017",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4b3012a4-350d-4766-86ec-fc8881e465d0",
+          "card": "50cc9d06-21fa-4eef-b911-e80632e1a3b6",
+          "suffix": "017",
+          "rarity": "secret"
+        },
+        {
+          "id": "fd62e88a-8cff-48a2-93ad-225133b313a4",
+          "card": "d488df08-f059-450c-b66c-2ce8049857bc",
+          "suffix": "018",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5c6d081d-4b56-4d65-8869-fa4c62f4c975",
+          "card": "d488df08-f059-450c-b66c-2ce8049857bc",
+          "suffix": "018",
+          "rarity": "secret"
+        },
+        {
+          "id": "4ec640dd-eeb8-455b-aea6-5a047ca1ad41",
+          "card": "09354e40-0737-4b35-82fb-01719a99685e",
+          "suffix": "019",
+          "rarity": "ultra"
+        },
+        {
+          "id": "140290fc-5410-445f-a54a-d9d3bb3f2fcf",
+          "card": "09354e40-0737-4b35-82fb-01719a99685e",
+          "suffix": "019",
+          "rarity": "secret"
+        },
+        {
+          "id": "ca051e6b-b26b-4526-a2ae-cb89801a0098",
+          "card": "7418439c-a324-44dc-b9f7-492349f5df3c",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "79189e1a-bace-498e-99c6-51e7b8a7e730",
+          "card": "7418439c-a324-44dc-b9f7-492349f5df3c",
+          "suffix": "020",
+          "rarity": "secret"
+        },
+        {
+          "id": "a6f55f76-421e-4cee-b5c1-2d2288c48e67",
+          "card": "788caa0c-44d4-4023-b845-a9d24b154a95",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "35045ab7-488c-4fdb-9eb2-46002012dc65",
+          "card": "788caa0c-44d4-4023-b845-a9d24b154a95",
+          "suffix": "021",
+          "rarity": "secret",
+          "qty": 2
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "1st"
+      ],
+      "image": "https://img.yugipedia.com/2/2c/26LP-BoosterEN.png",
+      "cards": [
+        {
+          "id": "fabf6235-e868-4cd7-82a7-86947cd4852f",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "e4b9b757-37ea-4e1e-8955-a60f4bd4d51c",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "starlight"
+        },
+        {
+          "id": "df4116d6-cdd1-4b9f-b284-4ce7a1167ed0",
+          "card": "d9f796c5-c24e-4909-9fcb-7e8afc50004a",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0b421cfc-f464-46c7-8f13-6dba1972519e",
+          "card": "d9f796c5-c24e-4909-9fcb-7e8afc50004a",
+          "suffix": "002",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "f0cdf013-aa5c-431b-a970-4839eefdf509",
+          "card": "96525a21-8fa4-412b-83f9-b44aef5d539e",
+          "suffix": "003",
+          "rarity": "ultra"
+        },
+        {
+          "id": "a1984189-da45-4365-bf6e-9c873b039342",
+          "card": "96525a21-8fa4-412b-83f9-b44aef5d539e",
+          "suffix": "003",
+          "rarity": "secret"
+        },
+        {
+          "id": "04757697-8816-4736-9a06-113c7a022ef6",
+          "card": "c0b749db-9f3a-45a2-a505-068ea4a43094",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c9746a06-c391-43d8-9281-c80bf7f6ff30",
+          "card": "c0b749db-9f3a-45a2-a505-068ea4a43094",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "02e2e112-c28f-417b-9a06-7b941cc990e4",
+          "card": "908f8cc8-8366-4f3b-a78c-de090a8429a7",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "eef0a8f9-02ba-47b1-8e83-bb12ef78b40c",
+          "card": "908f8cc8-8366-4f3b-a78c-de090a8429a7",
+          "suffix": "005",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "11b5c01e-1529-478d-8485-b3bb821f45da",
+          "card": "cb53f614-5052-4fc9-8db2-47d9c9eed1c4",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "75754da0-cf4c-4084-9e49-27253bad0cb7",
+          "card": "cb53f614-5052-4fc9-8db2-47d9c9eed1c4",
+          "suffix": "006",
+          "rarity": "secret"
+        },
+        {
+          "id": "bf24e3df-0233-4ba1-9bb1-03b5cdeff75e",
+          "card": "49323db1-7ea7-4a17-8ea7-8245be603a4d",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8c82be86-577d-4324-9bfb-407fa534b5e5",
+          "card": "49323db1-7ea7-4a17-8ea7-8245be603a4d",
+          "suffix": "007",
+          "rarity": "secret"
+        },
+        {
+          "id": "72f33318-502c-4953-af94-da5cb567ae00",
+          "card": "7a4adfa7-dd1a-4d49-8f8d-5b42dab005e8",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "090457c9-9a6c-437b-acbb-42b451b01d12",
+          "card": "7a4adfa7-dd1a-4d49-8f8d-5b42dab005e8",
+          "suffix": "008",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "aae6cc9b-fbbb-4d5a-8333-37af1fb0dc1a",
+          "card": "7dcc8f84-78cf-487f-b266-632dc5416ee6",
+          "suffix": "009",
+          "rarity": "ultra"
+        },
+        {
+          "id": "29785071-5826-4be8-9377-8b006dc51985",
+          "card": "7dcc8f84-78cf-487f-b266-632dc5416ee6",
+          "suffix": "009",
+          "rarity": "secret"
+        },
+        {
+          "id": "613db427-8051-4e2b-bd67-dc6195caa139",
+          "card": "bacb727c-f82f-4c9e-8f33-6b283750c799",
+          "suffix": "010",
+          "rarity": "ultra"
+        },
+        {
+          "id": "203a346b-8c68-4230-bec9-1791a99df3b0",
+          "card": "bacb727c-f82f-4c9e-8f33-6b283750c799",
+          "suffix": "010",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "dc3dcf4d-feda-4862-87d1-06b435486344",
+          "card": "d916f281-175e-4190-9d32-e5a2402d86b1",
+          "suffix": "011",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5d254c76-a112-4c3f-8950-4e948b0f177f",
+          "card": "d916f281-175e-4190-9d32-e5a2402d86b1",
+          "suffix": "011",
+          "rarity": "secret"
+        },
+        {
+          "id": "deb13478-5865-441c-b6bb-f14a31b964fd",
+          "card": "43bb8698-1f83-40f9-a275-141372771710",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9596c3ba-e9e8-44a4-bd5b-889bbed04daf",
+          "card": "43bb8698-1f83-40f9-a275-141372771710",
+          "suffix": "012",
+          "rarity": "secret"
+        },
+        {
+          "id": "20189644-4c30-4696-8c6d-13780bbe9362",
+          "card": "3008f28b-9664-4cf0-a701-abf4e08e08ef",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d32ba1ba-0f29-4a1e-baa7-79f3eaa49197",
+          "card": "3008f28b-9664-4cf0-a701-abf4e08e08ef",
+          "suffix": "013",
+          "rarity": "secret"
+        },
+        {
+          "id": "0c9f9fd7-732a-4b59-b4ee-ba0766c5163a",
+          "card": "61537ed5-c27d-40a5-846f-b1f8a354ab00",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "dc0764e5-e0cd-4c41-9fbb-11ca962910c2",
+          "card": "61537ed5-c27d-40a5-846f-b1f8a354ab00",
+          "suffix": "014",
+          "rarity": "secret"
+        },
+        {
+          "id": "e3ae0f78-cdbd-4326-b137-4c0087b43f1c",
+          "card": "41bec1ed-4edf-4c81-b02a-3a6849e2e5b0",
+          "suffix": "015",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5051f619-1ecb-4e39-8e0a-b68bd360cbba",
+          "card": "41bec1ed-4edf-4c81-b02a-3a6849e2e5b0",
+          "suffix": "015",
+          "rarity": "secret"
+        },
+        {
+          "id": "b9dbe6b5-e796-4960-a95a-53fd3e123d2c",
+          "card": "a67d3cd1-91a9-4bab-9243-9d686e885466",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "229c8b44-4efb-4378-b21e-06716950bc0c",
+          "card": "a67d3cd1-91a9-4bab-9243-9d686e885466",
+          "suffix": "016",
+          "rarity": "secret"
+        },
+        {
+          "id": "236af80d-3662-4ef4-b46f-83654c004eca",
+          "card": "50cc9d06-21fa-4eef-b911-e80632e1a3b6",
+          "suffix": "017",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4b3012a4-350d-4766-86ec-fc8881e465d0",
+          "card": "50cc9d06-21fa-4eef-b911-e80632e1a3b6",
+          "suffix": "017",
+          "rarity": "secret"
+        },
+        {
+          "id": "fd62e88a-8cff-48a2-93ad-225133b313a4",
+          "card": "d488df08-f059-450c-b66c-2ce8049857bc",
+          "suffix": "018",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5c6d081d-4b56-4d65-8869-fa4c62f4c975",
+          "card": "d488df08-f059-450c-b66c-2ce8049857bc",
+          "suffix": "018",
+          "rarity": "secret"
+        },
+        {
+          "id": "4ec640dd-eeb8-455b-aea6-5a047ca1ad41",
+          "card": "09354e40-0737-4b35-82fb-01719a99685e",
+          "suffix": "019",
+          "rarity": "ultra"
+        },
+        {
+          "id": "140290fc-5410-445f-a54a-d9d3bb3f2fcf",
+          "card": "09354e40-0737-4b35-82fb-01719a99685e",
+          "suffix": "019",
+          "rarity": "secret"
+        },
+        {
+          "id": "ca051e6b-b26b-4526-a2ae-cb89801a0098",
+          "card": "7418439c-a324-44dc-b9f7-492349f5df3c",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "79189e1a-bace-498e-99c6-51e7b8a7e730",
+          "card": "7418439c-a324-44dc-b9f7-492349f5df3c",
+          "suffix": "020",
+          "rarity": "secret"
+        },
+        {
+          "id": "a6f55f76-421e-4cee-b5c1-2d2288c48e67",
+          "card": "788caa0c-44d4-4023-b845-a9d24b154a95",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "35045ab7-488c-4fdb-9eb2-46002012dc65",
+          "card": "788caa0c-44d4-4023-b845-a9d24b154a95",
+          "suffix": "021",
+          "rarity": "secret",
+          "qty": 2
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/b/bb/26LP-BoosterJP.png",
+      "cards": [
+        {
+          "id": "fabf6235-e868-4cd7-82a7-86947cd4852f",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "affabccb-19f5-4f13-9679-c82af3ef0cd3",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "001",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "df4116d6-cdd1-4b9f-b284-4ce7a1167ed0",
+          "card": "d9f796c5-c24e-4909-9fcb-7e8afc50004a",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "0b421cfc-f464-46c7-8f13-6dba1972519e",
+          "card": "d9f796c5-c24e-4909-9fcb-7e8afc50004a",
+          "suffix": "002",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "f0cdf013-aa5c-431b-a970-4839eefdf509",
+          "card": "96525a21-8fa4-412b-83f9-b44aef5d539e",
+          "suffix": "003",
+          "rarity": "ultra"
+        },
+        {
+          "id": "a1984189-da45-4365-bf6e-9c873b039342",
+          "card": "96525a21-8fa4-412b-83f9-b44aef5d539e",
+          "suffix": "003",
+          "rarity": "secret"
+        },
+        {
+          "id": "04757697-8816-4736-9a06-113c7a022ef6",
+          "card": "c0b749db-9f3a-45a2-a505-068ea4a43094",
+          "suffix": "004",
+          "rarity": "ultra"
+        },
+        {
+          "id": "c9746a06-c391-43d8-9281-c80bf7f6ff30",
+          "card": "c0b749db-9f3a-45a2-a505-068ea4a43094",
+          "suffix": "004",
+          "rarity": "secret"
+        },
+        {
+          "id": "02e2e112-c28f-417b-9a06-7b941cc990e4",
+          "card": "908f8cc8-8366-4f3b-a78c-de090a8429a7",
+          "suffix": "005",
+          "rarity": "ultra"
+        },
+        {
+          "id": "eef0a8f9-02ba-47b1-8e83-bb12ef78b40c",
+          "card": "908f8cc8-8366-4f3b-a78c-de090a8429a7",
+          "suffix": "005",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "11b5c01e-1529-478d-8485-b3bb821f45da",
+          "card": "cb53f614-5052-4fc9-8db2-47d9c9eed1c4",
+          "suffix": "006",
+          "rarity": "ultra"
+        },
+        {
+          "id": "75754da0-cf4c-4084-9e49-27253bad0cb7",
+          "card": "cb53f614-5052-4fc9-8db2-47d9c9eed1c4",
+          "suffix": "006",
+          "rarity": "secret"
+        },
+        {
+          "id": "bf24e3df-0233-4ba1-9bb1-03b5cdeff75e",
+          "card": "49323db1-7ea7-4a17-8ea7-8245be603a4d",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8c82be86-577d-4324-9bfb-407fa534b5e5",
+          "card": "49323db1-7ea7-4a17-8ea7-8245be603a4d",
+          "suffix": "007",
+          "rarity": "secret"
+        },
+        {
+          "id": "72f33318-502c-4953-af94-da5cb567ae00",
+          "card": "7a4adfa7-dd1a-4d49-8f8d-5b42dab005e8",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "090457c9-9a6c-437b-acbb-42b451b01d12",
+          "card": "7a4adfa7-dd1a-4d49-8f8d-5b42dab005e8",
+          "suffix": "008",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "aae6cc9b-fbbb-4d5a-8333-37af1fb0dc1a",
+          "card": "7dcc8f84-78cf-487f-b266-632dc5416ee6",
+          "suffix": "009",
+          "rarity": "ultra"
+        },
+        {
+          "id": "29785071-5826-4be8-9377-8b006dc51985",
+          "card": "7dcc8f84-78cf-487f-b266-632dc5416ee6",
+          "suffix": "009",
+          "rarity": "secret"
+        },
+        {
+          "id": "613db427-8051-4e2b-bd67-dc6195caa139",
+          "card": "bacb727c-f82f-4c9e-8f33-6b283750c799",
+          "suffix": "010",
+          "rarity": "ultra"
+        },
+        {
+          "id": "203a346b-8c68-4230-bec9-1791a99df3b0",
+          "card": "bacb727c-f82f-4c9e-8f33-6b283750c799",
+          "suffix": "010",
+          "rarity": "secret",
+          "qty": 2
+        },
+        {
+          "id": "dc3dcf4d-feda-4862-87d1-06b435486344",
+          "card": "d916f281-175e-4190-9d32-e5a2402d86b1",
+          "suffix": "011",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5d254c76-a112-4c3f-8950-4e948b0f177f",
+          "card": "d916f281-175e-4190-9d32-e5a2402d86b1",
+          "suffix": "011",
+          "rarity": "secret"
+        },
+        {
+          "id": "deb13478-5865-441c-b6bb-f14a31b964fd",
+          "card": "43bb8698-1f83-40f9-a275-141372771710",
+          "suffix": "012",
+          "rarity": "ultra"
+        },
+        {
+          "id": "9596c3ba-e9e8-44a4-bd5b-889bbed04daf",
+          "card": "43bb8698-1f83-40f9-a275-141372771710",
+          "suffix": "012",
+          "rarity": "secret"
+        },
+        {
+          "id": "20189644-4c30-4696-8c6d-13780bbe9362",
+          "card": "3008f28b-9664-4cf0-a701-abf4e08e08ef",
+          "suffix": "013",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d32ba1ba-0f29-4a1e-baa7-79f3eaa49197",
+          "card": "3008f28b-9664-4cf0-a701-abf4e08e08ef",
+          "suffix": "013",
+          "rarity": "secret"
+        },
+        {
+          "id": "0c9f9fd7-732a-4b59-b4ee-ba0766c5163a",
+          "card": "61537ed5-c27d-40a5-846f-b1f8a354ab00",
+          "suffix": "014",
+          "rarity": "ultra"
+        },
+        {
+          "id": "dc0764e5-e0cd-4c41-9fbb-11ca962910c2",
+          "card": "61537ed5-c27d-40a5-846f-b1f8a354ab00",
+          "suffix": "014",
+          "rarity": "secret"
+        },
+        {
+          "id": "e3ae0f78-cdbd-4326-b137-4c0087b43f1c",
+          "card": "41bec1ed-4edf-4c81-b02a-3a6849e2e5b0",
+          "suffix": "015",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5051f619-1ecb-4e39-8e0a-b68bd360cbba",
+          "card": "41bec1ed-4edf-4c81-b02a-3a6849e2e5b0",
+          "suffix": "015",
+          "rarity": "secret"
+        },
+        {
+          "id": "b9dbe6b5-e796-4960-a95a-53fd3e123d2c",
+          "card": "a67d3cd1-91a9-4bab-9243-9d686e885466",
+          "suffix": "016",
+          "rarity": "ultra"
+        },
+        {
+          "id": "229c8b44-4efb-4378-b21e-06716950bc0c",
+          "card": "a67d3cd1-91a9-4bab-9243-9d686e885466",
+          "suffix": "016",
+          "rarity": "secret"
+        },
+        {
+          "id": "236af80d-3662-4ef4-b46f-83654c004eca",
+          "card": "50cc9d06-21fa-4eef-b911-e80632e1a3b6",
+          "suffix": "017",
+          "rarity": "ultra"
+        },
+        {
+          "id": "4b3012a4-350d-4766-86ec-fc8881e465d0",
+          "card": "50cc9d06-21fa-4eef-b911-e80632e1a3b6",
+          "suffix": "017",
+          "rarity": "secret"
+        },
+        {
+          "id": "fd62e88a-8cff-48a2-93ad-225133b313a4",
+          "card": "d488df08-f059-450c-b66c-2ce8049857bc",
+          "suffix": "018",
+          "rarity": "ultra"
+        },
+        {
+          "id": "5c6d081d-4b56-4d65-8869-fa4c62f4c975",
+          "card": "d488df08-f059-450c-b66c-2ce8049857bc",
+          "suffix": "018",
+          "rarity": "secret"
+        },
+        {
+          "id": "4ec640dd-eeb8-455b-aea6-5a047ca1ad41",
+          "card": "09354e40-0737-4b35-82fb-01719a99685e",
+          "suffix": "019",
+          "rarity": "ultra"
+        },
+        {
+          "id": "140290fc-5410-445f-a54a-d9d3bb3f2fcf",
+          "card": "09354e40-0737-4b35-82fb-01719a99685e",
+          "suffix": "019",
+          "rarity": "secret"
+        },
+        {
+          "id": "ca051e6b-b26b-4526-a2ae-cb89801a0098",
+          "card": "7418439c-a324-44dc-b9f7-492349f5df3c",
+          "suffix": "020",
+          "rarity": "ultra"
+        },
+        {
+          "id": "79189e1a-bace-498e-99c6-51e7b8a7e730",
+          "card": "7418439c-a324-44dc-b9f7-492349f5df3c",
+          "suffix": "020",
+          "rarity": "secret"
+        },
+        {
+          "id": "a6f55f76-421e-4cee-b5c1-2d2288c48e67",
+          "card": "788caa0c-44d4-4023-b845-a9d24b154a95",
+          "suffix": "021",
+          "rarity": "ultra"
+        },
+        {
+          "id": "35045ab7-488c-4fdb-9eb2-46002012dc65",
+          "card": "788caa0c-44d4-4023-b845-a9d24b154a95",
+          "suffix": "021",
+          "rarity": "secret",
+          "qty": 2
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Limited Pack World Championship 2026",
+      "id": 1189935
+    }
+  }
+}

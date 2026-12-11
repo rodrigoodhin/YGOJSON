@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "14920bd8-a81d-4b63-82a6-f1341c798d88",
+  "name": {
+    "en": "V Jump December 2026",
+    "ja": "\uff36\u30b8\u30e3\u30f3\u30d7 \uff12\uff10\uff12\uff16\u5e74 \uff11\uff12\u6708\u53f7 \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "VJMP-JP",
+      "date": "2026-10-21",
+      "image": "https://img.yugipedia.com/2/20/VJMP-2026-12-Cover.png",
+      "cardImages": {
+        "unlimited": {
+          "ffd22dc6-3311-4db2-89d3-e59f5962c9ac": "https://img.yugipedia.com/archive/1/18/20261107131343%21CounterSpellNegateAttack-VJMP-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "ffd22dc6-3311-4db2-89d3-e59f5962c9ac": {
+            "image": "https://img.yugipedia.com/archive/1/18/20261107131343%21CounterSpellNegateAttack-VJMP-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009628000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/2/20/VJMP-2026-12-Cover.png",
+      "cards": [
+        {
+          "id": "ffd22dc6-3311-4db2-89d3-e59f5962c9ac",
+          "card": "b87ff958-a565-4a8b-a324-88aca4245188",
+          "suffix": "298",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "V Jump December 2026 promotional card",
+      "id": 1227591
+    }
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "51f0ae97-a52e-4ae4-ba0e-d0a6ce8929eb",
+  "name": {
+    "en": "Token Pack Version 2.0"
+  },
+  "locales": {
+    "de": {
+      "language": "de",
+      "prefix": "TKN3-DE",
+      "date": "2008-09-23",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "it": {
+      "language": "it",
+      "prefix": "TKN3-IT",
+      "date": "2008-09-23",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "fr": {
+      "language": "fr",
+      "prefix": "TKN3-FR",
+      "date": "2008-09-23",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "sp": {
+      "language": "es",
+      "prefix": "TKN3-SP",
+      "date": "2008-09-23",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    },
+    "en": {
+      "language": "en",
+      "prefix": "TKN3-EN",
+      "date": "2008-09-23",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "de"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "fa2d619e-0913-460f-b7bb-573873c57603",
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "1f201cb1-3aad-4f81-9f1f-2de800e89b99",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "common"
+        },
+        {
+          "id": "a3eba73d-a5dc-4ce5-aa35-ed1b38472f31",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "20617ad9-5f5b-42e3-bd56-90b25da566a6",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "5914cf2a-150f-49dd-9c4c-579a242e116b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "15a62f6d-4406-4116-a252-9d797a6e89cf",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "a76b347c-81d5-4aec-823c-e02ddec35758",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "2053f547-282c-48e4-95c6-8e405fb7b84c",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "25a9fac9-d6ba-4e7c-8eb5-03172be86cc5",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "ae4671cd-1657-4cfa-873d-665c3b289dff",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "it"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "fa2d619e-0913-460f-b7bb-573873c57603",
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "1f201cb1-3aad-4f81-9f1f-2de800e89b99",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "common"
+        },
+        {
+          "id": "a3eba73d-a5dc-4ce5-aa35-ed1b38472f31",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "20617ad9-5f5b-42e3-bd56-90b25da566a6",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "5914cf2a-150f-49dd-9c4c-579a242e116b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "15a62f6d-4406-4116-a252-9d797a6e89cf",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "a76b347c-81d5-4aec-823c-e02ddec35758",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "2053f547-282c-48e4-95c6-8e405fb7b84c",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "25a9fac9-d6ba-4e7c-8eb5-03172be86cc5",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "ae4671cd-1657-4cfa-873d-665c3b289dff",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "fr"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "fa2d619e-0913-460f-b7bb-573873c57603",
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "1f201cb1-3aad-4f81-9f1f-2de800e89b99",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "common"
+        },
+        {
+          "id": "a3eba73d-a5dc-4ce5-aa35-ed1b38472f31",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "20617ad9-5f5b-42e3-bd56-90b25da566a6",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "5914cf2a-150f-49dd-9c4c-579a242e116b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "15a62f6d-4406-4116-a252-9d797a6e89cf",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "a76b347c-81d5-4aec-823c-e02ddec35758",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "2053f547-282c-48e4-95c6-8e405fb7b84c",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "25a9fac9-d6ba-4e7c-8eb5-03172be86cc5",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "ae4671cd-1657-4cfa-873d-665c3b289dff",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "sp"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "fa2d619e-0913-460f-b7bb-573873c57603",
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "1f201cb1-3aad-4f81-9f1f-2de800e89b99",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "common"
+        },
+        {
+          "id": "a3eba73d-a5dc-4ce5-aa35-ed1b38472f31",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "20617ad9-5f5b-42e3-bd56-90b25da566a6",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "5914cf2a-150f-49dd-9c4c-579a242e116b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "15a62f6d-4406-4116-a252-9d797a6e89cf",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "a76b347c-81d5-4aec-823c-e02ddec35758",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "2053f547-282c-48e4-95c6-8e405fb7b84c",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "25a9fac9-d6ba-4e7c-8eb5-03172be86cc5",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "ae4671cd-1657-4cfa-873d-665c3b289dff",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "fa2d619e-0913-460f-b7bb-573873c57603",
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "1f201cb1-3aad-4f81-9f1f-2de800e89b99",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "common"
+        },
+        {
+          "id": "a3eba73d-a5dc-4ce5-aa35-ed1b38472f31",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "20617ad9-5f5b-42e3-bd56-90b25da566a6",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "5914cf2a-150f-49dd-9c4c-579a242e116b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "15a62f6d-4406-4116-a252-9d797a6e89cf",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "a76b347c-81d5-4aec-823c-e02ddec35758",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "common"
+        },
+        {
+          "id": "2053f547-282c-48e4-95c6-8e405fb7b84c",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "25a9fac9-d6ba-4e7c-8eb5-03172be86cc5",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "ae4671cd-1657-4cfa-873d-665c3b289dff",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Token Pack Version 2.0",
+      "id": 444864
+    }
+  }
+}

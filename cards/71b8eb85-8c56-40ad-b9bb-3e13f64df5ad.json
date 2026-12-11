@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "71b8eb85-8c56-40ad-b9bb-3e13f64df5ad",
+  "text": {
+    "en": {
+      "name": "Pi\u00f1a Circle",
+      "effect": "Target 1 monster on the field; Special Summon 1 \"Happi\u00f1a Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to its controller's field in Defense Position. During your Main Phase: You can banish this card from your GY; Fusion Summon 1 Illusion Fusion Monster from your Extra Deck, using monsters you control, including a Token, and/or Tokens your opponent controls. You can only use each effect of \"Pi\u00f1a Circle\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d4\u30a3\u30cb\u30e3\u30fb\u30b5\u30fc\u30af\u30eb"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "quickplay",
+  "passwords": [],
+  "images": [
+    {
+      "id": "f9fdeb23-772f-47e8-9fb7-117984be6286",
+      "card": "https://img.yugipedia.com/d/d0/Pi%C3%B1aCircle-PASO-JP-OP.png"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Pi\u00f1a Circle",
+        "id": 1248683
+      }
+    ]
+  },
+  "series": []
+}
