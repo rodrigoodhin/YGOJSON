@@ -1,0 +1,357 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "13111b14-df57-4c51-9b17-0fb3aa86f6a3",
+  "date": "2026-08-05",
+  "name": {
+    "en": "Desire for Change"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/e/ec/Desire_for_Change-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "e6f64483-9474-4389-9797-25af8a1265fe",
+          "card": "8197b261-cb86-4858-854e-19c1e2f2ee98"
+        },
+        {
+          "id": "c7b46f2c-1d97-45ce-920e-d6b12c2d35e5",
+          "card": "edacb53e-1984-4fe4-b3d7-55871cd84948"
+        },
+        {
+          "id": "6f09840a-f4df-42e8-91d5-3a03c808b632",
+          "card": "45e9a5c3-9cae-4a6e-b574-cbca5322eace"
+        },
+        {
+          "id": "d02efe5f-d505-4457-8216-ee31246fe15b",
+          "card": "5ec103ac-89a3-4aba-81cc-64db5f42dc31"
+        },
+        {
+          "id": "96d8a822-d047-4e64-a3fd-afa89ff1d092",
+          "card": "2c2bd26b-afbe-4140-8aa9-58db3b6dfc80"
+        },
+        {
+          "id": "aa3d16f5-bd26-48a7-bce8-9b6c2936425c",
+          "card": "95d4e485-4b25-4847-966b-ee060089479b"
+        },
+        {
+          "id": "336e1872-037d-4558-8b2f-739e92661221",
+          "card": "e9065f20-ae29-4c53-9a09-d709bfbfc613"
+        },
+        {
+          "id": "c935069d-9672-4b0d-90fe-cc4401dcf179",
+          "card": "a87f32c0-4d47-4ac6-a6c5-6b93fb8fe181"
+        },
+        {
+          "id": "1ffbb135-fd93-40a5-a1e9-2e177f777faf",
+          "card": "5ddb1877-0afc-4e47-a1ac-e9831d4c1594"
+        },
+        {
+          "id": "fff29225-bded-4198-9348-9acafa8352c8",
+          "card": "6b00185c-22e2-4689-9c59-fb34930ba197"
+        },
+        {
+          "id": "7810e383-db27-4093-939a-bd38d9394f66",
+          "card": "470ae01c-ad71-46eb-87fe-80297f97c311"
+        },
+        {
+          "id": "85d22776-153f-4196-9297-0f15db37258d",
+          "card": "56234d72-46b5-4e78-8287-88d596b7913a"
+        },
+        {
+          "id": "4f382725-7c40-42e3-8afe-82bbfc5622ec",
+          "card": "0feed30f-0932-49d1-819d-5853db711ad7"
+        },
+        {
+          "id": "dd6b67fb-77da-4491-8ee0-bbfd1c76b281",
+          "card": "10832fe2-2d0f-4833-b3a0-4ec6473a9785"
+        },
+        {
+          "id": "d06d02ca-8707-49a5-b97e-2b787daf5674",
+          "card": "e4f584d4-8498-4a06-bba7-8c35e47cc515"
+        },
+        {
+          "id": "287b175f-4ec9-4e3a-a672-d8d943ffa435",
+          "card": "b91c6168-f584-4c1e-bd30-7854638d9d4d"
+        },
+        {
+          "id": "bf68ba10-85fd-4b76-99a8-b2966ce31256",
+          "card": "e4e7e383-3970-43ae-aceb-ded2590b5201"
+        },
+        {
+          "id": "213e30ef-779e-4099-8ad6-5f8e94a3ce0d",
+          "card": "b174e27a-073e-4abb-83e8-a063071555a3"
+        },
+        {
+          "id": "235c39b7-0dcb-4730-aef6-5517cddae5da",
+          "card": "d7fd1def-de10-4e8c-bf06-16a3d106bf5c"
+        },
+        {
+          "id": "5f995dfd-ee24-4d54-b50b-6d91cf19648e",
+          "card": "d6f62571-0fa9-450a-99be-1e31ab71e2c5"
+        },
+        {
+          "id": "979d4700-218c-4386-bd77-2f64da7250b4",
+          "card": "40c46bf7-ffb6-4f2f-96bc-6191e95e04ab"
+        },
+        {
+          "id": "b46badf5-2fbd-454c-a1de-05b9e9efd2c9",
+          "card": "dbed7037-edb4-47ac-b812-8070263f4453"
+        },
+        {
+          "id": "3f107e55-4928-4853-b928-1b02dcfc8079",
+          "card": "199e74ad-101b-4989-a747-5e4c6d3616aa"
+        },
+        {
+          "id": "52ec4c68-c743-4ff3-904f-43c7c674d5b3",
+          "card": "9d671e18-8266-4beb-8952-683573536bdf"
+        },
+        {
+          "id": "8321c91e-f86a-4a32-b37e-0c8d96e1d429",
+          "card": "15ddd64d-b060-4a13-a277-3fd7ec1fe060"
+        },
+        {
+          "id": "0e229334-8051-4d98-8647-477a43b402bd",
+          "card": "3ab8d676-57cd-4242-9aae-8cb6f1b39316"
+        },
+        {
+          "id": "ec719220-2038-49a0-9c85-09f9e4522ad3",
+          "card": "70dd593f-0cc8-4375-9014-a10899e6adf3"
+        },
+        {
+          "id": "e5350a85-9df0-4327-a732-2078fe1bc536",
+          "card": "8db48a8d-77ee-4bfa-83e1-91cdca534a79"
+        },
+        {
+          "id": "98ad2c79-2f4b-4bd6-9a0d-441b4c6d3bbc",
+          "card": "5688b698-5143-4a9c-ad06-4eb219a7144f"
+        },
+        {
+          "id": "31732b2c-4847-4433-b564-15e0fa71ae3c",
+          "card": "c8e684d3-1f61-4968-bd14-5b81c5923fee"
+        },
+        {
+          "id": "8764dbe0-4d96-470c-999c-c99c3235a7d1",
+          "card": "c7eb8ff2-c7ca-41b0-ab13-9e59ed4c3dae"
+        },
+        {
+          "id": "9ce93eaa-d3d3-4fd4-b3ff-d75bd3dd70fc",
+          "card": "d01735fe-feff-4155-a7a6-ab7355e13760"
+        },
+        {
+          "id": "3cb72ffd-ad8a-4e0e-b915-754f5d95db0e",
+          "card": "90a5898d-193f-46a1-98c8-1636b452800b"
+        },
+        {
+          "id": "ac91c953-0afc-4d4b-8829-390db72a7ec0",
+          "card": "a388e10b-5db2-47c0-ab28-60bf09d5d9ad"
+        },
+        {
+          "id": "18d2df01-14ff-4fde-bffa-7dcedd6d7222",
+          "card": "97a97970-f491-4b5f-8ea9-9652f669b8ad"
+        },
+        {
+          "id": "a6cc9e2b-e1e9-46d4-9c6e-28808a04ca91",
+          "card": "1fa9cf6b-8202-41b3-8ce0-5a0ef5455846"
+        },
+        {
+          "id": "11246f03-1d61-485e-beba-f9e294dc6990",
+          "card": "3903fe8b-92ca-40a8-b6a1-07fd01379c92"
+        },
+        {
+          "id": "6538944e-16a8-4eed-9922-e3a1786444c3",
+          "card": "76c9ce8f-3e95-416d-b6fd-32b98b2470e5"
+        },
+        {
+          "id": "5cb51744-5884-4cb4-b9d8-7c99fe2eab64",
+          "card": "d89d46af-3445-4083-aa8f-7893fcbe7bcc"
+        },
+        {
+          "id": "ed1c09c2-bdc0-4739-9f4d-3dd82419fb25",
+          "card": "de832b04-0f70-4648-81a5-4d383d280550"
+        },
+        {
+          "id": "831dc2aa-fa28-44fb-a5a5-837ca98df6ab",
+          "card": "b882a1e5-5060-41fc-98ec-e2260a240f84"
+        },
+        {
+          "id": "81f3f8cb-08c8-4d00-a45b-b97bcadfee5b",
+          "card": "fe40bd74-fe2a-484e-ac59-f0f40da1e00f"
+        },
+        {
+          "id": "8d547a32-06c3-4bed-8a9c-71dd11fa3a73",
+          "card": "906aeda2-263a-49c3-aa69-0770faf1d7f4"
+        },
+        {
+          "id": "39f2f6d7-4505-4b02-a628-52edf9fdc0b4",
+          "card": "2edad827-2134-46b2-a09b-03de6474e6d2"
+        },
+        {
+          "id": "66c4d8c4-c508-4e6f-b555-8c8c04c8375e",
+          "card": "635f135b-41e7-4891-b5cb-923faaa171a2"
+        },
+        {
+          "id": "0c030e15-9a15-4352-a689-28d81ce5c3a0",
+          "card": "4bbb31c3-b91a-47de-bc5c-5ab4000c2f7f"
+        },
+        {
+          "id": "e099d176-350f-4e0e-8ea8-3804cc456f4f",
+          "card": "8a50bbb1-347d-4fb2-90b3-e762f09f03d9"
+        },
+        {
+          "id": "6fbadda1-b781-43ed-b01c-4e0f2240ceeb",
+          "card": "2e2a225a-11ac-4b38-9fdf-8f7d033a0938"
+        },
+        {
+          "id": "a7cffdfb-6c7c-470e-a1fa-d76c668347a9",
+          "card": "6ef0e8aa-717b-4747-a61b-ae41e80f4d26"
+        },
+        {
+          "id": "8dbdf571-c8b2-4da1-99ca-a9aff01ad415",
+          "card": "e2caf863-a5ed-4777-96a8-d72d2276ce88"
+        },
+        {
+          "id": "3cb41b98-eec1-4798-912d-159b0177d255",
+          "card": "edbf7886-fa2f-45a1-951e-87d93790b436"
+        },
+        {
+          "id": "bea272f3-a6cd-4a9a-8e1f-8e7d769cc99e",
+          "card": "b68a6d8b-5523-4d12-922a-162da73e3205"
+        },
+        {
+          "id": "34377190-525b-431e-be33-f766e988843a",
+          "card": "9e434ce8-cb38-45be-88d5-ea43227df25f"
+        },
+        {
+          "id": "69ae34b6-4568-4933-aff3-4cbac60a8efa",
+          "card": "ab42444c-fbff-4b70-93ac-dbdb74962822"
+        },
+        {
+          "id": "5cc809fb-f7a4-4552-99ad-7e86f6cdf4c2",
+          "card": "941dc7cb-3be2-477a-9b9b-03abd25413d1"
+        },
+        {
+          "id": "00c8720e-b476-412f-80ff-9bcf2db517a7",
+          "card": "eb4e009e-1a85-4b6c-b982-bb169071f4ab"
+        },
+        {
+          "id": "bc966595-55d2-4895-beef-ab8375deac56",
+          "card": "aa4a6680-5fcd-4a47-a114-5fadedf204f9"
+        },
+        {
+          "id": "2a3a0f86-60ab-4f46-91cd-2bf4dfe9bf26",
+          "card": "3fb332ce-524f-42b3-b566-a734ffae78b7"
+        },
+        {
+          "id": "d8283f01-0fbb-4ae3-9e47-5ae39a858d79",
+          "card": "08a3e17d-2244-4a28-b2cf-93b12e97fd6b"
+        },
+        {
+          "id": "cccd1f52-a5b1-4022-b9a8-48d1f6877376",
+          "card": "2083c890-3865-4ed8-bcc8-3d328685d792"
+        },
+        {
+          "id": "aeecd045-1426-48b3-9959-cb6ddb1c6e0d",
+          "card": "7c339e85-b141-4426-b23e-193973c44d7d"
+        },
+        {
+          "id": "f2f4da91-c233-4765-8632-2b3b9a72efc7",
+          "card": "ee6416b2-9fea-46cf-baad-e42d396852cc"
+        },
+        {
+          "id": "a54a6d17-6052-45c8-b6a1-10d953adac89",
+          "card": "d43df590-8aca-4dab-9311-963730b2dade"
+        },
+        {
+          "id": "372d4b2e-184b-43c3-a390-cd0e4f3e7759",
+          "card": "dcf79280-fc71-4e09-b36d-41f9071e2043"
+        },
+        {
+          "id": "9622e554-1341-4149-bf6d-abff75877076",
+          "card": "a846ceae-5e26-4dcb-b7d4-d9ec5853edcf"
+        },
+        {
+          "id": "430d8ade-a020-4fa0-b5a3-4827fd5baf03",
+          "card": "a2aa5664-dae4-462c-a155-a0741ccf9364"
+        },
+        {
+          "id": "60dba516-a9de-4b86-8866-a331d8477f96",
+          "card": "1aeef3b2-1b52-4725-8e27-cda43814338c"
+        },
+        {
+          "id": "0dd6cdf7-868e-411f-97fc-d0d0acc614d7",
+          "card": "2c287bfb-652c-4b85-acb6-e746d4af6661"
+        },
+        {
+          "id": "e31a883b-c30e-4bbe-972e-f5adb9fb30f1",
+          "card": "a3ed1736-5cf6-437c-9182-3f450cdcc892"
+        },
+        {
+          "id": "456fce9c-3675-4d06-98c9-9b943224c4b1",
+          "card": "b131ce19-b8da-4157-bb65-29413240191f"
+        },
+        {
+          "id": "35b92694-0e53-43c6-a57b-26c6f3020222",
+          "card": "20007451-a265-47cd-81a0-e23b7006d2f7"
+        },
+        {
+          "id": "c75af550-e940-4c42-9177-c16ba21fe94f",
+          "card": "2baae5a0-5a84-41df-af2e-156d5f74f467"
+        },
+        {
+          "id": "1ca4fb0d-5b2e-4bb5-aa35-fbe22782bd9e",
+          "card": "f9f2d066-e3a1-409e-b4bb-793feff2160d"
+        },
+        {
+          "id": "40c1dd43-7faf-4f5b-9bf6-0a7bd97dd910",
+          "card": "a7dfbe6f-9d83-4584-b447-b79dbff799d2"
+        },
+        {
+          "id": "8472c613-1cf2-43aa-80e7-178059269a41",
+          "card": "7c9c4c15-a37b-4c71-a38f-9396ae88b7bb"
+        },
+        {
+          "id": "3dd852fa-0d66-4b85-a121-3be25677a7cb",
+          "card": "ab85409e-8842-4c49-87ff-c553a9774b3d"
+        },
+        {
+          "id": "0429d92f-4535-4869-b0b0-69e4c6f40f71",
+          "card": "52af9b58-4126-4bbb-9faa-5777413fac36"
+        },
+        {
+          "id": "b94570c9-dab9-429a-885e-bd6a1baab90b",
+          "card": "f2ad46c8-9271-486d-b704-0c5ddcc877f9"
+        },
+        {
+          "id": "da7c974d-8b5f-4560-b804-ed7f902eb28d",
+          "card": "4d3fa079-649a-41bf-a215-186ba8efd1d7"
+        },
+        {
+          "id": "7caec679-b6c2-48c4-9063-1ca1ebb75b64",
+          "card": "49362b9c-77d0-4138-9c52-4efe1c061677"
+        },
+        {
+          "id": "397b6561-ab25-4de3-93d0-b14bb1f451ff",
+          "card": "2f676da0-3cca-48ef-ab36-47566ec232bc"
+        },
+        {
+          "id": "f4832276-ba85-46c5-88fb-e490a59d3cfe",
+          "card": "6e88bdfd-f652-43cc-8fe2-1ca06fc1dae2"
+        },
+        {
+          "id": "5f28a47c-d98d-49fc-8e89-007402582752",
+          "card": "8bbe99c9-f68e-4492-b271-6c551db1f125"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Desire for Change",
+      "id": 1209606
+    }
+  }
+}

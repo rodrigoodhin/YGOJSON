@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "6cebe863-d9ab-41c8-8487-6e8161ef727b",
+  "name": {
+    "en": "Duelist Card Protector: Melffy Rabbys",
+    "zh-CN": "\u51b3\u6597\u8005\u5361\u5957 \u6885\u5c14\u83f2\u30fb\u62c9\u6bd4\u597d\u670b\u53cb"
+  },
+  "locales": {
+    "sc": {
+      "language": "zh-CN",
+      "prefix": "26YC-SCS",
+      "date": "2026-11-28",
+      "image": "https://img.yugipedia.com/f/f3/DuelistCardProtectorMelffyRabbys-PromoSC.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "sc"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/f/f3/DuelistCardProtectorMelffyRabbys-PromoSC.png",
+      "cards": [
+        {
+          "id": "5c318426-90a9-4111-907b-810d896486d2",
+          "card": "0c853076-c47d-4e89-88f4-bdac09771532",
+          "suffix": "01",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Duelist Card Protector: Melffy Rabbys",
+      "id": 1236585
+    }
+  }
+}

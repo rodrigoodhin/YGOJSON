@@ -1,0 +1,53 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "05a29284-7d1f-4f9e-b9c9-9211df85b380",
+  "text": {
+    "en": {
+      "name": "The Three Skyblaster Musketeers of Summoning God",
+      "effect": "Can be treated as 1 or 3 Tributes for the Tribute Summon of \"Slifer the Sky Dragon\". You can only use each of the following effects of \"The Three Skyblaster Musketeers of Summoning God\" once per turn. You can discard this card; add 1 \"Slifer the Sky Dragon\" or 1 Spell/Trap that mentions it from your Deck to your hand. If this card is in your GY: You can reveal 1 \"Slifer the Sky Dragon\" in your hand; Special Summon this card, but banish it when it leaves the field.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u795e\u3092\u547c\u3076\u4e09\u9283\u58eb"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "warrior",
+  "classifications": [
+    "effect"
+  ],
+  "level": 5,
+  "atk": 1900,
+  "def": 1000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "d9165ddb-1961-4a77-bfc4-00a8099e9663",
+      "card": "https://img.yugipedia.com/e/e9/TheThreeSkyblasterMusketeersofSummoningGod-VJMP-JP-OP.png"
+    },
+    {
+      "id": "f900c265-8a19-4e30-a3ab-b04f859b5039",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100200300.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100200300.jpg"
+    }
+  ],
+  "sets": [
+    "9af9360d-3df0-4167-836e-58336ad638b2",
+    "548762df-0ba3-4faf-b3a8-454c08333ffe"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "The Three Skyblaster Musketeers of Summoning God",
+        "id": 1242546
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100200300,
+      "name": "the-three-skyblaster-musketeers-of-summoning-god-16114"
+    }
+  },
+  "series": []
+}

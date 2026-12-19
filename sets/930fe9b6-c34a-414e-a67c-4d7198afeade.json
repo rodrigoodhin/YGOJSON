@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "930fe9b6-c34a-414e-a67c-4d7198afeade",
+  "name": {
+    "en": "Flagship Official Tournament Store Special Tournament Token Pack 2026 Vol.2",
+    "zh-CN": "\u65d7\u8230\u516c\u8ba4\u5e97\u7279\u522b\u5927\u4f1a \u884d\u751f\u7269\u5305 2026 Vol.2"
+  },
+  "locales": {
+    "sc": {
+      "language": "zh-CN",
+      "prefix": "FSTK-SC",
+      "date": "2026-10-03",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "sc"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "7ea16601-4ad2-4bca-9226-f869b09e4bb2",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "013",
+          "rarity": "super"
+        },
+        {
+          "id": "30470b39-8743-4d18-9cf2-a36edc87b826",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "014",
+          "rarity": "super"
+        },
+        {
+          "id": "55886507-74cb-424d-9d9f-3e342bda1a46",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "015",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "c32080df-0690-4b09-b13e-0f887243da1b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "016",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "ce6cc8ae-75b1-476d-9920-624e9f93f687",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "017",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "b8b75edd-68e8-4518-a53b-389f80971e2b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "018",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Flagship Official Tournament Store Special Tournament Token Pack 2026 Vol.2",
+      "id": 1236843
+    }
+  }
+}

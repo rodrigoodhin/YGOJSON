@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "441822ed-971b-4a81-8e85-413f61e14cfb",
+  "text": {
+    "en": {
+      "name": "Beetle Gardna",
+      "effect": "If this card is Normal Summoned or flipped face-up: You can target 1 monster in your opponent's GY; Special Summon it to your field in Defense Position, but its effects are negated, also it becomes an Insect monster. If this card is sent to the GY and you control a face-up non-Insect monster: You can banish 1 face-up monster on the field until the End Phase. You can only use each effect of \"Beetle Gardna\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30d3\u30fc\u30c8\u30eb\u30fb\u30ac\u30fc\u30c9\u30ca\u30fc"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "earth",
+  "type": "insect",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 0,
+  "def": 2000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "dc7fcd37-e505-427d-b60f-49cc09d28822",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465013.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465013.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Beetle Gardna",
+        "id": 1242308
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465013,
+      "name": "beetle-gardna-16098"
+    }
+  },
+  "series": []
+}

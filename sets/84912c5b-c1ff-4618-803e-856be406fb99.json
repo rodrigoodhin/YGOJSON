@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "84912c5b-c1ff-4618-803e-856be406fb99",
+  "name": {
+    "en": "Yu-Gi-Oh! World Championship 2026 prize cards"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "2026-EN",
+      "date": "2026-08-30",
+      "image": "https://img.yugipedia.com/a/a8/2026-LogoEN.png",
+      "cardImages": {
+        "unlimited": {
+          "5d2bf95a-1b3e-4ccc-aba2-39ecde8db833": "https://img.yugipedia.com/5/5b/MoonlightatDawn-2026-EN-EScR-UE.png",
+          "89e34dbe-5b4f-439b-9b9e-42e4f06234c1": "https://img.yugipedia.com/3/35/SilverBelfryBatteryBastion-2026-EN-EScR-UE.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "89e34dbe-5b4f-439b-9b9e-42e4f06234c1": {
+            "image": "https://img.yugipedia.com/3/35/SilverBelfryBatteryBastion-2026-EN-EScR-UE.png"
+          },
+          "5d2bf95a-1b3e-4ccc-aba2-39ecde8db833": {
+            "image": "https://img.yugipedia.com/5/5b/MoonlightatDawn-2026-EN-EScR-UE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          2000001674000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/a/a8/2026-LogoEN.png",
+      "cards": [
+        {
+          "id": "5d2bf95a-1b3e-4ccc-aba2-39ecde8db833",
+          "card": "e1d1b330-2e71-4e64-912b-a130a4314a63",
+          "suffix": "001",
+          "rarity": "extrasecret"
+        },
+        {
+          "id": "89e34dbe-5b4f-439b-9b9e-42e4f06234c1",
+          "card": "1db77f8f-5698-4909-a947-e7e4ca053713",
+          "suffix": "002",
+          "rarity": "extrasecret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! World Championship 2026 prize cards",
+      "id": 1215375
+    }
+  }
+}

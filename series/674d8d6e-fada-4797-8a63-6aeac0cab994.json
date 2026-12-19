@@ -1,0 +1,30 @@
+{
+  "id": "674d8d6e-fada-4797-8a63-6aeac0cab994",
+  "name": {
+    "en": "Harpie Lady",
+    "fr": "Dame Harpie",
+    "de": "Harpyien-Dame",
+    "it": "Lady Arpia",
+    "pt": "Lady Harpia",
+    "es": "Dama Arp\u00eda",
+    "ja": "\u30cf\u30fc\u30d4\u30a3\u30fb\u30ec\u30c7\u30a3",
+    "ko": "\ud574\ud53c \ub808\uc774\ub514",
+    "zh-CN": "\u795e\u9e70\u5973\u90ce"
+  },
+  "archetype": true,
+  "members": [
+    "21c6a03b-1d98-4621-99a1-94b37b549030",
+    "33a2f357-9abc-4e00-a7a5-e1e025ef042e",
+    "3a27fc0a-552c-4e06-b5cc-75f08f14b185",
+    "625c6104-18ce-4f57-a7e0-c4092798df3b",
+    "9c2f2d2d-f478-4f9a-8c8f-0c73335b08f7",
+    "a33ec0ea-e674-4a03-b00f-2cc4160bfbdd",
+    "ed206b63-8a91-43f6-af21-461112c1085d"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Harpie Lady (archetype)",
+      "id": 1235912
+    }
+  }
+}

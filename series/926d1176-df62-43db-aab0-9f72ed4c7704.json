@@ -1,0 +1,28 @@
+{
+  "id": "926d1176-df62-43db-aab0-9f72ed4c7704",
+  "name": {
+    "en": "Ashtra",
+    "fr": "Ashtra",
+    "de": "Ashtra",
+    "it": "Ashtra",
+    "pt": "Ashtra",
+    "es": "Ashtra",
+    "ja": "\u30a2\u30b7\u30e5\u30c8\u30e9",
+    "zh-CN": "\u826e\u9b3c"
+  },
+  "archetype": true,
+  "members": [
+    "0cb6d639-1de5-4bcb-8c89-d6a7a41250d9",
+    "47cda815-d3ea-43c6-8d47-8804c96ee4db",
+    "57dc93e5-4546-452d-a392-fcd53d9085ab",
+    "9cfddb42-0147-4425-8244-f745850a316f",
+    "9dde37d0-f825-48a4-b4df-4c6e77069b69",
+    "fa05f786-3525-4d59-b30f-8a30d0e7479b"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Ashtra",
+      "id": 1201930
+    }
+  }
+}

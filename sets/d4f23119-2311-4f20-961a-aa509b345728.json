@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "d4f23119-2311-4f20-961a-aa509b345728",
+  "date": "2026-09-03",
+  "name": {
+    "en": "Push 'n' Pull Magnetic Warriors"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/7/7e/Push_%27n%27_Pull_Magnetic_Warriors-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "883af89d-3b6a-4e0e-a391-0d2402f9b338",
+          "card": "4346b814-6f3e-40a2-b8a0-faf13e75f315"
+        },
+        {
+          "id": "146611cc-258c-425d-9e0c-e7db617a32fa",
+          "card": "01371ad9-9735-4b37-920a-81751f357693"
+        },
+        {
+          "id": "b8d43e0c-635c-467c-9267-b40996651987",
+          "card": "e661954d-db36-4602-a051-4fcbd99314b5"
+        },
+        {
+          "id": "224037b3-74e3-4080-8613-f43c2f69485d",
+          "card": "4197a888-f48b-4ec5-bcb8-43b2f7e05cbe"
+        },
+        {
+          "id": "97d53831-0190-4ffc-8461-0ca88ac51ee6",
+          "card": "2d152c03-a1ff-4a85-819e-0d54b3d63866"
+        },
+        {
+          "id": "98f0e1cb-0da6-4c37-9301-c3623e0a3085",
+          "card": "a642abc5-4fc1-4ee7-9889-46dcfab89268"
+        },
+        {
+          "id": "0e407686-2332-49e1-aa5a-8ade8d2f90ea",
+          "card": "b0821722-bd7a-4cff-90bb-ac295e2c6dd2"
+        },
+        {
+          "id": "fde2dcf5-f635-4359-bbd5-53d029f0fec4",
+          "card": "7a5be09a-d968-44c2-b7fa-fef2ac51c759"
+        },
+        {
+          "id": "94ed966c-3c7b-4554-bdb5-c84c4d11f40f",
+          "card": "b31b6eaa-e296-46e3-b01e-647796b1dcfb"
+        },
+        {
+          "id": "0a7930a8-4581-4d80-973e-23db1d3991bf",
+          "card": "074aa125-2fcc-4eff-a5a4-f9a4b556c722"
+        },
+        {
+          "id": "433f144c-b367-48d5-8817-5184ed2baac2",
+          "card": "6dd8467d-872a-47b1-a125-ee07a2671565"
+        },
+        {
+          "id": "1f7721ae-c0d9-493b-a566-2ba29bdc73aa",
+          "card": "e58a6c05-76a7-45f9-a019-0dccc3877294"
+        },
+        {
+          "id": "e09aa45e-764f-43c0-a42a-a91f75847ec0",
+          "card": "62eee5b0-e3cf-4011-b5eb-e7f4f7fd92b1"
+        },
+        {
+          "id": "b5e4f5dd-1c3d-4432-b655-5e57c06fa925",
+          "card": "8401236f-a9fa-47b9-bf9d-9d184a587253"
+        },
+        {
+          "id": "637f44ab-e14e-4de9-852a-07063d25e6ba",
+          "card": "ee560011-3ffd-4a1f-bcd2-585b7bfa5b89"
+        },
+        {
+          "id": "6353b24d-010b-4776-8f7a-d745e921b661",
+          "card": "ad60a660-a63d-4c33-853f-dd4ff4c9e40d"
+        },
+        {
+          "id": "87bd6930-4233-4724-9e3c-96db43eaf288",
+          "card": "f3fcb9ed-21e2-4a1e-9a09-7942fc2fede3"
+        },
+        {
+          "id": "14cd9a77-ee2c-48f0-be77-67438ee6409a",
+          "card": "0b0ce4a4-6eea-478c-bcd0-8630879339b1"
+        },
+        {
+          "id": "3c08e871-111e-4189-86ca-99d930c04b5a",
+          "card": "0c786d68-9137-4b30-8ab4-fc2683390da3"
+        },
+        {
+          "id": "8b586338-dbc2-4acf-b085-9f575e76e1d8",
+          "card": "e3e7cbd3-60c9-450e-accd-1223375c0ad9"
+        },
+        {
+          "id": "573938e3-dd7f-43c7-b7d1-eaa3b7e39d70",
+          "card": "b5f1a538-005c-4720-85b0-1b65514664f6"
+        },
+        {
+          "id": "e942baca-a9a0-488a-a48a-ffa49d707645",
+          "card": "54a04682-ca05-4dd9-9ae5-975a302263e9"
+        },
+        {
+          "id": "e88f7b11-9d44-44a5-b7d6-acefef8d7db9",
+          "card": "2ca2633e-b5e8-4a22-99c0-c53d28842717"
+        },
+        {
+          "id": "fe0fab98-0328-4a2c-9f05-649ef56455f4",
+          "card": "e61bb96a-5dd1-45b8-b6a1-2224834c87a3"
+        },
+        {
+          "id": "dea6d08a-0e74-4ebf-9d70-4b22a8196fe1",
+          "card": "ef683f25-de7a-45ae-92fe-f825ce0d2284"
+        },
+        {
+          "id": "c329a099-47e2-4f41-965e-44a688e03021",
+          "card": "26cc007b-6ac1-448d-8889-4a584969a501"
+        },
+        {
+          "id": "ab393a69-675b-40fc-8ad1-0ec685bf567f",
+          "card": "192fc3d1-2fc5-447d-8f76-63342d62a2fa"
+        },
+        {
+          "id": "cf57a647-7a12-4951-a0e4-43e19ab22934",
+          "card": "aa7a4690-beea-45cd-83d8-02aacd3a8951"
+        },
+        {
+          "id": "627e6b12-debb-4bcb-8d9b-c2533281e4fa",
+          "card": "2699e5b4-96a3-48b8-a266-6887812ba0ce"
+        },
+        {
+          "id": "ba06fe07-4257-479a-9d8a-a016e1bb2523",
+          "card": "914d1f95-693b-4ff8-be74-6d7be4641ce9"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Push 'n' Pull Magnetic Warriors",
+      "id": 1219849
+    }
+  }
+}

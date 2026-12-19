@@ -1,0 +1,124 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "1dca728b-a3c3-47cd-8c42-d2c03f7b1237",
+  "name": {
+    "en": "Satellite Shop Limited Event participation cards",
+    "ja": "\u30b5\u30c6\u30e9\u30a4\u30c8\u30b7\u30e7\u30c3\u30d7\u9650\u5b9a\u30a4\u30d9\u30f3\u30c8 \u53c2\u52a0\u8cde"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "SSTK-JP",
+      "date": "2023-10-01",
+      "image": "https://img.yugipedia.com/5/5f/SSTK-PromoJP.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/5/5f/SSTK-PromoJP.png",
+      "cards": [
+        {
+          "id": "6fbff10b-c51e-41f7-acb2-bf22f034020f",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "2a16b73a-900c-4913-98af-c56aca9e0d1e",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "25677cf8-d768-4a74-a108-3ccd6039e70a",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "06a8bc0f-cded-41e4-b972-5965f065fbb7",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "99fdece5-31f2-43c1-a35a-1fd86ceb7983",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "588742a1-3bc3-4078-8bfa-6163e02fd0fc",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "37f65de7-c625-4dd6-800b-3958266ca256",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "0a3cd15e-881b-4698-88d2-8f052c83a06c",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "f7a352f2-82fe-4ff4-a511-9ba56538dfca",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "1fc95547-c615-451a-86bd-7374cd0dd13b",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "010",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "9c085bdf-8fe9-403a-ba85-b4c282bcd4ef",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "011",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "9e6ad8d2-6e16-49a5-9031-7d3d208a0944",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "012",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Satellite Shop Limited Event participation cards",
+      "id": 1016831
+    }
+  }
+}

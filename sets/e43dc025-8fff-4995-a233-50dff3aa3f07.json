@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "e43dc025-8fff-4995-a233-50dff3aa3f07",
+  "date": "2026-10-26",
+  "name": {
+    "en": "Dragon Lord of Three Realms"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/6/60/Dragon_Lord_of_Three_Realms-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "f8068732-69e2-4419-bed8-814cc1b9c6d5",
+          "card": "e044a55f-066c-41d7-961a-284fea44b688"
+        },
+        {
+          "id": "a978ad11-9d2b-4d15-879f-648f7d1fb790",
+          "card": "4f0d824b-b85e-4066-bb46-ec2e871646ee"
+        },
+        {
+          "id": "b5cd51c8-a552-4520-9684-20bfcf1c6ebb",
+          "card": "8040d4e8-c0ed-487e-8de2-eac65a00692d"
+        },
+        {
+          "id": "524cd08a-3d92-4246-9f2b-ecf6cdff6522",
+          "card": "ccf2aeb4-bddd-4681-b1b7-01ef3eb98680"
+        },
+        {
+          "id": "5273c957-bda9-4e29-b012-624f6efecda3",
+          "card": "b35408cf-ee34-4d05-ac97-c30ce6372b64"
+        },
+        {
+          "id": "db40880e-ea59-40f3-b010-2feaf347be90",
+          "card": "b91c6168-f584-4c1e-bd30-7854638d9d4d"
+        },
+        {
+          "id": "7eb68277-7ff7-4ff4-80a1-d580b8d4a5c7",
+          "card": "e47c0fee-47f2-4260-83ed-be316b2d7936"
+        },
+        {
+          "id": "91e2ed2f-ac46-450c-bc21-3d27c7116d23",
+          "card": "9d671e18-8266-4beb-8952-683573536bdf"
+        },
+        {
+          "id": "d8ec8f63-58f5-4a08-a743-92edc06cd18d",
+          "card": "73cd2af7-6c48-4480-b323-fbf3e78b69b0"
+        },
+        {
+          "id": "60152a9a-358b-4848-a708-5dc53ee7a241",
+          "card": "dfe0d9e5-2505-4b35-8628-663884da82dc"
+        },
+        {
+          "id": "f0f8a247-dc57-4802-ae0a-56e783012662",
+          "card": "8c9a57e5-4f9b-4bc8-ad4d-07983a957dcc"
+        },
+        {
+          "id": "a05ca045-dfd1-4de9-b2e5-f4612577b9ee",
+          "card": "c1c26a4d-b42c-441c-9633-5fd26f99c5ca"
+        },
+        {
+          "id": "4c2fb5d4-f396-4051-90a7-7b4b4bfd512a",
+          "card": "71e12c03-d697-4a7c-9e2e-39ad92413acd"
+        },
+        {
+          "id": "8de3bc33-3130-4897-af29-f5d4dd338eb4",
+          "card": "b2b3a4de-9b5a-4611-b1b3-5a7f79803b68"
+        },
+        {
+          "id": "11192379-aa29-4253-9036-7afd97eedee8",
+          "card": "15e094d5-dad3-4b06-9e0a-63ccbd15bd48"
+        },
+        {
+          "id": "ace11d2e-9ebe-4bfa-b846-f89676fbc571",
+          "card": "1fa9cf6b-8202-41b3-8ce0-5a0ef5455846"
+        },
+        {
+          "id": "1e38a91d-7dc1-4031-b53a-a6dbc00ee96b",
+          "card": "27f41d91-9574-406d-9367-7226f366d755"
+        },
+        {
+          "id": "a7aaa9c8-d37c-423e-8ca3-e2d78a124bb0",
+          "card": "f3f64133-bc98-4a87-82a7-68606e6e7d50"
+        },
+        {
+          "id": "cdeafd22-487f-4a81-ad87-bb8e637026d4",
+          "card": "b2ffaf46-e4ce-4a39-94c3-bd8ff94b078f"
+        },
+        {
+          "id": "e9d2c7cf-01ce-4e90-8150-afb2a08115b9",
+          "card": "8cac01c9-9e93-4111-b6cc-82c01a7d0087"
+        },
+        {
+          "id": "1fd6a398-513e-4b12-8bb9-524848975f3a",
+          "card": "5b6aec08-3aa8-4fe4-957c-ff874f982668"
+        },
+        {
+          "id": "a68fd3d8-5752-45e2-84c3-86744b1847ec",
+          "card": "ee8dd20c-151d-4d3c-a13b-c0faa5371294"
+        },
+        {
+          "id": "1bb9350e-eac2-4098-95c9-a57104755982",
+          "card": "42bba501-8915-464b-8eaa-6effbb83170c"
+        },
+        {
+          "id": "d88d857c-e63b-402c-84ad-09fde2bade1d",
+          "card": "f78805d4-7a2f-45da-a772-7cf872d09102"
+        },
+        {
+          "id": "dafef6cc-31fe-4d6c-8103-1a3bab5107e3",
+          "card": "c0bdfe84-ec58-4cfb-94c3-2523b70d2250"
+        },
+        {
+          "id": "834a4fd9-0d33-46a5-8a57-610419f0643e",
+          "card": "e1765e75-14fb-4a43-8b04-1363a76ef10a"
+        },
+        {
+          "id": "6cba0647-e648-4f1e-a1f4-24ab55166472",
+          "card": "09b0c23b-93d9-42d9-ab07-b778f0e437d8"
+        },
+        {
+          "id": "9f4becf9-fabe-4e2f-8e1e-05b135f50b09",
+          "card": "cc070a54-a5ae-4f3d-bc0f-ff497f1daef5"
+        },
+        {
+          "id": "62c5daaf-025a-4a14-9cb7-356125e58a0d",
+          "card": "cc08efa1-bf81-4c5e-aadb-6143dedea851"
+        },
+        {
+          "id": "5e47b133-3328-4f20-95b7-5da497284b79",
+          "card": "c66ce397-a4e9-4aa2-bec7-f8286ebcc6c0"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Dragon Lord of Three Realms",
+      "id": 1236957
+    }
+  }
+}

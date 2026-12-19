@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "b016f909-803a-444b-9c11-57c4f65fa367",
+  "date": "2026-09-03",
+  "name": {
+    "en": "Evil-Banishing Mythical Gods"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/a/a6/Evil-Banishing_Mythical_Gods-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "a68039af-04a0-4fc8-815d-e01632ce7a60",
+          "card": "788caa0c-44d4-4023-b845-a9d24b154a95"
+        },
+        {
+          "id": "e4039c17-e068-4495-b85f-fcd88336c4a4",
+          "card": "43b71cb6-5d31-418f-9670-9e8ea8eb78cf"
+        },
+        {
+          "id": "8b63bba9-f540-4102-9e5a-f2cd1750bf61",
+          "card": "1444239c-ee1e-48e8-b47e-78a079427906"
+        },
+        {
+          "id": "75c9acca-851f-4d3d-84f1-48f6239b3b34",
+          "card": "0b04d7db-4f3f-4b49-be05-724f5ecd365f"
+        },
+        {
+          "id": "2c924178-06c5-4884-9fa9-41eb02a364f2",
+          "card": "3e1f4523-b9cb-4ea6-84f9-86e24c5595f9"
+        },
+        {
+          "id": "7acfee19-f3b2-478f-8dd4-bf632422165a",
+          "card": "6a2f1db8-26ee-458e-8cb6-fa12faf56e8c"
+        },
+        {
+          "id": "447cb2cf-739e-43a6-9a99-cf365f77bc71",
+          "card": "9734a46d-5666-49d9-8d2b-3c6af1a2e9e4"
+        },
+        {
+          "id": "ed6756dc-3feb-45e1-816c-df6f3a080260",
+          "card": "ae5ec10f-d6fd-4b77-857b-2ad1ccd77a9b"
+        },
+        {
+          "id": "7a4af493-74fa-4fa2-8e84-769ea29f4153",
+          "card": "476b549b-3e78-4f37-9546-180bce368c1a"
+        },
+        {
+          "id": "0342f841-85ed-461d-82ee-35f1ad48914b",
+          "card": "9ccd0316-4a5f-4803-9c1d-6fa48ccb44d2"
+        },
+        {
+          "id": "1258da6b-20c6-4678-adc0-ba42c380d74f",
+          "card": "bf332ef4-9e72-4c29-9285-737673d6c6d1"
+        },
+        {
+          "id": "f0005c80-769f-40c6-9be6-94a2586f23c3",
+          "card": "70a50d4a-a368-4763-8968-fd69f03b4b09"
+        },
+        {
+          "id": "d1dbe152-11ca-47dc-a9dd-9566410459c9",
+          "card": "1fa9cf6b-8202-41b3-8ce0-5a0ef5455846"
+        },
+        {
+          "id": "5014bf78-71de-46c6-95cc-5f3923eb4f6e",
+          "card": "b64f15de-4c1f-4ea8-a78c-cd00259d050d"
+        },
+        {
+          "id": "cafa10dc-b802-4883-8930-a1d09b7732c0",
+          "card": "fa1b3d1a-bacc-4934-8189-22199754bac8"
+        },
+        {
+          "id": "76de92fc-fa6c-4334-af09-684be75e8d60",
+          "card": "a4708a5b-4844-4ca6-b034-09cbc723e3cf"
+        },
+        {
+          "id": "42e5cdcd-bd07-4fb5-b7b5-67eee7c16c4c",
+          "card": "2886a679-2e58-4c5c-ac91-fa06c25d78f7"
+        },
+        {
+          "id": "6b3de896-cedc-4f2b-b048-daedf32ed345",
+          "card": "d06b5125-0be5-4a0b-843d-890655093bdc"
+        },
+        {
+          "id": "e1f420a3-5989-4a86-b350-edf079a73d8c",
+          "card": "deb11a7a-d02b-4113-b095-252c8c4a1a92"
+        },
+        {
+          "id": "7b7f2965-7fde-423d-810e-24f6248be89a",
+          "card": "f78805d4-7a2f-45da-a772-7cf872d09102"
+        },
+        {
+          "id": "07658132-3620-4104-a36d-1871b8f1866e",
+          "card": "6669920c-f592-49b7-9d2f-bb6479a0f2da"
+        },
+        {
+          "id": "64d22f2a-694b-42da-94f7-a767c3ca9774",
+          "card": "a4cbeef5-b0cb-42f3-9f43-baa542f76e6c"
+        },
+        {
+          "id": "d928aedc-bb4b-466b-b82e-d3f4ab7951e8",
+          "card": "0c33990d-abda-4ab7-aacb-00fa5d24371b"
+        },
+        {
+          "id": "dd600c72-8654-455f-a754-32ac7f195841",
+          "card": "1c5c815c-38a5-422e-9b70-b3a4775c1ac2"
+        },
+        {
+          "id": "b7cd07e2-b2d3-46d8-8a43-76f36447db3a",
+          "card": "143d2a2c-2693-4249-b529-1d7ecfd85e00"
+        },
+        {
+          "id": "91e01b4b-4f20-42a0-9ef3-54ebfcbfaac1",
+          "card": "e9d70011-a3b2-49ab-9a6a-d1ff9147d818"
+        },
+        {
+          "id": "99b37fb4-e211-49f5-be2b-547f2f5c4e26",
+          "card": "a68b5d38-223a-4017-bec6-8e9a310890a1"
+        },
+        {
+          "id": "61c14b12-fbd2-49da-a266-e2bb93cff0b3",
+          "card": "7ed1a3f9-7cf7-497f-a842-20bd748a0d04"
+        },
+        {
+          "id": "15a839d9-2db4-4376-aff1-4353bfdb4121",
+          "card": "9ac11a03-9a23-49d4-b614-a2ae98343907"
+        },
+        {
+          "id": "418a6306-2bc1-4f6c-bf6c-fc523b508e3b",
+          "card": "02dc3ad4-ae78-49de-b8ba-feb62c00800a"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Evil-Banishing Mythical Gods",
+      "id": 1219852
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "9425c24d-d66b-48fe-9d06-205f37fe3377",
+  "text": {
+    "en": {
+      "name": "Stairway to the Underworld",
+      "effect": "When your opponent activates a monster effect, or their monster declares an attack: Add up to 2 Level 7 or higher DARK monsters with 2500 DEF from your Deck to your hand. If a face-up DARK monster(s) you control is destroyed by battle or card effect while this card is in your GY: You can banish this card, then target 1 face-up monster your opponent controls; negate its effects. You can only use each effect of \"Stairway to the Underworld\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u51a5\u5e9c\u306b\u3064\u3065\u304f\u968e\u6bb5"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "86f9df4c-ab8c-4300-899e-b691ee7b9211",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465002.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465002.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Stairway to the Underworld",
+        "id": 1242300
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465002,
+      "name": "stairway-to-the-underworld-16103"
+    }
+  },
+  "series": []
+}

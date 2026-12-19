@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "bb3c3eb0-01af-43bc-96e8-5706a777c1d6",
+  "date": "2026-09-03",
+  "name": {
+    "en": "Tasty Treat Team"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/1/19/Tasty_Treat_Team-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "907a2beb-cb74-4020-b01a-d985a7499a31",
+          "card": "908f8cc8-8366-4f3b-a78c-de090a8429a7"
+        },
+        {
+          "id": "31883061-ecd4-4510-807e-0010b54061dd",
+          "card": "158d9b22-255e-4469-a0bb-6b7fc3064931"
+        },
+        {
+          "id": "0851c4c3-434d-493c-aaa5-adb0c88ed7b7",
+          "card": "c9eaec57-cf6b-48fe-a13d-9a859f543df1"
+        },
+        {
+          "id": "7796b0e1-47b9-48c4-ab8f-1b394b8e86d2",
+          "card": "026da19d-9707-4a1f-8ede-b2e2daa96527"
+        },
+        {
+          "id": "31ce38d6-6153-44bf-9fe6-77dab75aedc7",
+          "card": "2a560931-9169-4206-bacf-301262def836"
+        },
+        {
+          "id": "a33e4b14-c691-4129-9197-0f0b48c1fca5",
+          "card": "8b00fb8d-2bc0-4a76-ba15-ff21132a9970"
+        },
+        {
+          "id": "49112ce3-b21d-49eb-84ec-267bed96f747",
+          "card": "261cae90-aba4-47cd-b0d7-a72e09fe92d0"
+        },
+        {
+          "id": "e73e30d9-b503-4ceb-950c-4daa89120cac",
+          "card": "fd44cc54-1215-4123-8b3f-d11484a11c5f"
+        },
+        {
+          "id": "983b5ee3-bb9d-4a41-a59f-5faa501c0e1f",
+          "card": "be71ee8f-5ddd-4fca-a869-98a93f474487"
+        },
+        {
+          "id": "19a354e7-b6ec-4fc1-b1c5-38e08a278207",
+          "card": "c1059ea2-8a59-4389-90bb-60e0bf4dc6d6"
+        },
+        {
+          "id": "0c906842-510d-4efc-8937-5d8fad76358e",
+          "card": "1739608b-0489-4640-8c96-81625fe04f21"
+        },
+        {
+          "id": "f7db718b-e2db-40af-be67-6524b9f4faef",
+          "card": "b504558e-5bd4-4569-a580-cd67e7d52438"
+        },
+        {
+          "id": "9989e4ba-8a40-4562-8001-dc351fc8633e",
+          "card": "3f4a16ef-6f16-422a-a82e-c5f0ce0f3bd3"
+        },
+        {
+          "id": "a5c889b5-663b-4a8f-adbd-36a1a1f51d7e",
+          "card": "e2b77461-ece7-4bdf-b1dc-c0bf2ef7a69a"
+        },
+        {
+          "id": "27f28802-600a-4d91-a6e1-e4151e43a754",
+          "card": "5c9cc473-ec6f-435d-b371-a1713d1188f0"
+        },
+        {
+          "id": "8d3ea3a4-8ee3-4135-83a8-9da72fc292c4",
+          "card": "30edcb39-45dc-4022-8598-aa4e5c57ebce"
+        },
+        {
+          "id": "4c815d5b-3436-4b40-a059-7180f9bf2fa9",
+          "card": "318e2c83-ad96-4497-9dfe-2d14d9996cf8"
+        },
+        {
+          "id": "ecf654e4-a0d9-4485-bcd6-c1e75ddbe9fa",
+          "card": "f6f0f82b-37cf-484b-a28d-8074690ab0b3"
+        },
+        {
+          "id": "11d26c77-83ec-4396-87f7-d19bdaf790cc",
+          "card": "965ed6f0-51ee-42d0-a281-9a187ac1245a"
+        },
+        {
+          "id": "1915227a-32b4-4f94-b718-de203179ff29",
+          "card": "eddc28b5-af89-4d43-af14-4f3f1531c232"
+        },
+        {
+          "id": "3bc242a3-725b-4ce8-8528-61e0a043e0ac",
+          "card": "0e4244ec-0908-414a-9876-08ea20133544"
+        },
+        {
+          "id": "09cfcfb4-12b0-4acc-b9f5-d31bf28273e3",
+          "card": "72be7d12-f83d-42f4-be03-126f6e09b950"
+        },
+        {
+          "id": "e1aa4976-896b-48a0-96c9-33808760cb34",
+          "card": "515980d0-d5cb-4dd9-a762-8e56e17589cf"
+        },
+        {
+          "id": "043e3367-2aa6-4f6c-9361-d32c7c34070f",
+          "card": "0da54241-fc2f-4ed6-b72f-406438008ba8"
+        },
+        {
+          "id": "8b2508d2-803a-4d0b-a0fc-7b0c662162d4",
+          "card": "cb53f614-5052-4fc9-8db2-47d9c9eed1c4"
+        },
+        {
+          "id": "24735347-6295-4937-a111-2b90cb5cec9c",
+          "card": "49323db1-7ea7-4a17-8ea7-8245be603a4d"
+        },
+        {
+          "id": "fb1f7394-1046-4c6b-85aa-b9cf605d608a",
+          "card": "141850ff-7f13-4e20-b573-f0ab8b50b8f3"
+        },
+        {
+          "id": "0e0ee49d-dfcc-4942-8e14-bbd14f476594",
+          "card": "80296b47-d1d5-47cf-9df2-0514aef606b4"
+        },
+        {
+          "id": "9b670f8a-bf0d-43d0-9096-af0b4de11576",
+          "card": "43a92ea6-cc9a-40bd-b653-954315af2dc0"
+        },
+        {
+          "id": "1230abfd-6cb3-45bd-9624-0281ad5d1ddd",
+          "card": "f5d82e70-7a50-4577-ac46-2bd28c76ccfb"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Tasty Treat Team",
+      "id": 1219847
+    }
+  }
+}

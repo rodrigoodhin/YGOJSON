@@ -1,0 +1,20 @@
+{
+  "id": "7db87d7c-3493-4878-8604-eb6eec392475",
+  "name": {
+    "en": "Vampire (Rush Duel)",
+    "fr": "Vampire",
+    "de": "Vampir",
+    "it": "Vampiro",
+    "es": "Vampiro/a",
+    "ja": "\u30f4\u30a1\u30f3\u30d1\u30a4\u30a2",
+    "ko": "\ubc40\ud30c\uc774\uc5b4"
+  },
+  "archetype": false,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Vampire (Rush Duel)",
+      "id": 1242844
+    }
+  }
+}

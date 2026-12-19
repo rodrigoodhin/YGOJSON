@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "5fc989d3-95b9-446a-bfea-986efc095d1e",
+  "date": "2026-11-24",
+  "name": {
+    "en": "Spirits of the End"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/c/c2/Spirits_of_the_End-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "223fd699-be34-48e6-a9ad-0ea1345d5ea7",
+          "card": "58bb72c6-af38-44aa-992b-3f6bac666d64"
+        },
+        {
+          "id": "63426dd4-d82d-4990-8f12-3b8a9f9854ee",
+          "card": "d911df04-e77a-4ab5-904c-6d90451e4eed"
+        },
+        {
+          "id": "156dd03e-3b1e-43e0-8dd5-ec8f70804ea8",
+          "card": "9a629e81-ac0b-4b5f-83f9-9516df2b4496"
+        },
+        {
+          "id": "041fcb6c-b85a-497e-a0bc-ffda95b465a2",
+          "card": "51e98fce-aeb6-4b49-9f24-ededa35224e2"
+        },
+        {
+          "id": "ef7e22c9-e630-4482-bfef-601312a75970",
+          "card": "d7df3c69-ca2d-455e-b330-2d121599f7e0"
+        },
+        {
+          "id": "088f3b14-02b1-4d21-b3f4-25d52a64929e",
+          "card": "c44e0d39-fa41-44b3-8912-9db0885d5f09"
+        },
+        {
+          "id": "d36a68e0-d181-4e6c-ae80-18468f11f56f",
+          "card": "07dfda7e-ba5a-4331-a70b-faa9ccadb673"
+        },
+        {
+          "id": "f14136d7-2ecc-46bf-9af7-7dd4e8ee9250",
+          "card": "1dc3735d-3175-44b4-bcd2-e5b3aa6fd3d9"
+        },
+        {
+          "id": "5e7029dd-b597-4d46-9836-c953362701ed",
+          "card": "daa45ab9-1acf-47ff-ab0f-1ffab7a7a361"
+        },
+        {
+          "id": "2a1d6450-3453-4358-9f33-2d5812f3a8be",
+          "card": "431a6148-ab71-445d-bb82-a18d339701e5"
+        },
+        {
+          "id": "1eed721f-0752-472d-ad8d-852912fad213",
+          "card": "fa92a0bb-a6b2-4f03-ad01-f0a04483bd43"
+        },
+        {
+          "id": "ecc4fccc-9161-4336-bf1e-686de8c0b8ff",
+          "card": "78388e7f-dcda-43f8-9c5b-da8389dacbd5"
+        },
+        {
+          "id": "734cf200-9ad3-43a5-98c4-e7d11257c75a",
+          "card": "f8a1034e-5130-4122-93b0-61bfecdaf1e1"
+        },
+        {
+          "id": "dd328203-dd08-436f-a2f6-9df7e91d59c0",
+          "card": "5cef22a9-8082-454b-974c-fa3f97d0953d"
+        },
+        {
+          "id": "475db6a2-47a5-4cf3-9b38-c4e6a3887b9e",
+          "card": "f533194c-7ad2-4389-b685-43296f39710e"
+        },
+        {
+          "id": "17516569-0811-4321-aa28-d194706bf6ed",
+          "card": "a58c9f6d-02b8-4463-a0b6-6c7086cc218d"
+        },
+        {
+          "id": "ca30a94d-d8fc-4e85-921f-1e7fce2021f8",
+          "card": "25657350-cc56-4ad9-b211-fb6515b53383"
+        },
+        {
+          "id": "24da51a3-0e64-491f-b08b-d3419da948fa",
+          "card": "35f37351-b548-4ccf-a50d-fadf6495ca0d"
+        },
+        {
+          "id": "0ae82e88-8ff3-460c-b0a8-10f11daaa6f7",
+          "card": "158c9715-885d-478d-9981-3f460ebd4464"
+        },
+        {
+          "id": "cab5ab59-cf99-4c02-8019-1693f9c45be8",
+          "card": "ab03d04f-2f9f-49e1-8d86-ffeeef3dbf34"
+        },
+        {
+          "id": "1ee63826-f7b5-4a40-966a-6285c4056199",
+          "card": "abeb00df-1c06-4fd2-90cd-58ab9482ec41"
+        },
+        {
+          "id": "4a930606-4451-4833-93b0-38353daf4f04",
+          "card": "59a672f6-dfef-466d-a78c-be73e2bdf4c7"
+        },
+        {
+          "id": "95ac2363-9fa5-408f-b750-636b08a89429",
+          "card": "4dd8ea5e-2340-4f40-a03a-034ca38b7745"
+        },
+        {
+          "id": "d7f59fd2-c78a-4b6f-afee-4f0a5b5ba630",
+          "card": "8985ae2f-db47-47e8-a6fe-aea660f97743"
+        },
+        {
+          "id": "189622cf-ce57-4751-ac3c-5ee6c9496443",
+          "card": "5bf9e2df-8a71-4337-b6af-bfe1c5cfac46"
+        },
+        {
+          "id": "76234f88-aec7-4075-b219-2f8153f88299",
+          "card": "f28f4ac3-1dd6-4e53-9154-dd19d307bd85"
+        },
+        {
+          "id": "ff49e669-5598-49c3-9569-e27f67cecf31",
+          "card": "edd6ea07-7a21-470e-8741-44d8956259ce"
+        },
+        {
+          "id": "45a6fff2-30af-4f83-96f8-387fa53672e5",
+          "card": "858e9a68-48e7-4242-a99c-581735609b8a"
+        },
+        {
+          "id": "e52988f2-bdf9-4d30-87f9-fa78210ccaf6",
+          "card": "ff33e430-cd8c-4cff-bc73-b2ba5bbc6428"
+        },
+        {
+          "id": "2457ca57-2bb2-43f0-9333-46950fd0db4d",
+          "card": "34de9b8a-ed7b-40c0-9cfc-ab97caa6a48c"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Spirits of the End",
+      "id": 1243233
+    }
+  }
+}

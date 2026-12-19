@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "e7108a6c-c5a7-4a45-9480-4836711591ad",
+  "text": {
+    "en": {
+      "name": "Zero Gate of the Void",
+      "effect": "Skip your next Draw Phase. When an opponent's monster with ATK greater than or equal to your LP declares a direct attack and you have no cards in your hand: You can banish this card from your GY; negate the attack, and if you do, Special Summon 1 \"Void Ogre Dragon\" monster from your Extra Deck (this is treated as a Synchro Summon). While it is face-up in the Monster Zone, you take no damage. When it leaves the field, take 4000 damage.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u7149\u7344\u306e\u96f6\u9580"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "938f1488-9fcd-4a63-ba9f-c2323af255dd",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465011.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465011.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Zero Gate of the Void",
+        "id": 1242306
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465011,
+      "name": "zero-gate-of-the-void-16095"
+    }
+  },
+  "series": [
+    "d867dd24-7754-4682-a22a-8cfcc975c2dc"
+  ]
+}

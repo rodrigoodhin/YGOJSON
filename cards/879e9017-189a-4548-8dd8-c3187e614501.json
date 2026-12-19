@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "879e9017-189a-4548-8dd8-c3187e614501",
+  "text": {
+    "en": {
+      "name": "Heavy Metal Bandit",
+      "effect": "",
+      "official": false
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "continuous",
+  "passwords": [],
+  "images": [
+    {
+      "id": "92fda85c-a6fe-4548-bbd1-4c1ca1a3aa88",
+      "card": "https://img.yugipedia.com/5/58/HeavyMetalBandit-OW.png"
+    }
+  ],
+  "sets": [
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Heavy Metal Bandit",
+        "id": 1237331
+      }
+    ]
+  },
+  "series": []
+}

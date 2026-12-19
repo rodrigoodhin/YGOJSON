@@ -1,0 +1,25 @@
+{
+  "id": "d027023f-d973-4c03-8cee-111b6613102e",
+  "name": {
+    "en": "Daedalus",
+    "fr": "D\u00e9dale",
+    "de": "Daedalus",
+    "it": "Dedalo",
+    "pt": "Daedalus",
+    "es": "D\u00e9dalo",
+    "ja": "\u30c0\u30a4\u30c0\u30ed\u30b9",
+    "zh-CN": "\u4ee3\u8fbe\u7f57\u65af"
+  },
+  "archetype": true,
+  "members": [
+    "4890b925-9e09-4548-b65c-232d789dc487",
+    "64b3b37c-6fd5-47b4-bc77-7cb6fcffb9f4",
+    "e082dcc3-1f10-49c0-9528-3036d0d0f973"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Daedalus",
+      "id": 59967
+    }
+  }
+}

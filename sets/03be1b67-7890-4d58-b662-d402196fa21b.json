@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "03be1b67-7890-4d58-b662-d402196fa21b",
+  "date": "2026-09-03",
+  "name": {
+    "en": "Seething Hot Supernova Dragon"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/5/55/Seething_Hot_Supernova_Dragon-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "f6e1d086-7aa6-4dd9-b2a8-80324f1ba0a3",
+          "card": "b9785528-5f2e-4eb2-a021-9713d252a96b"
+        },
+        {
+          "id": "2b1da4f2-17cf-4e3c-bf61-013e338e2844",
+          "card": "7ef6151d-0eec-40cc-8afa-b4289dd18270"
+        },
+        {
+          "id": "3bc544be-a0bc-4043-b6e2-4821df11a21d",
+          "card": "72ee8094-70f6-4fdc-ab63-25cca35d5125"
+        },
+        {
+          "id": "dea73257-b63c-443f-a480-d2a1e342010b",
+          "card": "09fcd3e3-df02-4726-8ade-a93b362c36cc"
+        },
+        {
+          "id": "d951d9cf-aabb-418d-9614-977576d0bbd2",
+          "card": "cba473d3-06fc-46c4-bfe7-67d09f9f46f9"
+        },
+        {
+          "id": "e11655d5-2970-43d6-87af-e25c0cf10d5f",
+          "card": "1dd6966d-d8aa-472b-927d-132e69208f60"
+        },
+        {
+          "id": "d4b9d6b5-3aef-4baa-8b9d-1145259e1047",
+          "card": "8989a115-d788-47e9-99b8-1bda5f5ff7e6"
+        },
+        {
+          "id": "5f02f5a9-d581-40de-b3e9-21de555b9d84",
+          "card": "8b460937-2cc7-4230-a1d9-866d460f0ed8"
+        },
+        {
+          "id": "b2e6b857-49ae-44cb-96b8-e115c012fe41",
+          "card": "e88d2c15-1170-4bfa-bd77-69bd10581311"
+        },
+        {
+          "id": "c4fa28c7-f917-496b-8f30-ecc891580b9d",
+          "card": "8eacf05a-773e-4179-b5af-5cb15c36bc35"
+        },
+        {
+          "id": "33e8e96e-09c3-4c76-9f72-8a09a2364116",
+          "card": "625a41a4-d2cb-491c-9854-96d87da9908b"
+        },
+        {
+          "id": "12729e00-1ebe-4f60-b542-28a7f7a19a93",
+          "card": "b04f6ae5-ec63-4c01-92f3-68793d900685"
+        },
+        {
+          "id": "8a0ab6ec-aa7b-47e0-9754-8acefe839a7e",
+          "card": "620f95ae-70ae-46e2-a2f2-ef0dd17b47d9"
+        },
+        {
+          "id": "96c24d8a-0482-4b11-9d7f-aaa443ad3f93",
+          "card": "f37e1607-d402-443b-b124-1d68beb23c8e"
+        },
+        {
+          "id": "77ed7590-c4e8-4192-8ec8-45d7a10bbc47",
+          "card": "1b5c3c20-02ce-41be-a82a-c58234cb2611"
+        },
+        {
+          "id": "1884090d-11f7-496a-8202-2d9ce8ebd62b",
+          "card": "ad224781-11a5-4e01-b098-57ae3380e324"
+        },
+        {
+          "id": "16ecec66-0d72-4fee-8cf7-7180537b6885",
+          "card": "396e2e7a-4f29-4de6-85fb-b4f327d45595"
+        },
+        {
+          "id": "26268b7b-302c-4284-a651-fca54ea9ff29",
+          "card": "4c745865-37ec-4873-bf8f-e0d3d200fd68"
+        },
+        {
+          "id": "f928608f-c5ab-4be7-9ccc-c21d8b23eb1d",
+          "card": "e12cd4da-c3fe-4214-8b0f-78488c044b2f"
+        },
+        {
+          "id": "f7a3557f-87f4-4723-b1c6-abf99ca996e4",
+          "card": "901e0348-03d5-474d-935f-09862ff98533"
+        },
+        {
+          "id": "ae69e8cc-6aa0-46af-b806-9bb904cb0318",
+          "card": "4a76fdb8-1bc3-490d-bba7-21007a6dba9d"
+        },
+        {
+          "id": "a2bafb7a-ed41-44f9-9d3f-856520c9d049",
+          "card": "3b2a5415-eb2b-4fa5-836f-a022e9788a51"
+        },
+        {
+          "id": "2240f897-1e1d-4096-9e45-6e75e11eadd6",
+          "card": "5e6dde30-4537-451d-9796-65a124b96d5c"
+        },
+        {
+          "id": "06e24f22-27f6-46ac-bb32-8032d6a56531",
+          "card": "2d72499e-5364-4b74-ba44-b22de622e531"
+        },
+        {
+          "id": "90486a89-8049-4aa3-8801-db0274991270",
+          "card": "d3487c32-e929-4589-aca5-d62cc31a0af6"
+        },
+        {
+          "id": "34cc548d-5b67-4efe-8c7d-be1a27d4f2d8",
+          "card": "1e92e79c-d160-4c1a-840d-31bf64c436b3"
+        },
+        {
+          "id": "6d1b8a25-048e-490f-b670-28379f0a7a9b",
+          "card": "0eeb8101-d79b-454e-b366-d15b393ec33d"
+        },
+        {
+          "id": "a7e8ce64-39d6-41ff-b809-b8beba4edb91",
+          "card": "ae572b16-8e80-4b8c-95a9-fc01ee7425f2"
+        },
+        {
+          "id": "e81152f1-510e-41bb-ad7e-d732764cafed",
+          "card": "59cecdb3-367c-4720-976f-f08586451bf9"
+        },
+        {
+          "id": "47afba40-2086-46ee-93c4-ac506e416293",
+          "card": "7976c835-233a-444a-978a-211cc9f182e4"
+        },
+        {
+          "id": "2ea87c5b-3d32-4de6-90a2-fb84855fac81",
+          "card": "b8c56540-40a4-42c3-81e0-63b78d15fe81"
+        },
+        {
+          "id": "f3ddfcb6-8628-46dc-b10a-bb2aa9938357",
+          "card": "64c3bacc-0162-42ae-a1da-f946c01aecc1"
+        },
+        {
+          "id": "07d162b7-bfdc-4386-bf24-5bc250a719ea",
+          "card": "7041a183-8816-4f51-a75b-96ab34e416bc"
+        },
+        {
+          "id": "e4ba68a1-31c8-4eb1-935a-184b0a6baf13",
+          "card": "4aa89647-24df-4e88-b690-f88848a0f614"
+        },
+        {
+          "id": "b1f483b8-7729-44e4-87c6-6be3732c5931",
+          "card": "f2863bfa-cc7b-442c-954f-170f59ee0902"
+        },
+        {
+          "id": "3a50107c-b1d4-4f7f-8108-fb4026cace50",
+          "card": "46cf41f4-52b8-44f2-9c7a-7e48b16a4d4b"
+        },
+        {
+          "id": "38d53ddc-4672-4593-8a97-5f48c58eae12",
+          "card": "5c7bcf30-36ab-41e8-8075-4884058225de"
+        },
+        {
+          "id": "b87efadc-6bb6-4596-ba9b-79e4734f24e7",
+          "card": "6fa62f73-4e94-49b8-85b6-0d63a8134ba5"
+        },
+        {
+          "id": "fcc3bbc2-efd2-437c-bec4-6beb3eda4ddc",
+          "card": "61c06442-cddf-4d39-8751-036b815a0a81"
+        },
+        {
+          "id": "35086c41-92b3-44d5-8e2b-9588fbe70666",
+          "card": "32eecd35-a8f9-4d12-b859-63130be03bad"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Seething Hot Supernova Dragon",
+      "id": 1219843
+    }
+  }
+}

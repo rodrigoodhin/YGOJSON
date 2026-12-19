@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "0493872a-8ec1-4d32-a420-cb33d2c0c1a2",
+  "name": {
+    "en": "Yu-Gi-Oh! Tag Force GX Endless Tag Duel promotional card",
+    "ja": "\u904a\u622f\u738b \uff34\uff21\uff27 \uff26\uff2f\uff32\uff23\uff25 \uff27\uff38 \u30a8\u30f3\u30c9\u30ec\u30b9\u30bf\u30c3\u30b0\u30c7\u30e5\u30a8\u30eb \u540c\u68b1\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "TFGX-JPB",
+      "date": "2027-02-16",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "9f675e95-1b16-409a-800a-d38e129fa5c1",
+          "card": "631851b1-0dd7-4752-bde3-a5caf34ffc24",
+          "suffix": "01",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Tag Force GX Endless Tag Duel promotional card",
+      "id": 1240070
+    }
+  }
+}

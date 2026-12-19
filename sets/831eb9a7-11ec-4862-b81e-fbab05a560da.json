@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "831eb9a7-11ec-4862-b81e-fbab05a560da",
+  "date": "2026-08-05",
+  "name": {
+    "en": "Zero to Future"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/1/11/Zero_to_Future-Card_Case-Master_Duel.png",
+      "cards": [
+        {
+          "id": "7f2643f9-00c3-48d1-98cf-dd2ad4281e86",
+          "card": "9f6a6ac4-7112-4adb-8679-6dbf3a093298"
+        },
+        {
+          "id": "4d5e5896-5e19-4b80-9153-ce368b7b27cc",
+          "card": "b2d865fe-da63-4247-bd6b-f02dbb2cbef3"
+        },
+        {
+          "id": "e010f8fb-992c-4dc4-9edb-3d78115fe011",
+          "card": "df75f3f4-aa0a-4916-baa2-046056dce007"
+        },
+        {
+          "id": "efa49fa3-d695-432b-9ebf-2ca8848ecb39",
+          "card": "7418439c-a324-44dc-b9f7-492349f5df3c"
+        },
+        {
+          "id": "2c3b1f79-b51c-4643-9a15-be247c3675b2",
+          "card": "e09667e1-ee3e-47c7-a6a2-d6e09adaccc1"
+        },
+        {
+          "id": "f7bb573d-6545-4eae-b87e-837d506c0895",
+          "card": "6e46f90f-cca1-47da-9997-5e15ddea9c9f"
+        },
+        {
+          "id": "1c0866f6-0127-4141-a25c-c4bd9a4b2d2a",
+          "card": "7b9d8215-1bdf-408b-a81c-e26608fc5238"
+        },
+        {
+          "id": "f5ae7c7f-4dd1-480c-a0a7-218a35682fe6",
+          "card": "644bf7fb-57dc-4c82-a7c3-cef8b22a687d"
+        },
+        {
+          "id": "989e4e2c-c065-4dee-a0cf-df4d2e7f0b0d",
+          "card": "ca727aee-9adc-427e-bf3f-67f23247a891"
+        },
+        {
+          "id": "83147779-8488-4e7f-aa19-b816f421366c",
+          "card": "c1c51a49-c966-41d3-a9fd-e3cb2d72bda9"
+        },
+        {
+          "id": "0ea1a4f9-c20b-4dcc-a9cd-2243bf0acb94",
+          "card": "4bda4dcc-d7dd-424d-9557-98982a09f354"
+        },
+        {
+          "id": "9084ccea-75a4-42b5-bea3-e8d8b0365dfb",
+          "card": "aa0d83a4-0d16-4966-ac58-545e798b1063"
+        },
+        {
+          "id": "ec9d9955-a5b0-4492-ad1f-ad7ceae98f8e",
+          "card": "2c3b473d-e344-412b-a107-c23fc1974e59"
+        },
+        {
+          "id": "fa76cabf-b0d1-4108-bb52-87bcb97db052",
+          "card": "362036a8-8dd5-4156-931e-d919be5a8c09"
+        },
+        {
+          "id": "80b8d097-07bd-4984-ad0a-9cb28814ea2d",
+          "card": "cb55854e-b1d6-46c4-af63-3d928e78e638"
+        },
+        {
+          "id": "73315bde-4749-40e5-914b-d9ce0c3f7ad7",
+          "card": "62bd29ff-4d15-4ffd-98d1-871365407e87"
+        },
+        {
+          "id": "173ec4cf-4b95-4a1a-809e-bc91c76255ce",
+          "card": "0438112a-cee6-4931-a939-9038a4f97771"
+        },
+        {
+          "id": "05d1a190-f43f-43ea-870f-c0ba6a9011ff",
+          "card": "c1acd45f-c292-4970-a1ae-2bd477502c87"
+        },
+        {
+          "id": "d5a50133-a41a-4d2e-beed-55c6d454a951",
+          "card": "1e7a96cf-9413-44c8-bf70-31d89fbd5ba9"
+        },
+        {
+          "id": "900d1dc1-4bf0-418e-9329-9e863e566ea2",
+          "card": "a9c27189-19a1-4d2a-8e5a-4cc73d2f1f10"
+        },
+        {
+          "id": "fcc9112c-8868-4393-9cd9-75eab033314b",
+          "card": "28c0dc23-c020-4aa8-b92a-206419b66204"
+        },
+        {
+          "id": "303adf0d-6f5c-4a58-871c-d30744957e67",
+          "card": "c2e1b77c-8a38-4a26-8274-e8d6aea7e776"
+        },
+        {
+          "id": "505f7220-5239-4b24-af2f-2e56fadd891f",
+          "card": "a6d2e1f1-7900-42e8-bc17-9a1ab5240e86"
+        },
+        {
+          "id": "06dc819f-d4f8-4e01-980d-ea214d2b4a82",
+          "card": "6adb1d22-12b6-4613-b624-e580a3e8ec4b"
+        },
+        {
+          "id": "5302c5c8-d87f-46db-8206-17e0767275c7",
+          "card": "1460f333-60cf-4919-8999-6828e3b358fe"
+        },
+        {
+          "id": "8e285644-0e51-4460-b4c0-bc78d10e364f",
+          "card": "050e5d17-c8e1-42c1-8c3a-3f9435f1f774"
+        },
+        {
+          "id": "bcc3f893-6e94-4191-8ff4-3958a3a3ca1c",
+          "card": "0f707cd8-a163-4325-8bf4-e23550598846"
+        },
+        {
+          "id": "a6aa7db0-71c1-4fb4-a167-4fc343b5e60b",
+          "card": "89eef4fa-d091-4608-b72a-beca496cf8a8"
+        },
+        {
+          "id": "bdcb2099-f559-4162-b001-80f31e1ea88d",
+          "card": "cc2a06b6-929a-4aa3-abf1-6575da6d22fc"
+        },
+        {
+          "id": "a7048d8d-c274-4fca-8407-b1c96003f92d",
+          "card": "4a3d9afa-2ba3-4e90-8b7c-a01ea78b4dfb"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Zero to Future",
+      "id": 1209597
+    }
+  }
+}

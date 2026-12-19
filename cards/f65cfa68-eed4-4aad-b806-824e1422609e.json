@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "f65cfa68-eed4-4aad-b806-824e1422609e",
+  "text": {
+    "en": {
+      "name": "Rainbow Spider",
+      "effect": "If this card is Normal Summoned: You can Special Summon 1 Level 4 Insect monster from your hand or GY. You can banish this card from your GY, then target 1 Insect Xyz Monster you control; detach 1 material from that monster you control, and if you do, Special Summon from your Extra Deck, 1 \"Number\" monster that is 1 Rank higher than that monster, by using it as material (this is treated as an Xyz Summon, transfer its materials), also you cannot Special Summon for the rest of this turn. You can only use each effect of \"Rainbow Spider\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30ec\u30a4\u30f3\u30dc\u30fc\u30fb\u30b9\u30d1\u30a4\u30c0\u30fc"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "insect",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 1700,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "120068d2-9bfa-4bf3-9120-fbaaa671b2ae",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465012.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465012.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Rainbow Spider",
+        "id": 1242307
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465012,
+      "name": "rainbow-spider-16096"
+    }
+  },
+  "series": [
+    "d05a5140-5b4a-48b0-b7e1-9135c38aa926"
+  ]
+}

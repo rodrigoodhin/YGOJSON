@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "95defbb5-eb2e-4e24-969d-abbb60441274",
+  "text": {
+    "en": {
+      "name": "Finger Game",
+      "effect": "Each player places 2 cards from their Deck on top of their Deck in any order, then they declare a number from 0 to 4, then they excavate the top 2 cards of their Deck. The player(s) whose declared number is the same as the number of monsters among all 4 excavated cards adds 1 of their excavated cards to their hand, also they place the other on the bottom of their Deck. The player(s) whose declared number is not the same places their excavated cards on the bottom of their Deck in any order. You can only activate 1 \"Finger Game\" per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u5343\u624b\u904a\u3073"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "6efdad8d-23fd-4544-8a55-5f3dd70c65b9",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100464005.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100464005.jpg"
+    }
+  ],
+  "sets": [
+    "26f63162-db2a-4967-954a-dd50cb420a30"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Finger Game",
+        "id": 1239869
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100464005,
+      "name": "finger-game-16063"
+    }
+  },
+  "series": []
+}

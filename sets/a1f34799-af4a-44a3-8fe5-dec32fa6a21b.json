@@ -1,0 +1,298 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "a1f34799-af4a-44a3-8fe5-dec32fa6a21b",
+  "name": {
+    "en": "Collectible Tins 2006 Wave 1",
+    "fr": "Bo\u00eetes \u00e0 Collectionner 2006 Vague 1",
+    "de": "Sammel-Tins 2006 Wave 1",
+    "it": "Tins da Collezione 2006 Emissione 1"
+  },
+  "locales": {
+    "de": {
+      "language": "de",
+      "prefix": "CT03-DE",
+      "date": "2006-09-11",
+      "cardImages": {
+        "limited": {
+          "565159a3-d305-4e6b-8c1d-89336bf63ff8": "https://img.yugipedia.com/5/54/ElementalHERONeos-CT03-DE-ScR-LE.jpg",
+          "fa9e6548-e3b6-4fc6-8854-36fb75ce0690": "https://img.yugipedia.com/b/bf/CyberDragon-CT03-DE-ScR-LE.jpg",
+          "880f8493-5460-4661-8c1c-d82eb7d7fe18": "https://img.yugipedia.com/9/95/RavielLordofPhantasms-CT03-DE-ScR-LE.jpg"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "880f8493-5460-4661-8c1c-d82eb7d7fe18": {
+            "image": "https://img.yugipedia.com/9/95/RavielLordofPhantasms-CT03-DE-ScR-LE.jpg"
+          },
+          "fa9e6548-e3b6-4fc6-8854-36fb75ce0690": {
+            "image": "https://img.yugipedia.com/b/bf/CyberDragon-CT03-DE-ScR-LE.jpg"
+          },
+          "565159a3-d305-4e6b-8c1d-89336bf63ff8": {
+            "image": "https://img.yugipedia.com/5/54/ElementalHERONeos-CT03-DE-ScR-LE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          25503000
+        ]
+      }
+    },
+    "en": {
+      "language": "en",
+      "prefix": "CT03-EN",
+      "date": "2006-09-11",
+      "image": "https://img.yugipedia.com/4/4a/CT03-PromoEN-Ver1.png",
+      "cardImages": {
+        "limited": {
+          "aa7aa6d2-aa19-47c3-95df-e327faf6e729": "https://img.yugipedia.com/a/ad/ElementalHERONeos-CT03-EN-ScR-LE.png",
+          "2f5d8e89-34be-4553-8f2b-506db82a2401": "https://img.yugipedia.com/3/38/CyberDragon-CT03-EN-ScR-LE.png",
+          "15b27818-8a72-48e5-b804-79b4d2b879b4": "https://img.yugipedia.com/9/9e/RavielLordofPhantasms-CT03-EN-ScR-LE.png"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "2f5d8e89-34be-4553-8f2b-506db82a2401": {
+            "image": "https://img.yugipedia.com/3/38/CyberDragon-CT03-EN-ScR-LE.png"
+          },
+          "aa7aa6d2-aa19-47c3-95df-e327faf6e729": {
+            "image": "https://img.yugipedia.com/a/ad/ElementalHERONeos-CT03-EN-ScR-LE.png"
+          },
+          "15b27818-8a72-48e5-b804-79b4d2b879b4": {
+            "image": "https://img.yugipedia.com/9/9e/RavielLordofPhantasms-CT03-EN-ScR-LE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          15503000
+        ]
+      }
+    },
+    "it": {
+      "language": "it",
+      "prefix": "CT03-IT",
+      "date": "2006-09-11",
+      "cardImages": {
+        "limited": {
+          "e4ec6f88-38ab-43e6-b11a-6323e1d9398c": "https://img.yugipedia.com/a/aa/ElementalHERONeos-CT03-IT-ScR-LE.png",
+          "e7210a3c-f8f1-46d0-883a-73da8b2d4605": "https://img.yugipedia.com/0/04/CyberDragon-CT03-IT-ScR-LE.png",
+          "62bf8a94-8533-45d9-b462-660afbfd9391": "https://img.yugipedia.com/8/86/RavielLordofPhantasms-CT03-IT-ScR-LE.png"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "62bf8a94-8533-45d9-b462-660afbfd9391": {
+            "image": "https://img.yugipedia.com/8/86/RavielLordofPhantasms-CT03-IT-ScR-LE.png"
+          },
+          "e7210a3c-f8f1-46d0-883a-73da8b2d4605": {
+            "image": "https://img.yugipedia.com/0/04/CyberDragon-CT03-IT-ScR-LE.png"
+          },
+          "e4ec6f88-38ab-43e6-b11a-6323e1d9398c": {
+            "image": "https://img.yugipedia.com/a/aa/ElementalHERONeos-CT03-IT-ScR-LE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          45503000
+        ]
+      }
+    },
+    "fr": {
+      "language": "fr",
+      "prefix": "CT03-FR",
+      "date": "2006-09-11",
+      "cardImages": {
+        "limited": {
+          "80fa9fc2-0338-41a6-9851-cb18caf8fa7d": "https://img.yugipedia.com/d/d7/ElementalHERONeos-CT03-FR-ScR-LE.jpg",
+          "4cdd0690-c091-42a1-8c74-887841af8789": "https://img.yugipedia.com/2/22/CyberDragon-CT03-FR-ScR-LE.jpg",
+          "867a56d6-9370-4303-92b5-1b0092d7f794": "https://img.yugipedia.com/8/87/RavielLordofPhantasms-CT03-FR-ScR-LE.jpg"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "867a56d6-9370-4303-92b5-1b0092d7f794": {
+            "image": "https://img.yugipedia.com/8/87/RavielLordofPhantasms-CT03-FR-ScR-LE.jpg"
+          },
+          "4cdd0690-c091-42a1-8c74-887841af8789": {
+            "image": "https://img.yugipedia.com/2/22/CyberDragon-CT03-FR-ScR-LE.jpg"
+          },
+          "80fa9fc2-0338-41a6-9851-cb18caf8fa7d": {
+            "image": "https://img.yugipedia.com/d/d7/ElementalHERONeos-CT03-FR-ScR-LE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          35503000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "de"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "565159a3-d305-4e6b-8c1d-89336bf63ff8",
+          "card": "bda59be9-3aaa-44e9-8aa6-11e06c1bfffa",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "fa9e6548-e3b6-4fc6-8854-36fb75ce0690",
+          "card": "77bc0807-d7fc-461d-98dc-ea23a2acc6fa",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "880f8493-5460-4661-8c1c-d82eb7d7fe18",
+          "card": "1b627728-07d7-4357-a818-6d15e23ccb58",
+          "suffix": "003",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "image": "https://img.yugipedia.com/4/4a/CT03-PromoEN-Ver1.png",
+      "cards": [
+        {
+          "id": "aa7aa6d2-aa19-47c3-95df-e327faf6e729",
+          "card": "bda59be9-3aaa-44e9-8aa6-11e06c1bfffa",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "2f5d8e89-34be-4553-8f2b-506db82a2401",
+          "card": "77bc0807-d7fc-461d-98dc-ea23a2acc6fa",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "15b27818-8a72-48e5-b804-79b4d2b879b4",
+          "card": "1b627728-07d7-4357-a818-6d15e23ccb58",
+          "suffix": "003",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "it"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "e4ec6f88-38ab-43e6-b11a-6323e1d9398c",
+          "card": "bda59be9-3aaa-44e9-8aa6-11e06c1bfffa",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "e7210a3c-f8f1-46d0-883a-73da8b2d4605",
+          "card": "77bc0807-d7fc-461d-98dc-ea23a2acc6fa",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "62bf8a94-8533-45d9-b462-660afbfd9391",
+          "card": "1b627728-07d7-4357-a818-6d15e23ccb58",
+          "suffix": "003",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "fr"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "distrobution": "43329e51-6189-4a7b-923b-c97f943f9c10",
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "80fa9fc2-0338-41a6-9851-cb18caf8fa7d",
+          "card": "bda59be9-3aaa-44e9-8aa6-11e06c1bfffa",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "4cdd0690-c091-42a1-8c74-887841af8789",
+          "card": "77bc0807-d7fc-461d-98dc-ea23a2acc6fa",
+          "suffix": "002",
+          "rarity": "secret"
+        },
+        {
+          "id": "867a56d6-9370-4303-92b5-1b0092d7f794",
+          "card": "1b627728-07d7-4357-a818-6d15e23ccb58",
+          "suffix": "003",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Collectible Tins 2006 Wave 1",
+      "id": 497847
+    }
+  }
+}

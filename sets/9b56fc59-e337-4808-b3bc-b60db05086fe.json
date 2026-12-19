@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "9b56fc59-e337-4808-b3bc-b60db05086fe",
+  "name": {
+    "en": "Winner's Pack 2026 Vol.4",
+    "ja": "\u30a6\u30a3\u30ca\u30fc\u30ba\u30d1\u30c3\u30af \uff12\uff10\uff12\uff16 \uff36\uff4f\uff4c\uff0e\uff14"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "26WP-JP",
+      "date": "2027-01-01",
+      "image": "https://img.yugipedia.com/c/c1/26WP-BoosterJP-Vol4.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/c/c1/26WP-BoosterJP-Vol4.png",
+      "cards": [
+        {
+          "id": "4323defa-4eeb-4c25-9cc9-85efefe6f112",
+          "card": "c0d6c2ef-695f-412e-a3c3-d13303500fdd",
+          "suffix": "401",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "6f0f1f57-d944-4288-afc9-0da36966285c",
+          "card": "51b06d60-feba-44af-bf8d-b5769963141b",
+          "suffix": "402",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "140db9d8-447d-4ead-868e-2241b972c78d",
+          "card": "c4cf584a-ea1d-47ee-abad-e27c220e3012",
+          "suffix": "403",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "05ade64d-d5dd-4817-9f5c-60fd9fdeb3ec",
+          "card": "101dd25c-d85d-4952-961a-bf8c07f32c74",
+          "suffix": "404",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "0bb6eedd-ed6e-4f7a-b1ad-03ccb8f81d06",
+          "card": "54b06cb1-c896-4c91-b182-6acd056d3d51",
+          "suffix": "405",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Winner's Pack 2026 Vol.4",
+      "id": 1250484
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "40df2940-38ca-4700-ba23-8edaca7081e1",
+  "name": {
+    "en": "Creation Pack 14 +1 Bonus Pack"
+  },
+  "locales": {
+    "ae": {
+      "language": "ae",
+      "prefix": "CR14-AES",
+      "date": "2026-12-26",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "ae"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "fd058ec9-c709-485e-ab41-5871cc3be09a",
+          "card": "7fc8d6af-ecd7-4451-917f-dee9ef3388a0",
+          "suffix": "01",
+          "rarity": "prismaticsecret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Creation Pack 14 +1 Bonus Pack",
+      "id": 1249574
+    }
+  }
+}

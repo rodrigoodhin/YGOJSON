@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "3c0a445a-9bcf-4bc6-b484-e47c9e40333f",
+  "name": {
+    "en": "Official Tournament Store Program promotional card"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "image": "https://img.yugipedia.com/d/d4/OTSProgram-Items.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/d/d4/OTSProgram-Items.png",
+      "cards": [
+        {
+          "id": "79aab253-aec6-46aa-90eb-c68b141d56c2",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Official Tournament Store Program promotional card",
+      "id": 1203580
+    }
+  }
+}

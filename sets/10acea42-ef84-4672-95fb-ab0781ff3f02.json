@@ -1,0 +1,124 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "10acea42-ef84-4672-95fb-ab0781ff3f02",
+  "name": {
+    "en": "Duelist Exchange Meeting August 2024 promotional cards",
+    "ko": "\ub4c0\uc5bc\ub9ac\uc2a4\ud2b8 \uad50\ub958\ud68c"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "ASTK-KR",
+      "date": "2024-08-10",
+      "image": "https://img.yugipedia.com/e/e2/ASTK-PromoKR.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/e/e2/ASTK-PromoKR.png",
+      "cards": [
+        {
+          "id": "fe2b56b2-ddc2-43a5-bf80-8fd25ba61a10",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "001",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "60666329-9034-4db1-a86b-b125d2c6d55f",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "002",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "edca1168-3241-41a4-b8cb-4cb81ab43675",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "003",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d703fcae-fe8e-42d2-a72a-b173acb57fe4",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "004",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "4df01ffc-0719-4a92-9971-54886e12eb0a",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "005",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "6dc15d95-91f5-4455-bbed-f1bb10fa6c37",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "006",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "e4571680-23fb-49b1-a141-bdabd1150d52",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "007",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "5578354e-8461-4eff-b325-39d6673da5f8",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "008",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "2e97ecf4-e705-40a9-8f26-8abf73cee865",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "009",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "14f2cf09-1cf2-4d91-93e7-4f8b212a8cef",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "010",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "1d887908-ef95-40e0-bb15-20a65b6405ba",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "011",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "3dea8eb0-2a20-4031-801f-cf13cc4fc54d",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "012",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Duelist Exchange Meeting August 2024 promotional cards",
+      "id": 1076219
+    }
+  }
+}

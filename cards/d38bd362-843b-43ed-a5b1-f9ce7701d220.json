@@ -1,0 +1,69 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "d38bd362-843b-43ed-a5b1-f9ce7701d220",
+  "text": {
+    "en": {
+      "name": "???",
+      "effect": "This card is used as a placeholder in tournament deck profiles. The card(s) were intentionally left unrevealed by the player."
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "1a30ce05-1612-440d-a1fd-0d7e997dd8ce",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694341.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694341.jpg"
+    },
+    {
+      "id": "f0b7cf32-bb94-4d13-aa44-8f0ae083434a",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694343.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694343.jpg"
+    },
+    {
+      "id": "f25c319c-7aa0-43bc-be2f-73f212b1bc72",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694344.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694344.jpg"
+    },
+    {
+      "id": "4c38726f-6339-42e9-8381-0074fa76e751",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694345.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694345.jpg"
+    },
+    {
+      "id": "a9808d6a-8f2f-4a21-aa70-e544b72cdfd6",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694346.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694346.jpg"
+    },
+    {
+      "id": "391000ab-d2e6-446b-9db2-087068853f54",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694347.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694347.jpg"
+    },
+    {
+      "id": "de591722-3458-4de7-8bbd-d51e6dd0d99e",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694342.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694342.jpg"
+    },
+    {
+      "id": "89ba4e99-d795-4e40-b29f-84c650f9cfaf",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694348.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694348.jpg"
+    },
+    {
+      "id": "206acfb1-6402-477e-957e-5e797e08027a",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/149694349.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/149694349.jpg"
+    }
+  ],
+  "sets": [],
+  "legality": {},
+  "externalIDs": {
+    "ygoprodeck": {
+      "id": 149694341,
+      "name": "placeholder-15961"
+    }
+  },
+  "series": []
+}

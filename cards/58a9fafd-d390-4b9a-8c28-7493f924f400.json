@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "58a9fafd-d390-4b9a-8c28-7493f924f400",
+  "text": {
+    "en": {
+      "name": "Black Shasta",
+      "effect": "If this card is in your hand and you control a Normal Monster or a Dinosaur monster: You can Special Summon this card. If this card is destroyed by battle or card effect and sent to the GY: You can equip this card to 1 face-up monster on the field as an Equip Spell with these effects.\n\u25cf The equipped monster loses 2400 ATK.\n\u25cf If the equipped monster has 2500 or more original ATK, neither player can activate its effects.\nYou can only use each effect of \"Black Shasta\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u6697\u9ed2\u6d77\u7570"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "water",
+  "type": "dinosaur",
+  "classifications": [
+    "effect"
+  ],
+  "level": 6,
+  "atk": 1200,
+  "def": 1200,
+  "passwords": [],
+  "images": [
+    {
+      "id": "482ba3b9-b29e-4b59-8370-efd21b3d620d",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100464002.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100464002.jpg"
+    }
+  ],
+  "sets": [
+    "26f63162-db2a-4967-954a-dd50cb420a30"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Black Shasta",
+        "id": 1239865
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100464002,
+      "name": "black-shasta-16059"
+    }
+  },
+  "series": []
+}

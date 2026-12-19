@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "a427dcdb-cc1b-433a-ae2d-41882e1cabc8",
+  "text": {
+    "en": {
+      "name": "Ancient Dragon Priestess",
+      "effect": "1 Fusion, Synchro, Xyz, or Link Monster + 1 Spellcaster monster\n(This card is always treated as an \"Invoked\" and \"Magistus\" card.)\nIf this card is Fusion Summoned: You can activate this effect; until the end of this turn, all face-up monsters your opponent currently controls lose 1800 ATK, also negate their effects. You can banish this card from your GY, then target 1 \"Magistus\" or \"Aleister\" monster in your GY; Special Summon it. You can only use each effect of \"Ancient Dragon Priestess\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u53e4\u306e\u7adc\u306e\u5deb\u5973"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "monsterCardTypes": [
+    "fusion"
+  ],
+  "type": "spellcaster",
+  "classifications": [
+    "effect",
+    "tuner"
+  ],
+  "level": 8,
+  "atk": 2800,
+  "def": 2800,
+  "passwords": [],
+  "images": [
+    {
+      "id": "3482f2f2-7d0f-4e77-b158-a68ec0a4a184",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465018.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465018.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Ancient Dragon Priestess",
+        "id": 1242334
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465018,
+      "name": "ancient-dragon-priestess-16089"
+    }
+  },
+  "series": []
+}

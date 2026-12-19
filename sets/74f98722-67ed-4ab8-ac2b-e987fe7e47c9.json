@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "74f98722-67ed-4ab8-ac2b-e987fe7e47c9",
+  "name": {
+    "en": "Duelist Card Protector: Black Luster Soldier - Soldier of Light and Darkness"
+  },
+  "locales": {
+    "ae": {
+      "language": "ae",
+      "prefix": "26YC-AEH",
+      "date": "2027-01-23",
+      "image": "https://img.yugipedia.com/archive/0/01/20261106195955%2126YCH1-PromoAE.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "ae"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/archive/0/01/20261106195955%2126YCH1-PromoAE.png",
+      "cards": [
+        {
+          "id": "a8ae48ac-6c52-4683-b1ac-ca00fe87163b",
+          "card": "7e031f67-75ee-4418-bf14-6ef65b3144a8",
+          "suffix": "01",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Duelist Card Protector: Black Luster Soldier - Soldier of Light and Darkness",
+      "id": 1239560
+    }
+  }
+}

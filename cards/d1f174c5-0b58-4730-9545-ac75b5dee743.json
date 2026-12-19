@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "d1f174c5-0b58-4730-9545-ac75b5dee743",
+  "text": {
+    "en": {
+      "name": "Cyber Thuban",
+      "effect": "Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by banishing 1 \"Cyber\" Spell/Trap from your GY. If this card is Special Summoned: You can add 1 Machine \"Cyber\" monster from your Deck to your hand, except \"Cyber Thuban\". If this card is sent to the GY: You can activate this effect; your opponent cannot activate cards or effects when you Special Summon a Level 10 LIGHT Machine monster(s) this turn. You can only use each effect of \"Cyber Thuban\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30b5\u30a4\u30d0\u30fc\u30fb\u30c4\u30d0\u30fc\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "machine",
+  "classifications": [
+    "effect"
+  ],
+  "level": 5,
+  "atk": 2100,
+  "def": 1000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "b2d20e50-56fb-46ba-a56b-5f6452385196",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465005.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465005.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Cyber Thuban",
+        "id": 1235911
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100465005,
+      "name": "cyber-thuban-16106"
+    }
+  },
+  "series": []
+}

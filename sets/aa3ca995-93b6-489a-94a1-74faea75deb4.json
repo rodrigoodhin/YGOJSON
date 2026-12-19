@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "aa3ca995-93b6-489a-94a1-74faea75deb4",
+  "date": "2026-12-04",
+  "name": {
+    "en": "Blazing Cycle of Rebirth"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/b/b1/Blazing_Cycle_of_Rebirth-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "30c83c92-98fb-4d72-bdfb-e291bd3a0778",
+          "card": "9edc590e-a48c-441c-8b5a-0644c28ba0f7"
+        },
+        {
+          "id": "ba6a53b3-7263-4c0a-b26e-2827c1ed3d85",
+          "card": "1fb66f88-3eb6-4c35-a787-dcc8585da61c"
+        },
+        {
+          "id": "625b2a23-7da2-461a-8641-0e38ef74a2e5",
+          "card": "e74e4178-f085-44be-b9da-de144936e6bc"
+        },
+        {
+          "id": "2ab231ac-8e68-47b5-a94e-405a38052f23",
+          "card": "8a9217d0-0001-40dc-81eb-169e0558ea60"
+        },
+        {
+          "id": "e7a6639f-993d-47aa-a75c-9b5cce672871",
+          "card": "681048e7-7763-4878-a2c3-0566061c5329"
+        },
+        {
+          "id": "1afd8c64-9587-4a9c-91b9-3d718de6fec6",
+          "card": "28d009cd-3f7e-48cd-acab-c90d909f84a7"
+        },
+        {
+          "id": "386fd92f-c1bf-4ddc-9e9a-cb7a514ace1b",
+          "card": "47c28551-38c5-4601-8590-a2e6bec025cc"
+        },
+        {
+          "id": "7a1628be-e30b-4c16-a128-f5750979fc97",
+          "card": "dfa978c5-70b6-4d3d-8df7-ebdc4c805326"
+        },
+        {
+          "id": "a29186d1-7634-44e3-b5fa-f10572e4c40f",
+          "card": "c7c240ba-6644-402e-bddd-1db3e190790f"
+        },
+        {
+          "id": "9673eccb-fcf3-4f52-bf86-2099ada3a358",
+          "card": "be4b465c-b358-4553-b2a5-098a6f0ecb2f"
+        },
+        {
+          "id": "bed8098e-30d5-463f-b432-bbcb283d4c61",
+          "card": "a83a3254-a282-4c9f-b8d6-37f020956a94"
+        },
+        {
+          "id": "c4b2925c-08c4-4a3c-b69a-aeb2920ef7b0",
+          "card": "0d6810a3-834c-493b-a104-05164f73bbff"
+        },
+        {
+          "id": "833c4c34-a55b-41bf-bce3-57e7ad85a046",
+          "card": "9d37456e-ce93-42b5-a9d8-51486edfb3c0"
+        },
+        {
+          "id": "fdb74dab-c272-4f95-a9f0-8da15d50b363",
+          "card": "c24cc21a-6a3e-4563-ab39-504d9fe545b4"
+        },
+        {
+          "id": "49cd5d25-e658-498e-9085-c3ab6a35ba88",
+          "card": "65538792-fa68-41bc-ba99-df8d9fb1a209"
+        },
+        {
+          "id": "a08ad67d-6060-4bcd-922f-75a697ae58db",
+          "card": "9cf4aa92-a1e3-47b0-a58a-ba7ee65f24a1"
+        },
+        {
+          "id": "11605685-23ea-4b89-9b66-807d826ea28e",
+          "card": "388c8317-614b-4e94-bd01-0d01f314e22f"
+        },
+        {
+          "id": "83106504-6392-4fc3-b298-061c61c3abf9",
+          "card": "cdff3b8c-6aaa-41bc-80bf-1d1788ba4104"
+        },
+        {
+          "id": "a84b006d-f0d4-4688-b29d-b0debf5d5d4f",
+          "card": "96f33f57-c35d-465e-aedb-a78b982e6fce"
+        },
+        {
+          "id": "b795048a-d8d0-4b5e-9240-3f8a8cd00b30",
+          "card": "a7a6e818-7f8f-4bd2-af07-9050fb12008a"
+        },
+        {
+          "id": "83bc1682-1149-4488-99f8-d9b8c667e3a2",
+          "card": "64373eb9-b0d1-4d8b-ac79-3eee973a1de7"
+        },
+        {
+          "id": "35652427-46ad-4ecd-9cab-d228e4e59b31",
+          "card": "8c6716fa-673a-47db-aeeb-fa891ffdc7b3"
+        },
+        {
+          "id": "de03191a-26c2-4c23-980f-d77fd9c956a6",
+          "card": "162665c1-266a-4e47-8f7a-d17ec9ca6ae6"
+        },
+        {
+          "id": "9c475329-5af6-4c03-972a-509a4ef48e9a",
+          "card": "46c3a0fd-89d0-4742-baca-28e2673a4af5"
+        },
+        {
+          "id": "31546d4a-41fc-4f2a-8d45-e5ed807c2b29",
+          "card": "a8e4d209-13ba-4561-a5ff-6e3438865e07"
+        },
+        {
+          "id": "dbe49753-4976-46dc-9a1e-9d6213da7de4",
+          "card": "7bf882f3-d94e-42f6-9be4-2fec916c529f"
+        },
+        {
+          "id": "0083c1cb-68c5-4d23-98f0-71d4722decc6",
+          "card": "6d08851f-cf54-475b-a4ab-c5306bc475ca"
+        },
+        {
+          "id": "0e4d524e-3aee-4929-8110-c9908af92c05",
+          "card": "a96ef12c-1f10-49dd-8ff6-37dfddbc15b8"
+        },
+        {
+          "id": "b455f548-beea-47f4-b0ed-6bd5fd188a9b",
+          "card": "dfeaa9ec-4a71-41da-8f8c-4d663a169b9f"
+        },
+        {
+          "id": "16e8981c-eb51-4900-867f-281bf78fabdf",
+          "card": "b510d2bb-1868-49ca-ac27-4318f18ac058"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Blazing Cycle of Rebirth",
+      "id": 1245287
+    }
+  }
+}

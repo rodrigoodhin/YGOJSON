@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "271d6152-f5d1-496c-87f4-1ce4eb662a3e",
+  "text": {
+    "en": {
+      "name": "The Ka Duos",
+      "official": false
+    },
+    "ja": {
+      "name": "\u7cbe\u970a\u30c7\u30e5\u30aa\u30b9"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "classifications": [
+    "effect"
+  ],
+  "level": 5,
+  "passwords": [],
+  "images": [
+    {
+      "id": "1082db96-3e49-452d-95b1-7c3b68b6c57a",
+      "card": "https://img.yugipedia.com/d/dd/TheKaDuos-VJMP-JP-OP.png"
+    }
+  ],
+  "sets": [],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "The Ka Duos",
+        "id": 1250463
+      }
+    ]
+  },
+  "series": []
+}

@@ -1,0 +1,225 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "d9a2b31d-0953-4129-ad52-f8f20b7fb02a",
+  "date": "0025-11-01",
+  "name": {
+    "en": "Law of Justice"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/8/8a/LawofJustice.png",
+      "cards": [
+        {
+          "id": "68af1051-3e80-4951-bf48-97657e14f2aa",
+          "card": "6177d226-9984-4cd4-a10c-5079326edbd1"
+        },
+        {
+          "id": "9aecc4ba-cb5d-46f3-a936-22a87d2473de",
+          "card": "c3be25f4-f2f6-4a41-a806-3e8393e0e3e7"
+        },
+        {
+          "id": "e5cfa698-5704-436d-9e92-fce12420820b",
+          "card": "f4c5992e-0324-4d7f-8c19-f7da2a298bc3"
+        },
+        {
+          "id": "69377227-a44f-4632-86be-b14e2667259c",
+          "card": "0e77a57e-f93b-4beb-89fe-5646138e14b7"
+        },
+        {
+          "id": "75f63cdf-181e-48f3-9811-cf8029d797a1",
+          "card": "69f3eb27-3b34-4d99-8038-ab27f8ddf5f8"
+        },
+        {
+          "id": "488d5858-47c5-4dfa-a635-3fa4064c8afb",
+          "card": "0ed8d80c-c839-4156-ab94-0f0cacf30c9d"
+        },
+        {
+          "id": "fd51285e-ecbe-41a9-b0e1-997c70eca39e",
+          "card": "266777e3-0512-4546-9322-f004394e4f5f"
+        },
+        {
+          "id": "49e6f911-bf83-4950-af4f-794fb59b81e9",
+          "card": "f994277b-bafb-4ae0-b213-00a0d82db901"
+        },
+        {
+          "id": "c7606ec1-093a-4167-96dd-afcb2822317e",
+          "card": "8e4cdf28-1a33-469b-8f6e-65831fb84c6d"
+        },
+        {
+          "id": "a170b9fd-85eb-4317-b767-2b1b242db98d",
+          "card": "cf5a4625-49b9-40fa-85d7-68442b3e98c3"
+        },
+        {
+          "id": "77841251-d2b7-4f9c-87b4-00d400009524",
+          "card": "5cd1be7d-88f1-4629-bf6f-0174d55b4ff3"
+        },
+        {
+          "id": "fa02b714-f0ba-48d4-8498-43037036a5e2",
+          "card": "a6186916-c702-4582-b7ab-c00a2f7916ec"
+        },
+        {
+          "id": "bc1eca94-1207-4e3f-8f91-9bba0613f21d",
+          "card": "a58520c5-2029-4a50-b1a2-18918ec39ef4"
+        },
+        {
+          "id": "65c70f5e-7284-4071-9bb0-acf9fa200ab8",
+          "card": "3e1f4523-b9cb-4ea6-84f9-86e24c5595f9"
+        },
+        {
+          "id": "e289a561-dc85-468f-b5c7-db3a679d8533",
+          "card": "370fccca-fef2-40f2-b75d-b46a80f7ff31"
+        },
+        {
+          "id": "9ba5e513-53ad-4359-93c8-e5cba2b06015",
+          "card": "fe590ba0-84bd-4b9b-a850-39f85a5a603f"
+        },
+        {
+          "id": "d1282fcf-56ea-41e7-b7ff-5e2ace1a6f11",
+          "card": "30b71fd0-4482-4e72-85d6-809dba472bba"
+        },
+        {
+          "id": "aea2cde2-fecd-4c68-9ce7-fa60b137e572",
+          "card": "b7143cb8-7e5c-4912-b7f1-ba4cf2bae194"
+        },
+        {
+          "id": "c3c5e705-4ddf-4ed4-a3d0-aca627c98bcf",
+          "card": "00665b0f-3582-4e2f-aef3-c73a14488172"
+        },
+        {
+          "id": "15ffa3ed-aac1-40d0-a73e-326daf013d73",
+          "card": "a28173c3-7382-4a76-a39c-d13e1154f253"
+        },
+        {
+          "id": "a8512bdf-85f1-4056-af5e-9e51d4acdd7c",
+          "card": "4c3666d8-e47d-4415-a689-65d7fc0504b0"
+        },
+        {
+          "id": "568d6323-4340-4dd4-8bed-aee14a31e94e",
+          "card": "98cdfcac-9710-47ab-8b08-3df8d0c01baf"
+        },
+        {
+          "id": "a48addef-0236-4386-b78e-848ac2ef9fc3",
+          "card": "406417c3-b086-45dd-8397-518041c672cd"
+        },
+        {
+          "id": "31725d93-8bae-414e-8b53-f853544e77a9",
+          "card": "3cad8d36-43e2-4449-920f-f401e8436b94"
+        },
+        {
+          "id": "ef39a767-a383-4bbf-898c-b2f3fb2a6e1f",
+          "card": "25385286-c7f4-4f59-a93e-07664bdfd592"
+        },
+        {
+          "id": "541821e9-7fd6-4325-ae36-57645a312c47",
+          "card": "69097352-e389-4864-a6c7-187d84e0cada"
+        },
+        {
+          "id": "5e2ce552-8c73-4ffc-b651-37bf87be8530",
+          "card": "5d56b428-56df-44c0-920a-3bdbbc0f95ad"
+        },
+        {
+          "id": "1be13c57-843a-4ed7-8920-6e59a039fc7c",
+          "card": "af4efded-3a00-4f26-b137-83db532fdbe6"
+        },
+        {
+          "id": "d9ac0279-fe56-4d36-9044-465ec4d5510b",
+          "card": "cffe6ece-e4e3-40aa-9afa-d6e85a4e7e8a"
+        },
+        {
+          "id": "ba3d069e-2e9f-4561-aad9-9e2c7b16c627",
+          "card": "5dfe901e-1d7f-4c32-af55-9dea651dbb82"
+        },
+        {
+          "id": "56441cd2-3132-4e22-bae3-d2ff7736728d",
+          "card": "3d104fe3-9681-4f1f-8c33-b0cbca8ff5b3"
+        },
+        {
+          "id": "933dba76-cb65-4a63-950e-d69baf0d5434",
+          "card": "40a36f9e-e449-4345-b780-8608178de6f9"
+        },
+        {
+          "id": "755fddae-3d9d-47a0-a539-d27c9ea591fd",
+          "card": "68a46add-60a4-4217-a548-949959d6d110"
+        },
+        {
+          "id": "95a79f2a-9241-4b10-bee8-6bc3dd842ca8",
+          "card": "dcd92ce9-e7fe-496f-ad8e-a44f75dbda35"
+        },
+        {
+          "id": "11ab86ab-c532-443a-a96e-c3a86fb9fbf9",
+          "card": "f6ee3e04-7a01-41d7-9837-37e984d2d162"
+        },
+        {
+          "id": "86af0ec2-2947-4605-b101-590eda366812",
+          "card": "11701a98-bf28-4d76-95ad-4db49c066742"
+        },
+        {
+          "id": "f8948d24-72b5-4da3-a9f3-4523eb24da24",
+          "card": "e52ee254-23de-41b5-9ad8-da8514767e4f"
+        },
+        {
+          "id": "9aa68b77-30d9-4c02-85dd-65dc3c739204",
+          "card": "c3ebd236-45e4-4c0c-a130-042e1a880da5"
+        },
+        {
+          "id": "650a93fc-fb75-4eeb-aee8-e25271bf03d9",
+          "card": "bdb7230e-26d7-4c12-adc3-885e310eea24"
+        },
+        {
+          "id": "2db2b9f6-8afd-4f40-916f-603902857b77",
+          "card": "3d096ee8-76b5-4820-af20-b694f445e5c2"
+        },
+        {
+          "id": "048bf32d-efd0-4047-9454-a7694d3b2bc6",
+          "card": "29d64ccc-8fe2-4ab3-870a-390837dc9714"
+        },
+        {
+          "id": "5cba3d9d-79c3-4603-8b39-91907072b45b",
+          "card": "d3a752a8-2d9b-4e04-88e5-17081145ae6d"
+        },
+        {
+          "id": "0626f26c-fb4c-4ed3-9ce2-a90c9679f3a8",
+          "card": "2cd8a068-8203-4830-98b4-49b6a9525140"
+        },
+        {
+          "id": "4794e1ea-32b5-4e3d-bac3-3b517f6d514d",
+          "card": "4d96bfed-1f3a-4c96-9f10-f582a4837fea"
+        },
+        {
+          "id": "8a493e7a-9d90-4a86-9bc5-878d667ebb3b",
+          "card": "d7365b12-52c1-4382-b99a-257816cb6908"
+        },
+        {
+          "id": "7ad83c37-350a-4cc3-be22-6d2fd3fd62df",
+          "card": "4fd15601-b748-4613-bb81-72e8838ca9d7"
+        },
+        {
+          "id": "5a79a799-dabb-412a-a1af-d767170f46c7",
+          "card": "4c9214b2-835a-494c-874f-6046bed2faf6"
+        },
+        {
+          "id": "c26d6462-a9b1-40f5-8744-3e796e5c96b0",
+          "card": "1a9e9905-cdba-40eb-87be-ddbd56ec282b"
+        },
+        {
+          "id": "4fad2dcb-6e45-4f3f-8d52-15ed28b04aa0",
+          "card": "104aed6d-5b4a-45f5-ae5e-c5c06d0243c9"
+        },
+        {
+          "id": "ddede8b1-13c5-425b-a0d3-30ed4473b2de",
+          "card": "3b0450f0-ce3b-43da-a65f-2959c759dc6f"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Law of Justice",
+      "id": 1244146
+    }
+  }
+}

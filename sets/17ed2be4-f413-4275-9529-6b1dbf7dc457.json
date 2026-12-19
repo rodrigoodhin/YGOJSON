@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "17ed2be4-f413-4275-9529-6b1dbf7dc457",
+  "date": "2026-04-20",
+  "name": {
+    "en": "Deck Build Box: Gladimagia of Unity"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/5/5b/DeckBuildBoxGladimagiaofUnity.png",
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Deck Build Box: Gladimagia of Unity",
+      "id": 1191846
+    }
+  }
+}

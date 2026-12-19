@@ -1,0 +1,161 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "0bf190dc-64d9-4d46-b3bb-8a3e427e606c",
+  "date": "2026-06-04",
+  "name": {
+    "en": "Rage of Deep Blue"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/4/4a/Rage_of_Deep_Blue-Card_Case-Master_Duel.png",
+      "cards": [
+        {
+          "id": "8aff0d66-07b7-4574-8426-69b5e168ffee",
+          "card": "0faf2eea-9b4f-4650-a859-71d7c18a6433"
+        },
+        {
+          "id": "38c12a3c-7549-4261-89bf-377ce077ee75",
+          "card": "eed6370f-1d54-4be3-a39d-37c6e687717c"
+        },
+        {
+          "id": "84e26755-cf43-4721-86cc-efa5f5193e8a",
+          "card": "5d9189ea-3208-4244-bb95-fd5360743aa4"
+        },
+        {
+          "id": "7f912d67-a742-47be-9dd0-7207a0baf281",
+          "card": "9416e5cb-cbfa-448d-8f5c-7533ed8cd0f1"
+        },
+        {
+          "id": "33aebef9-ead2-4203-ba46-595ac0631a49",
+          "card": "83374dce-ad09-4f77-b183-09f16c040cc4"
+        },
+        {
+          "id": "3be50199-027c-4af4-9a7c-e1b6d59eaa56",
+          "card": "3be25452-08a6-4889-a5dd-d792c7f7e1a5"
+        },
+        {
+          "id": "7153b78c-10bc-4d90-b998-2aae827b2805",
+          "card": "1f7718ab-31e4-42f1-b2b7-5e812651f005"
+        },
+        {
+          "id": "0c602669-c1c4-47c0-aca5-6d2d89741c88",
+          "card": "fc4f333c-c49a-4523-973c-9fb17f634364"
+        },
+        {
+          "id": "a67b53ea-d79b-47dc-a7d6-1a3d959694f4",
+          "card": "5504a70a-d120-4538-a2bb-9b3ab295bb10"
+        },
+        {
+          "id": "db3b6f9f-0d70-4d48-ac93-3bdb2590f03d",
+          "card": "8cc4a9e8-c17a-46d2-afb9-7b8fd979e51b"
+        },
+        {
+          "id": "bfae1b8a-dfff-4577-864f-f2d67f9fd6eb",
+          "card": "f45c7712-b7f9-4397-9fcb-943c08ab81d7"
+        },
+        {
+          "id": "a65e621a-b8ef-45c0-a8bc-ecd3c54ad702",
+          "card": "bfed95bd-4346-48ae-aa42-59412ceecb7f"
+        },
+        {
+          "id": "86a1037d-e24e-44ce-9826-a3e07ef2198a",
+          "card": "8a8693bf-e797-4634-92ea-f73cc5006267"
+        },
+        {
+          "id": "77414b5a-e333-4121-8806-c1370ed40bb3",
+          "card": "5fd1fcf5-2135-4200-ba9f-8f8b786b9c14"
+        },
+        {
+          "id": "8ac29666-3d2c-4667-b374-61b184e41901",
+          "card": "c602c249-5fd2-44ad-8ea1-9d2111a51999"
+        },
+        {
+          "id": "d20d2b03-fd56-4ae8-bed4-9b65774ea150",
+          "card": "e1929df9-d493-4909-a358-a9d2fa0109ce"
+        },
+        {
+          "id": "c6259975-09ab-41ec-bbe6-fac0895aa800",
+          "card": "010a3793-5bea-482a-a5b1-1c07e1cd211f"
+        },
+        {
+          "id": "42b5cd26-c222-4a9f-8019-4bb85c06a63d",
+          "card": "d7cb38df-b00d-428a-a58e-1817ecb376ea"
+        },
+        {
+          "id": "3b75e103-4e71-4b40-8f6d-25f13c53404c",
+          "card": "a4dc313e-4154-4d38-8853-d560034c4304"
+        },
+        {
+          "id": "0f33fe07-9af0-4595-8007-38a953457f6e",
+          "card": "d199fd44-b53c-4c04-a6e5-a56f2b2ac519"
+        },
+        {
+          "id": "90eb8ae9-c8ff-4ef7-b560-226ce63b1409",
+          "card": "6b2f4ec7-0211-47b5-ba15-550ae46ea0e0"
+        },
+        {
+          "id": "92d7ae2c-632e-42a5-b9a2-88cdf82f8f57",
+          "card": "abc9ae63-41c8-4f07-9c81-bc357690fff9"
+        },
+        {
+          "id": "a9448307-ff32-4ec0-ba51-957bae0f11e2",
+          "card": "51b06d60-feba-44af-bf8d-b5769963141b"
+        },
+        {
+          "id": "c72326df-7bad-4d3c-b9b7-9117256e8f1f",
+          "card": "05f17921-e0c8-41a0-a26b-bf64715f0753"
+        },
+        {
+          "id": "f03a85c7-75b0-4375-857b-f4040feb2fd2",
+          "card": "f8035902-d0fc-4a7d-a08b-449d66e99201"
+        },
+        {
+          "id": "40e3fe60-489c-474e-b845-71f3ca8ef8af",
+          "card": "6bf004db-488b-42d0-ba32-8b2c96f74543"
+        },
+        {
+          "id": "b72fcd87-25b3-4593-aa03-877d179901c1",
+          "card": "29c02531-969d-4e34-96ac-b3f0e1b03cf0"
+        },
+        {
+          "id": "e16cac7c-10bc-4024-93f2-9acafa38b6d7",
+          "card": "b9a12128-b61f-4d88-b34e-67a43561af65"
+        },
+        {
+          "id": "9e33f22b-a373-40aa-8145-60a71fd3cf23",
+          "card": "a07edf16-082a-4501-a136-15b50bd5d181"
+        },
+        {
+          "id": "0be63eba-74a1-4f41-9f40-5d4f14175a24",
+          "card": "d0eb510d-4b5a-4feb-8875-a77012a36e90"
+        },
+        {
+          "id": "897b3051-7adc-41d6-88b3-b4360d2b9a7b",
+          "card": "7cee657e-0cf3-45f4-974b-b0925fa87e63"
+        },
+        {
+          "id": "10386cd4-f327-4ffe-9214-9ee5f2748467",
+          "card": "30a1c983-5752-48cb-8712-775e9370a0fd"
+        },
+        {
+          "id": "4251cb3a-1d1f-4230-8ac4-6ce9454e3690",
+          "card": "f78a5aa9-c2fc-464c-a59c-3381c623a850"
+        },
+        {
+          "id": "d5bce7c5-77bd-48f6-a7ca-551dae280f86",
+          "card": "1ecb4e08-357e-48f5-b231-6a67087e9c09"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Rage of Deep Blue",
+      "id": 1199881
+    }
+  }
+}

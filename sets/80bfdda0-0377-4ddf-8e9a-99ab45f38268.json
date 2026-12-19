@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "80bfdda0-0377-4ddf-8e9a-99ab45f38268",
+  "date": "2026-05-11",
+  "name": {
+    "en": "Eternal Genesis"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/b/bc/EternalGenesis.png",
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Eternal Genesis",
+      "id": 1194508
+    }
+  }
+}
