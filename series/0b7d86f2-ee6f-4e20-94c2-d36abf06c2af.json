@@ -1,0 +1,16 @@
+{
+  "id": "0b7d86f2-ee6f-4e20-94c2-d36abf06c2af",
+  "name": {
+    "en": "Celestigard"
+  },
+  "archetype": false,
+  "members": [
+    "16fcecc4-56c3-493e-86b8-5903786b839a"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Celestigard",
+      "id": 1228864
+    }
+  }
+}

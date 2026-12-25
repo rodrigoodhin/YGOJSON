@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "0132ecb1-92d2-4352-b53a-158ebb64a62e",
+  "date": "2026-07-27",
+  "name": {
+    "en": "The Conqueror Clad in Gold"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/d/d2/The_Conqueror_Clad_in_Gold-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "b00773c3-05e1-4106-ab3e-dd0d1e9bede7",
+          "card": "a216a58e-1adf-42e8-9ccb-e2f24dcd75eb"
+        },
+        {
+          "id": "53b706d0-23e8-4422-81cb-67f22590ae57",
+          "card": "6828427c-6ff4-4a06-bfdc-a75be87e48d3"
+        },
+        {
+          "id": "632d1b59-302b-4a9c-8523-72dd0d4c2fa6",
+          "card": "155902a5-d112-4ffb-bd41-c750a725767a"
+        },
+        {
+          "id": "2d83f189-40b2-4fce-9669-3834631f229e",
+          "card": "54b06cb1-c896-4c91-b182-6acd056d3d51"
+        },
+        {
+          "id": "6cfebbe7-a83a-4d2d-9eec-8b7f36c0045d",
+          "card": "ca7d7cf0-73a5-41b4-8296-70c81315c8ce"
+        },
+        {
+          "id": "a7f6f77e-b674-48bf-812b-f0bc3f43f5ee",
+          "card": "da91b651-61ae-4107-8c59-6f68d60b264f"
+        },
+        {
+          "id": "aa443eb2-cbab-4fa1-a15f-2f35146d245e",
+          "card": "1f0f2166-25f0-4325-863a-25cb6d4ef3be"
+        },
+        {
+          "id": "acc90969-b1a9-4ea6-9c25-7b3c7c706b27",
+          "card": "143d2082-0fc9-4836-9e64-13f34737d642"
+        },
+        {
+          "id": "504c3177-64f0-4911-9bde-c031d0e09ab8",
+          "card": "a4f070ff-4f35-4d12-bdef-2e9a2131b1b7"
+        },
+        {
+          "id": "d52e8530-2305-4dbb-a7ca-8a0e26783ade",
+          "card": "bc61732a-927e-4586-844c-c8af25c67996"
+        },
+        {
+          "id": "c618a989-1f4a-49fc-9442-2500727348cb",
+          "card": "2c2445a2-6508-4afc-a6f7-1241e3a07974"
+        },
+        {
+          "id": "bc1198fd-53a4-4682-b847-0b42920fb024",
+          "card": "e07d5429-9bba-4862-abf0-ad3570be5265"
+        },
+        {
+          "id": "52444280-ba3d-4e80-88b5-fdd5ef0f2961",
+          "card": "1c828dbb-7a9a-4903-aee3-d1999b044a50"
+        },
+        {
+          "id": "a628e0b8-84a2-4313-96e4-f442afe4a0e8",
+          "card": "6839f1c8-e119-4a25-9399-bf3f7dc875d5"
+        },
+        {
+          "id": "eb698bc1-caa7-413e-baad-b88c91afe82b",
+          "card": "19936cc6-4ce3-4f30-9bab-80695e2f80ac"
+        },
+        {
+          "id": "37483d43-de42-4ca2-9363-b24c18d62851",
+          "card": "be7be477-ee4c-4408-a526-08490a0a74ee"
+        },
+        {
+          "id": "926fd6f7-4bcd-4323-a88c-d4aa2c3c85c7",
+          "card": "e87d1cc4-0700-4339-924d-582f5acb6ff1"
+        },
+        {
+          "id": "543bb3e9-6bfb-423a-9a1a-71047a8d3af3",
+          "card": "7991ff91-7c77-4d0f-a1c3-f2b95ec06512"
+        },
+        {
+          "id": "fe612d69-0380-4c04-aeeb-72364ba132d3",
+          "card": "30def3bc-8fa2-493a-854f-af10b70d64ec"
+        },
+        {
+          "id": "9cbfc610-95a4-46b5-ae73-faf2c91e56c2",
+          "card": "635b2d20-a7fe-4797-8b98-9acd0ae67601"
+        },
+        {
+          "id": "76cddc88-4b1f-48ad-a3fa-84bb9050020f",
+          "card": "84f6ee51-937b-4884-9312-27fd00193015"
+        },
+        {
+          "id": "13b1cf11-1fc4-460a-ad9e-c2e4b780797b",
+          "card": "cde4bd1b-924a-4129-89b5-4c8fe8ce6ba7"
+        },
+        {
+          "id": "8b9e7670-adcb-44e0-b8ef-a0509d93dd70",
+          "card": "d9d11920-2f65-4098-ae92-23cbce08d0fb"
+        },
+        {
+          "id": "41d6a59b-f61b-4658-9b8b-54f30a7f4543",
+          "card": "8654db39-9ee7-4934-8016-1ef675c63a63"
+        },
+        {
+          "id": "c3f9eee6-3cea-4a5e-ac90-7f2023ca6f35",
+          "card": "43225a6b-3ac6-466b-84d1-94fc18ae1a34"
+        },
+        {
+          "id": "dc104cdd-f6ca-421a-acc5-562ede3617b8",
+          "card": "cb029984-5144-452d-8248-c0de65687995"
+        },
+        {
+          "id": "ffcaebb3-c72b-48d5-96db-5588eb7e61e4",
+          "card": "441c6eaa-31e4-499b-96ff-1753376903ca"
+        },
+        {
+          "id": "e3acb3dd-dade-4c4c-ab38-5f9e983d237f",
+          "card": "afc3f50b-8e44-41c1-acc2-f8e63586c19f"
+        },
+        {
+          "id": "120ce1c6-d29f-4fe2-91c5-52761f7598e0",
+          "card": "9127eea7-bf0b-4b56-aeab-52eceec101a1"
+        },
+        {
+          "id": "48171c61-d0fa-4b47-8629-cab77ad5ff23",
+          "card": "0b3062b4-150b-4146-9813-2f6884d8f7d0"
+        },
+        {
+          "id": "43a3657b-3f62-469b-b5c2-fb587ea0f7bb",
+          "card": "2b536228-dbe9-47a1-b4af-5eda8f35fee4"
+        },
+        {
+          "id": "d40407a6-0d9c-41b1-8f8e-be807427526c",
+          "card": "196cfdbe-3b20-4e9e-a929-2b93ca440670"
+        },
+        {
+          "id": "12ac705d-dc95-42f2-b499-13c33a69a047",
+          "card": "3aad184e-41a7-4355-ae76-005aae4a156e"
+        },
+        {
+          "id": "7b0e73cc-0211-486e-8949-9b03d755abd3",
+          "card": "e57bdf12-8720-4b3a-bbc9-261b991e069c"
+        },
+        {
+          "id": "3d9871a0-d70a-47d4-8be7-e6e2ac577f30",
+          "card": "efcd2720-2c46-45c2-afa0-53fa1478006d"
+        },
+        {
+          "id": "e48e45a3-98ec-4982-aaf0-df4e2fc5b337",
+          "card": "aef606b9-abda-4fa1-9822-0212df93c735"
+        },
+        {
+          "id": "0f60a995-448c-4b1c-b4be-0abfb57ff297",
+          "card": "86fb4077-a4eb-4e87-882e-1a65ef103218"
+        },
+        {
+          "id": "98acc9b2-da09-4f13-bfb1-e4573f47a7b9",
+          "card": "4afb2081-192f-49d8-bb4f-eaf890a2e3f4"
+        },
+        {
+          "id": "01153254-c2c0-4671-aae7-24e7c807cecb",
+          "card": "fc68d10d-db15-4f33-8496-100af3aca91a"
+        },
+        {
+          "id": "c9e5f61d-e91b-4cf7-ae66-af8ef60aaebb",
+          "card": "d9efe115-e081-42aa-ac89-ea923e803a51"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Conqueror Clad in Gold",
+      "id": 1208777
+    }
+  }
+}

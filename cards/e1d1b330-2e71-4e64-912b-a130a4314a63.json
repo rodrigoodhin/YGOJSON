@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "e1d1b330-2e71-4e64-912b-a130a4314a63",
+  "text": {
+    "en": {
+      "name": "Moonlight at Dawn",
+      "effect": "Cannot be Special Summoned. Requires 3 Warrior Tributes to Normal Summon (cannot be Normal Set). If this card attacks your opponent directly and reduces their LP to 0, you win the Match."
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "warrior",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 3000,
+  "def": 2500,
+  "passwords": [],
+  "images": [
+    {
+      "id": "8c43bfc9-b061-4c5e-8254-e6b263c5a674",
+      "card": "https://img.yugipedia.com/5/5b/MoonlightatDawn-2026-EN-EScR-UE.png"
+    }
+  ],
+  "sets": [
+    "84912c5b-c1ff-4618-803e-856be406fb99"
+  ],
+  "illegal": true,
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Moonlight at Dawn",
+        "id": 1215385
+      }
+    ],
+    "dbID": 23414
+  },
+  "series": [
+    "2572d2bf-aa08-42a8-81df-a074cca75fd6"
+  ]
+}

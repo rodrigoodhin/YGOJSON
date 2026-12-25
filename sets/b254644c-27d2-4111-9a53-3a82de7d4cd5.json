@@ -1,0 +1,139 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "b254644c-27d2-4111-9a53-3a82de7d4cd5",
+  "name": {
+    "en": "Saiky\u014d Jump promotional cards",
+    "ja": "\u6700\u5f37\u30b8\u30e3\u30f3\u30d7 \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "SJMP-JP",
+      "image": "https://img.yugipedia.com/7/7a/SJMP-2012-9-Cover.png",
+      "cardImages": {
+        "unlimited": {
+          "cdfcdd96-0134-43fa-87e2-326c7cd620af": "https://img.yugipedia.com/b/be/BrotherhoodoftheFireFistLionEmperor-SJMP-JP-GUR.png",
+          "268222a2-1e12-42c4-9c31-9def35c18ec7": "https://img.yugipedia.com/b/bf/DarkMagician-SJMP-JP-UR.png",
+          "d0469673-8742-4323-bc4f-4221cdd112e2": "https://img.yugipedia.com/e/e7/Relinkuriboh-SJMP-JP-MLR.png",
+          "aab05536-aa20-4293-8997-e88821a2d2ae": "https://img.yugipedia.com/7/7f/ClearKuriboh-SJMP-JP-KCC.png",
+          "a03b46a1-1e77-4206-8b1b-8d12898c5251": "https://img.yugipedia.com/3/37/PerformapalGoldFang-SJMP-JP-NPR.png",
+          "b2103eca-fc58-4bcb-99ac-172c25d18b5a": "https://img.yugipedia.com/d/d6/Linkuriboh-SJMP-JP-NPR.png",
+          "25d7c20a-98bf-41fb-b14c-3eea758b13a8": "https://img.yugipedia.com/3/38/SuperArmoredRobotArmedBlackIronC-SJMP-JP-NPR.png",
+          "b816dea4-dbd9-4cec-b628-fbd402312633": "https://img.yugipedia.com/9/95/Linguriboh-SJMP-JP-NPR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "aab05536-aa20-4293-8997-e88821a2d2ae": {
+            "image": "https://img.yugipedia.com/7/7f/ClearKuriboh-SJMP-JP-KCC.png"
+          },
+          "a03b46a1-1e77-4206-8b1b-8d12898c5251": {
+            "image": "https://img.yugipedia.com/3/37/PerformapalGoldFang-SJMP-JP-NPR.png"
+          },
+          "b2103eca-fc58-4bcb-99ac-172c25d18b5a": {
+            "image": "https://img.yugipedia.com/d/d6/Linkuriboh-SJMP-JP-NPR.png"
+          },
+          "cdfcdd96-0134-43fa-87e2-326c7cd620af": {
+            "image": "https://img.yugipedia.com/b/be/BrotherhoodoftheFireFistLionEmperor-SJMP-JP-GUR.png"
+          },
+          "25d7c20a-98bf-41fb-b14c-3eea758b13a8": {
+            "image": "https://img.yugipedia.com/3/38/SuperArmoredRobotArmedBlackIronC-SJMP-JP-NPR.png"
+          },
+          "268222a2-1e12-42c4-9c31-9def35c18ec7": {
+            "image": "https://img.yugipedia.com/b/bf/DarkMagician-SJMP-JP-UR.png"
+          },
+          "b816dea4-dbd9-4cec-b628-fbd402312633": {
+            "image": "https://img.yugipedia.com/9/95/Linguriboh-SJMP-JP-NPR.png"
+          },
+          "d0469673-8742-4323-bc4f-4221cdd112e2": {
+            "image": "https://img.yugipedia.com/e/e7/Relinkuriboh-SJMP-JP-MLR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/7/7a/SJMP-2012-9-Cover.png",
+      "cards": [
+        {
+          "id": "cdfcdd96-0134-43fa-87e2-326c7cd620af",
+          "card": "41055e3c-6686-4ddc-b051-7fc91746b110",
+          "suffix": "001",
+          "rarity": "gold"
+        },
+        {
+          "id": "268222a2-1e12-42c4-9c31-9def35c18ec7",
+          "card": "c0285d04-cadd-402d-a865-799a182d7510",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "d0469673-8742-4323-bc4f-4221cdd112e2",
+          "card": "f810c096-b774-41a7-b2a7-7283a3d73d1e",
+          "suffix": "003",
+          "rarity": "millenium"
+        },
+        {
+          "id": "aab05536-aa20-4293-8997-e88821a2d2ae",
+          "card": "a2edd578-122f-481b-8489-16abba083e4d",
+          "suffix": "004",
+          "rarity": "kccommon"
+        },
+        {
+          "id": "a03b46a1-1e77-4206-8b1b-8d12898c5251",
+          "card": "e0d9c3ab-6f97-4a4f-9c9e-7bc5d4b7e1a7",
+          "suffix": "005",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "b2103eca-fc58-4bcb-99ac-172c25d18b5a",
+          "card": "f19d50a0-29f0-4a96-9188-6fd1f9dbc517",
+          "suffix": "006",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "25d7c20a-98bf-41fb-b14c-3eea758b13a8",
+          "card": "8fd64454-1bbe-4a62-ba51-e5a9e57f861a",
+          "suffix": "007",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "b816dea4-dbd9-4cec-b628-fbd402312633",
+          "card": "f558453c-01af-492d-9e21-a666fa4db066",
+          "suffix": "008",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "170c9f5d-e07c-4318-bd4d-bfed08d527c0",
+          "card": "956af963-87e2-4308-841b-b0f34c9f7314",
+          "suffix": "053",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Saiky\u014d Jump promotional cards",
+      "id": 369453
+    }
+  }
+}

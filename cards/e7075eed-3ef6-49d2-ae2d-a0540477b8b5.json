@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "e7075eed-3ef6-49d2-ae2d-a0540477b8b5",
+  "text": {
+    "en": {
+      "name": "Slot Machine 777",
+      "effect": "",
+      "official": false
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "machine",
+  "classifications": [
+    "effect"
+  ],
+  "level": 7,
+  "atk": 2000,
+  "def": 2300,
+  "passwords": [],
+  "images": [
+    {
+      "id": "3d1347a9-5e6b-4d2f-a7c0-7e5b1f8d8f16",
+      "card": "https://img.yugipedia.com/f/fc/SlotMachine777-OW.png"
+    }
+  ],
+  "sets": [
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Slot Machine 777",
+        "id": 1237328
+      }
+    ]
+  },
+  "series": []
+}

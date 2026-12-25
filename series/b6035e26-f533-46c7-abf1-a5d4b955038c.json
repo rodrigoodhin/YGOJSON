@@ -1,0 +1,24 @@
+{
+  "id": "b6035e26-f533-46c7-abf1-a5d4b955038c",
+  "name": {
+    "en": "Slifer",
+    "ja": "\u30aa\u30b7\u30ea\u30b9"
+  },
+  "archetype": false,
+  "members": [
+    "05a29284-7d1f-4f9e-b9c9-9211df85b380",
+    "0fc9226a-de02-4b11-a92f-1e300ec86c08",
+    "30c29fa7-9142-41cb-bf25-22773fb579b1",
+    "945779c3-a550-47f8-b7d8-c3e4743e86c7",
+    "ad383632-4a89-4bb4-a982-5030eafb560a",
+    "c6bc0466-0e09-40f8-8e9a-5c73aca48bde",
+    "d440ca13-e0e4-4954-acb4-7777af33ff09",
+    "d68bb5e4-b249-4fa1-874b-b08699a9089d"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Slifer (series)",
+      "id": 1246465
+    }
+  }
+}

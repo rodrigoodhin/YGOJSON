@@ -1,0 +1,116 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "e599da7b-bb49-45e6-a8ca-9c56ad73d7bd",
+  "name": {
+    "en": "Judge promotional cards"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "TKN4-EN",
+      "image": "https://img.yugipedia.com/1/1b/KonamiJudgeLogo-EN.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/1/1b/KonamiJudgeLogo-EN.png",
+      "cards": [
+        {
+          "id": "51eae92e-631d-4434-81f8-247daddb5a9e",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "015",
+          "rarity": "super"
+        },
+        {
+          "id": "ad48478a-6237-4782-91dd-eb7bd2586afa",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "020",
+          "rarity": "super"
+        },
+        {
+          "id": "d4adc801-9e1f-4a68-8e2b-1ca2933062be",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "021",
+          "rarity": "super"
+        },
+        {
+          "id": "c2ae89cb-43a9-4bf8-97a0-ae5ee845eadc",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "022",
+          "rarity": "super"
+        },
+        {
+          "id": "daeddc8f-ae15-4196-b1f6-354afe625365",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "023",
+          "rarity": "super"
+        },
+        {
+          "id": "d39fc18d-2582-45ee-8cdf-260eaa40e9a0",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "026",
+          "rarity": "super"
+        },
+        {
+          "id": "e54c972b-1f1c-4514-82e5-b255d18fe6a9",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "031",
+          "rarity": "super"
+        },
+        {
+          "id": "fd6ae0d6-056f-41a4-baba-b1c9ea535ed9",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "032",
+          "rarity": "super"
+        },
+        {
+          "id": "03310a1c-b5e0-4c83-a452-b8b88454a34f",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "034",
+          "rarity": "super"
+        },
+        {
+          "id": "bdcc820e-2fa1-45ae-9ade-6a74b952db27",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "035",
+          "rarity": "super"
+        },
+        {
+          "id": "a0bf83a4-4c27-4059-810d-2ac15a1a0843",
+          "card": "0616ad66-1b02-4d5f-8f63-11672f8e0a13",
+          "suffix": "036",
+          "rarity": "super"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Judge promotional cards",
+      "id": 452545
+    }
+  }
+}

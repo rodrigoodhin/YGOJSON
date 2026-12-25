@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "329cbe42-bab7-44e0-bc69-c07f984023dd",
+  "text": {
+    "en": {
+      "name": "Ka Diabound",
+      "effect": "This card that was Special Summoned from the GY gains 100 ATK for each monster in the GYs. You can only use each of the following effects of \"Ka Diabound\" once per turn. If this card is in your hand: You can target 1 monster on the field; destroy it, and if you do, Special Summon this card, also you cannot Special Summon for the rest of this turn, except Fiend or Zombie monsters. If this card is Special Summoned: You can add 1 \"Spiral Wave\" or \"Shadow Camouflage\" from your Deck to your hand.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u7cbe\u970a\u7363\u30c7\u30a3\u30a2\u30d0\u30a6\u30f3\u30c9"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 3000,
+  "def": 2400,
+  "passwords": [],
+  "images": [
+    {
+      "id": "5aa71cf2-3540-4fdb-b1b0-20cb6c3045f1",
+      "card": "https://img.yugipedia.com/5/5d/KaDiabound-RC05-JP-OP.png"
+    },
+    {
+      "id": "9b75545c-0f57-4c17-b42f-776724e0f184",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100466001.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100466001.jpg"
+    }
+  ],
+  "sets": [
+    "885bc31f-a56b-4601-b72d-5fd22fd9ca3b",
+    "885bc31f-a56b-4601-b72d-5fd22fd9ca3b",
+    "885bc31f-a56b-4601-b72d-5fd22fd9ca3b"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Ka Diabound",
+        "id": 1250653
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100466001,
+      "name": "ka-diabound-16147"
+    }
+  },
+  "series": []
+}

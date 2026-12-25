@@ -1,0 +1,225 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "8b66a912-06de-481c-8224-584281721698",
+  "date": "2026-04-28",
+  "name": {
+    "en": "President of Machinex"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/6/63/PresidentofMachinex.png",
+      "cards": [
+        {
+          "id": "8b313b97-fdff-48a6-97da-627784865e5b",
+          "card": "e07944f5-a122-45ff-a7d7-1fb7232f0d69"
+        },
+        {
+          "id": "f0d5c1f9-c4ac-413b-9a1e-ee2516055f47",
+          "card": "7e80c8bf-17ea-4259-b015-a91b4e65cc2f"
+        },
+        {
+          "id": "d9010388-4687-413d-9509-2d87a8deba8c",
+          "card": "fb969cdf-ba8f-4ea3-a15c-a1c8526567c6"
+        },
+        {
+          "id": "5605ff94-570f-4ee4-aeb4-311e710c61ad",
+          "card": "287f0c88-0357-4df5-bcd8-d76b0239033d"
+        },
+        {
+          "id": "839747f5-246e-4ca8-b1f8-ea0eb98f9ccb",
+          "card": "ce9c88d5-f595-4855-a327-da526abe4212"
+        },
+        {
+          "id": "58aeeded-ff37-45dd-bcc3-178baa837c06",
+          "card": "dbbe20c5-75e3-46af-981d-5a42ffd52667"
+        },
+        {
+          "id": "2077833f-5e2c-473d-b35b-e446b1165840",
+          "card": "7baf4b24-0bac-4968-97c3-f2e4c7b00128"
+        },
+        {
+          "id": "5015dba4-7bd5-4394-b1e0-31818d9d04af",
+          "card": "ccd11350-4d25-48c6-8422-2f7271fe2d5a"
+        },
+        {
+          "id": "9f2211b3-c378-4daa-8d9a-206807e45c35",
+          "card": "faffd8ce-100f-4653-8d46-e703c7287f0e"
+        },
+        {
+          "id": "cbc55c59-af8f-4f64-a61e-83dc17a693b4",
+          "card": "b681fa50-0d67-4f61-93e7-afee7d403bc3"
+        },
+        {
+          "id": "69e3e1aa-ca52-42f5-820c-a6d125aa9902",
+          "card": "58753684-76ef-4c0d-8db3-51bb83c425ad"
+        },
+        {
+          "id": "5aab83f4-a329-4416-b7e2-a05fbabce843",
+          "card": "3d37cff8-3179-459a-8915-d2cdb204b5de"
+        },
+        {
+          "id": "6192944d-51a0-4332-a4e0-282f7ffd8a76",
+          "card": "816fcf87-da3b-4806-a5a4-8954ee963e9b"
+        },
+        {
+          "id": "b5c38982-06d3-478e-a378-fa442931e07c",
+          "card": "3fba86c4-3d90-4172-802c-257b3374467d"
+        },
+        {
+          "id": "95dc8f35-5c24-46e2-b10f-212a518a52db",
+          "card": "f18cb799-0118-4da1-a947-8b29de9dfdd9"
+        },
+        {
+          "id": "64b60d90-6297-4193-b64e-058bf7612bc5",
+          "card": "af8511cc-91df-454a-b17e-81c0d1f38c69"
+        },
+        {
+          "id": "764cf90a-0083-46c6-a31f-376bfb1d4eec",
+          "card": "86202598-bccf-431d-948c-dd00144dad90"
+        },
+        {
+          "id": "b5545cf3-ab28-4a77-8edd-dbaf9c145798",
+          "card": "4afc116c-3a4c-463f-85bc-4a37a18cf16f"
+        },
+        {
+          "id": "04a7d3c3-42c2-4a93-9a31-a4e0d7a520a0",
+          "card": "e9d52c37-1b2d-44d9-ab81-1635323af55e"
+        },
+        {
+          "id": "9976cec9-312a-487e-a064-fbf5df4b4116",
+          "card": "918004ce-ce7f-4a12-9e9d-bc88ed8c5b08"
+        },
+        {
+          "id": "bb6a6af2-fc41-4c88-af7c-640bb46a9c09",
+          "card": "1dc23efe-0cb4-4a8b-9c3a-7d41593f3f28"
+        },
+        {
+          "id": "8c4f1e38-a75e-4c56-a650-5643bfe4d2bd",
+          "card": "724d5361-6afb-4ce2-a0d8-d2758032c901"
+        },
+        {
+          "id": "6e4bddcb-e077-4a1e-80d8-a8892d3a7976",
+          "card": "1efd928b-dd30-4fd1-a721-828a4be9bd17"
+        },
+        {
+          "id": "7848c619-f940-4fcc-8f97-5d77eeae13b6",
+          "card": "c88b654b-93bb-45d4-a2a9-0c61edf9bbbd"
+        },
+        {
+          "id": "0745ec5c-bb21-4ecb-a85d-3cd68fc36ee0",
+          "card": "2533343b-64b4-4956-ac53-ec712727df7b"
+        },
+        {
+          "id": "0f7d97ac-73eb-4a99-acf2-b1351d0d5d39",
+          "card": "e2535cdd-82b0-403d-8668-d3e583d91058"
+        },
+        {
+          "id": "00103a9b-526e-4f5c-9882-631a83acfc9c",
+          "card": "b7d02906-4b26-4a22-b1db-0a28e8320dc1"
+        },
+        {
+          "id": "c3d0025e-e438-4e30-98af-ba4af158e6ce",
+          "card": "e3d97af4-1a2b-4fea-84be-9d0d977e3a15"
+        },
+        {
+          "id": "75e25cf9-2376-46e3-8969-6e87632e6fc2",
+          "card": "87d35d3b-9c52-4bc2-b8dc-10cd068384dd"
+        },
+        {
+          "id": "578521f2-8426-4683-acb9-922eac852e10",
+          "card": "96b1bdd6-ba6e-4f2c-9cfb-cd0b66ad688a"
+        },
+        {
+          "id": "2f336dc3-ed09-40d4-b6da-98d9d597d695",
+          "card": "699b379f-81d9-4714-9cd8-8ad23b9d3083"
+        },
+        {
+          "id": "b73aa509-9df5-4440-a94c-9cf159040a17",
+          "card": "be7b5ede-c0a0-41f3-9e8d-9297fcd047ef"
+        },
+        {
+          "id": "f5e7e506-eb39-48cd-88f0-76ccf9a6357d",
+          "card": "52ebfc19-6835-4ff4-89d8-a31775184c6b"
+        },
+        {
+          "id": "4f261d5c-b1c8-4c91-970d-a352959964ae",
+          "card": "a4b9b166-206c-4d8f-8adb-c2b1bfd7aac9"
+        },
+        {
+          "id": "644170ea-cf8e-47bf-85c1-a8d7313ece64",
+          "card": "0f805520-7049-4b74-a81e-e114836722c1"
+        },
+        {
+          "id": "b44f361d-3e5b-4c01-aa7b-3a566f6415fd",
+          "card": "e1310667-b7b1-46a3-a7cc-9dedf0004a6d"
+        },
+        {
+          "id": "bdd9823c-0ef4-478f-aacb-8858670b884b",
+          "card": "92b704a2-2a0c-4b3b-89a7-1aa75d0c8839"
+        },
+        {
+          "id": "649de504-3632-4ade-8bb0-ee4a5b58de6f",
+          "card": "bbb9d492-1892-4e26-a612-02f94466fab4"
+        },
+        {
+          "id": "80f73e98-f2ea-4939-a02c-a380cebe2701",
+          "card": "543b6ed4-a43f-40c7-9fff-04d460ed5eb5"
+        },
+        {
+          "id": "d93e53fd-433e-422b-b683-64a71d7609e4",
+          "card": "2f2b269c-2004-492c-997c-e869d6da2ba8"
+        },
+        {
+          "id": "d6256629-e5b7-46dc-9582-1a6106295b3e",
+          "card": "707947b0-9982-4358-8740-e959e5a55369"
+        },
+        {
+          "id": "ec45a57d-d5b3-40f7-a50c-a79da3a78cc9",
+          "card": "218d2fbc-8c7d-4eef-a416-bac2969b63ba"
+        },
+        {
+          "id": "ebc720ad-28b0-423d-9d1c-457cbc009f1c",
+          "card": "2baae5a0-5a84-41df-af2e-156d5f74f467"
+        },
+        {
+          "id": "ee9042e5-1211-4415-9ced-d5f40cd4d19d",
+          "card": "82012f6e-bdb2-4f24-b3e2-089710e07b22"
+        },
+        {
+          "id": "e15dc5e4-551b-494a-b26b-e540982494f4",
+          "card": "9fd1fdfa-5415-4269-b30b-1bd7b1bda039"
+        },
+        {
+          "id": "fec80b96-afae-428c-9e06-f2a49106829a",
+          "card": "6514cc97-4946-4e2c-af69-86814a19843c"
+        },
+        {
+          "id": "45838d69-e2ef-468b-8f8e-7fc3038351f6",
+          "card": "65711544-fc62-4c1c-842a-f2e9caa6ee4c"
+        },
+        {
+          "id": "e6c31644-5916-4d0c-85fa-68d09c7be911",
+          "card": "c62e0ce3-e611-4615-972b-55cc550c4558"
+        },
+        {
+          "id": "b2c20710-07f1-4043-958f-1fb70d9d67bd",
+          "card": "26918f88-d1cd-4e5c-b2c5-f1b18e2ed07f"
+        },
+        {
+          "id": "838d80b5-7320-4c91-9e10-309fa221a0fa",
+          "card": "031481ef-0b11-40ea-9b69-59614f1f45a0"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "President of Machinex",
+      "id": 1192020
+    }
+  }
+}

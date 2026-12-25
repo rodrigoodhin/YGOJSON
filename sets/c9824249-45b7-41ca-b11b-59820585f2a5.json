@@ -1,0 +1,134 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "c9824249-45b7-41ca-b11b-59820585f2a5",
+  "name": {
+    "en": "Yu-Gi-Oh! Championship Series 2026 prize cards"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "26YC-EN",
+      "image": "https://img.yugipedia.com/e/e7/YCSW-PromoEN.png",
+      "cardImages": {
+        "limited": {}
+      },
+      "cardInfo": {
+        "limited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "image": "https://img.yugipedia.com/e/e7/YCSW-PromoEN.png",
+      "cards": [
+        {
+          "id": "3705ed5a-04d8-4e12-85ba-ee88431677dc",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "super"
+        },
+        {
+          "id": "cd39a9bc-c097-4438-811c-b4374673eed5",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "ultra"
+        },
+        {
+          "id": "abf3dd79-6c03-489c-acfb-f5a8819c2ad7",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "8830982c-1fd1-4db3-8878-91cd80627fc1",
+          "card": "f9416d3f-4611-45ff-b993-52b75d6861a7",
+          "suffix": "003",
+          "rarity": "super"
+        },
+        {
+          "id": "de580045-1526-4e54-b75b-9b2abb0e5011",
+          "card": "5f925c26-760d-46c2-ba6e-f796f9047471",
+          "suffix": "P01",
+          "rarity": "rare"
+        },
+        {
+          "id": "d2cf21c3-7fef-48b1-b912-e589561b309f",
+          "card": "61d244e6-8ced-4c36-a928-de1d3a0c5a63",
+          "suffix": "P02",
+          "rarity": "rare"
+        },
+        {
+          "id": "3e7d5876-b0a2-42be-9c35-f2215ac031dd",
+          "card": "c9b260a5-9425-4760-aa12-c08075b304be",
+          "suffix": "P03",
+          "rarity": "rare"
+        },
+        {
+          "id": "667bb767-d042-4213-8923-ee8c8d60064d",
+          "card": "d15ea879-903e-481a-9ad1-774823a8518b",
+          "suffix": "P04",
+          "rarity": "rare"
+        },
+        {
+          "id": "89450411-be25-450c-bb1d-81a1c3c1cd33",
+          "card": "a4cbeef5-b0cb-42f3-9f43-baa542f76e6c",
+          "suffix": "P05",
+          "rarity": "rare"
+        },
+        {
+          "id": "75d15571-968c-4288-a112-20c074711861",
+          "card": "846ce79f-da67-4824-b2d4-a5220aec067b",
+          "suffix": "P06",
+          "rarity": "rare"
+        },
+        {
+          "id": "fc09d207-590d-498b-88a7-4916e6968433",
+          "card": "29d0013b-2b95-4e47-9921-403187c94dd7",
+          "suffix": "P07",
+          "rarity": "rare"
+        },
+        {
+          "id": "79a1762e-5ef6-4d48-9337-32201ec79205",
+          "card": "7c6b3a37-b4a9-4cc2-92c0-869f1f596868",
+          "suffix": "P08",
+          "rarity": "rare"
+        },
+        {
+          "id": "c75e9763-c870-4cf5-b30f-62ee64fbb224",
+          "card": "485f5c46-fbda-480c-a850-742fca2d1ce5",
+          "suffix": "P09",
+          "rarity": "rare"
+        },
+        {
+          "id": "54f67417-058f-4327-a43e-f960da96f217",
+          "card": "7814f26d-a7e7-4b1b-9932-2bb738a30c49",
+          "suffix": "P10",
+          "rarity": "rare"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Championship Series 2026 prize cards",
+      "id": 1210928
+    }
+  }
+}

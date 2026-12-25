@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "9351e180-b29f-404e-9538-ab15ea10255b",
+  "text": {
+    "en": {
+      "name": "Space Megatron",
+      "effect": "N/A",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30e1\u30ac\u30c8\u30ed\u30f3"
+    }
+  },
+  "cardType": "monster",
+  "passwords": [],
+  "images": [
+    {
+      "id": "c11f301d-37bc-4df9-8d30-f4468fefac02",
+      "card": "https://img.yugipedia.com/3/37/MZMC-BoxEN.png"
+    }
+  ],
+  "sets": [
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Space Megatron",
+        "id": 1237306
+      }
+    ]
+  },
+  "series": []
+}

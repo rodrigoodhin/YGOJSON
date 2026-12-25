@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "92c89130-2341-40c5-bd66-f0f00d84831d",
+  "date": "2026-09-03",
+  "name": {
+    "en": "Evil Cyber Agent"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/e/e3/Evil_Cyber_Agent-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "8360078f-e64e-42fd-a062-59bd6f7ef111",
+          "card": "29335e6c-ea71-4d14-99c2-525a4665de2b"
+        },
+        {
+          "id": "6d75439e-d106-4ef6-8d62-012b1371d11d",
+          "card": "686a3b9b-011d-41d5-85b8-bb1d90e8bf2c"
+        },
+        {
+          "id": "1d2be722-24f0-4e16-80a3-406db0f3ac72",
+          "card": "3339ceca-af97-4736-a6d5-63b6a1dc24ab"
+        },
+        {
+          "id": "2fc6dddb-909d-497d-9126-fa9f451c6a6c",
+          "card": "f558453c-01af-492d-9e21-a666fa4db066"
+        },
+        {
+          "id": "04347f8e-75e1-4238-b5be-0f3dbf74dc34",
+          "card": "fe5dd16e-6c20-4f7c-848d-f79bd9ae4e14"
+        },
+        {
+          "id": "d18e8395-4d5c-4ad8-ab2b-45534354222d",
+          "card": "90367715-a1b8-41e0-abd9-2f59c98789e5"
+        },
+        {
+          "id": "3b329086-5e58-44ff-98b2-11334872a368",
+          "card": "f7bb649a-0f03-41c8-8f1b-0dca751763af"
+        },
+        {
+          "id": "b8eb1e3e-6bc8-495e-897c-59d2ce8395b7",
+          "card": "9bdaecd0-4b6c-4a40-a479-d4ae72a615fc"
+        },
+        {
+          "id": "4c0a618a-8815-4de9-a8b4-4340fb092779",
+          "card": "9ecfc4ba-581a-476b-aee6-3f6689c2db5c"
+        },
+        {
+          "id": "211d5bb1-8fb1-4a3b-9393-05cdf56db1a7",
+          "card": "fe66bb54-4a10-40eb-a1fc-1c2faf5ffa65"
+        },
+        {
+          "id": "b02c2031-740c-4396-874d-d178b1155052",
+          "card": "49c12224-064d-4e1b-b159-e9dc9c658544"
+        },
+        {
+          "id": "c8149698-589d-4a42-8aa4-77ae81d7557f",
+          "card": "b27af9a5-bb7e-44a4-90b7-76d0d71759af"
+        },
+        {
+          "id": "c3f6f71d-ead2-41a8-99ab-f352eff9f071",
+          "card": "98d2a939-3d20-4942-8f76-04afe8b5b76a"
+        },
+        {
+          "id": "36f810b1-083b-4a47-8b72-b4f23976c4a2",
+          "card": "e503b511-b3e5-4180-8239-c51028c98ea6"
+        },
+        {
+          "id": "792bb03c-e68c-4d3c-8b3a-23298e553693",
+          "card": "c8961d88-b9e3-41de-a52c-18b8eae4277d"
+        },
+        {
+          "id": "6d41287a-656d-46ff-960b-87b31a86b56e",
+          "card": "f045f73a-24f4-4b66-b274-da2e8a5d9b0c"
+        },
+        {
+          "id": "939cab9c-c9d3-48ee-a6aa-790fbd2769f8",
+          "card": "ef1aeeb7-c343-4e6d-89ab-dc6f13d74a36"
+        },
+        {
+          "id": "b8c85a59-e2bb-4b25-828e-5ed45b610288",
+          "card": "7670ff84-b6c3-4e2d-99a7-dfb51ece4ca2"
+        },
+        {
+          "id": "21ddcea4-8419-49be-bfc9-8dc2d88730b4",
+          "card": "051222e1-846f-4586-b758-7f942c9ec771"
+        },
+        {
+          "id": "75510c18-aae0-46c1-b981-625d6f32fdb7",
+          "card": "d2cf3ca6-0b77-46c2-9a33-c0b483717a1c"
+        },
+        {
+          "id": "ff939668-23a7-4ab7-9ffc-e22aef300f8e",
+          "card": "aff40712-ea97-4bb0-8b8d-25b72c3b4ceb"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Evil Cyber Agent",
+      "id": 1219845
+    }
+  }
+}

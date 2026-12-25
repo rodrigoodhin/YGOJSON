@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "7441a9b5-6d22-4287-b53e-1ed38792a03d",
+  "name": {
+    "en": "V Jump April 2027",
+    "ja": "\uff36\u30b8\u30e3\u30f3\u30d7 \uff12\uff10\uff12\uff17\u5e74 \uff14\u6708\u53f7 \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "VJMP-JP",
+      "date": "2027-02-01",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "d1e8b1c1-badd-4c06-9558-ed439c5e0092",
+          "card": "7a6664bb-f259-49b2-acf7-e98c56ab3742",
+          "suffix": "30?",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "V Jump April 2027 promotional card",
+      "id": 1250813
+    }
+  }
+}

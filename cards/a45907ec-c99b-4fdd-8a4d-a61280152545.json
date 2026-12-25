@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "a45907ec-c99b-4fdd-8a4d-a61280152545",
+  "text": {
+    "en": {
+      "name": "Diabellstar, the Seeker of Sinful Spoils",
+      "effect": "If \"Sinful Spoils of Subversion - Snake-Eye\" or \"Snake-Eyes Poplar\" is in either GY, you can Special Summon this card (from your hand). You can only Special Summon \"Diabellstar, the Seeker of Sinful Spoils\" once per turn this way. You can only use each of the following effects of \"Diabellstar, the Seeker of Sinful Spoils\" once per turn. You can banish 1 \"Sinful Spoils of Doom - Rciela\" from your GY; destroy all Spells/Traps your opponent controls. During your opponent's turn (Quick Effect): You can banish 1 \"Sinful Spoils of Betrayal - Silvera\" from your GY; destroy all monsters your opponent controls.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u201c\u7f6a\u5b9d\u72e9\u308a\u306e\u60aa\u9b54\u201d\u30c7\u30a3\u30a2\u30d9\u30eb\u30b9\u30bf\u30fc"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "spellcaster",
+  "classifications": [
+    "effect"
+  ],
+  "level": 7,
+  "atk": 2500,
+  "def": 2000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "764a488e-0420-41fc-9850-1d3df17ac598",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100461000.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100461000.jpg"
+    }
+  ],
+  "sets": [
+    "6c3f34c9-989a-4664-b463-8085ad1f5c47"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Diabellstar, the Seeker of Sinful Spoils",
+        "id": 1226094
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100461000,
+      "name": "diabellstar-the-seeker-of-sinful-spoils-15954"
+    }
+  },
+  "series": [
+    "58e6a0dd-c818-4520-8c42-6927a01a79c5",
+    "7d38be61-f108-4017-b13d-bcd8640b751c"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "754fd81e-ba46-46c5-ac1e-5f220be598e4",
+  "name": {
+    "en": "Jump Victory Carnival 2026 promotional cards",
+    "ja": "\u30b8\u30e3\u30f3\u30d7\u30d3\u30af\u30c8\u30ea\u30fc\u30ab\u30fc\u30cb\u30d0\u30eb\uff12\uff10\uff12\uff16 \u7279\u5178\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "YCTC-JP",
+      "date": "2026-07-19",
+      "image": "https://img.yugipedia.com/8/82/RDVC26-PromoJP.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000100665000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/8/82/RDVC26-PromoJP.png",
+      "cards": [
+        {
+          "id": "c6395920-46eb-4f2c-a5fb-8226ae67dc7b",
+          "card": "f5f72248-8d7c-4613-90b0-8cc7ee3cf615",
+          "suffix": "004",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Jump Victory Carnival 2026 promotional cards",
+      "id": 1194609
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "48d178c6-76f9-407c-92d4-1090fed277e7",
+  "date": "2026-06-26",
+  "name": {
+    "en": "The End of Dominion"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/5/5f/TheEndofDominion.png",
+      "cards": [
+        {
+          "id": "6136fdfc-34f8-413f-87af-3d88f5c7532c",
+          "card": "a7184b23-4dfb-4298-a93a-4503d86bea3a"
+        },
+        {
+          "id": "93b45c19-15e3-4c70-a762-6977de56e533",
+          "card": "6fc24e9e-6e0e-49a9-9eb5-c53319e17fb4"
+        },
+        {
+          "id": "22b0ec0e-6818-4cf2-bcd0-8589a6809d00",
+          "card": "de5536d9-2ab9-4e38-8527-1513a8b0ac58"
+        },
+        {
+          "id": "c8a238d1-b91c-4aac-8008-6221f2c1cd0b",
+          "card": "46498ed9-4ca2-4b1c-b013-492d3d184055"
+        },
+        {
+          "id": "9131feda-c581-4a30-986a-a64b620cbaed",
+          "card": "af601ab6-a231-4227-8f56-2b0ee785d6a4"
+        },
+        {
+          "id": "61ea067f-6be0-469d-8b07-0e9d6ce01113",
+          "card": "e98a6834-799e-492e-9fa5-f035682de3d6"
+        },
+        {
+          "id": "24db52f7-e3ca-4e2b-8c96-3b600a192ac8",
+          "card": "53b229cb-e540-4844-b5ac-cc0a050386fa"
+        },
+        {
+          "id": "7dd8636d-84ed-443a-9488-9fe76da66938",
+          "card": "ed669d6c-7871-4652-82ed-4f084a7435a2"
+        },
+        {
+          "id": "3b162d90-7779-429c-a509-555e6b666c6c",
+          "card": "5a8254a9-3b1d-4059-a469-32e18598a452"
+        },
+        {
+          "id": "7f5325a2-823d-43ce-b588-ce5dec12bdbf",
+          "card": "53632090-12c2-4597-a42a-63825eb7a876"
+        },
+        {
+          "id": "383cb808-ef1c-4344-bb2b-1bc0fd1159b6",
+          "card": "dc284405-c72b-4745-b67b-4529f4aa5941"
+        },
+        {
+          "id": "521108f0-1c30-46a7-9485-a8b91b6811b5",
+          "card": "b504558e-5bd4-4569-a580-cd67e7d52438"
+        },
+        {
+          "id": "9f04cf95-b4d6-48ed-9b9c-727f1b71d854",
+          "card": "eb5973de-baad-428b-b6c7-f4deb2c8350a"
+        },
+        {
+          "id": "3767e3df-cc91-409b-839d-69ebc8edb11f",
+          "card": "8d41ce9d-02e2-424a-b486-e3050c799998"
+        },
+        {
+          "id": "d3e6c319-ea28-4534-af82-1e151334cf31",
+          "card": "f867cf18-fbee-4c77-8b4d-7e106b9942a2"
+        },
+        {
+          "id": "369ddd2e-a4f6-4707-854b-86218d111be5",
+          "card": "c5a3bdad-c90d-4e27-a573-f97f4a2e7247"
+        },
+        {
+          "id": "84eea63f-2bf9-4577-8180-d881c7e5fa54",
+          "card": "c0b612bc-af23-4c4c-a9f0-10f8ab7e7f4c"
+        },
+        {
+          "id": "e11fe49d-e138-4267-9f4f-cb95097c7515",
+          "card": "45468e83-b9bd-4462-b62b-a255fbd9976f"
+        },
+        {
+          "id": "9a4a529d-6414-4b8d-a3c5-40a33f2b4669",
+          "card": "01c86db2-91e0-4317-b603-3db0a4e524d5"
+        },
+        {
+          "id": "a88892bb-3cba-433b-8894-7b16171dc05f",
+          "card": "c1e024f3-1fa2-42f6-9558-e9f88ae99a2f"
+        },
+        {
+          "id": "db58e21b-8ebe-44dd-b236-fe93715ece97",
+          "card": "70bb1f34-86cd-4da9-8c76-bbc0c55e66f9"
+        },
+        {
+          "id": "81bc23b5-c0a3-491f-a6d6-2d3c5953158f",
+          "card": "7c9a6bb6-904b-46be-97d3-11021543a34d"
+        },
+        {
+          "id": "40544da4-a8de-4041-b1db-abda1868b78c",
+          "card": "b37b0066-f132-4f71-a622-1efe8935fb00"
+        },
+        {
+          "id": "7301fc60-54b6-4382-9cce-9d684daa5ee6",
+          "card": "b0ca93fe-e0e6-4813-a10b-c08743503875"
+        },
+        {
+          "id": "99908ac3-eaa8-49e8-9b4a-99ee21a06fca",
+          "card": "deab6845-a4a4-4242-8c18-8f0b5610798c"
+        },
+        {
+          "id": "0ecd12f2-734f-426b-b48f-f22f5c3c1988",
+          "card": "da480992-1163-4102-abe6-08fbd6cd0781"
+        },
+        {
+          "id": "72a7d872-3d68-4b84-8363-2d930144309f",
+          "card": "55a7f183-8040-4de2-9f69-84927c1ea39e"
+        },
+        {
+          "id": "8b8b9635-4c6f-4b8a-934f-8c7651e7cfd7",
+          "card": "ad5d27ee-213a-490a-815a-51ee9ccbfa72"
+        },
+        {
+          "id": "cdf3807f-11c9-4cdb-bd4b-daea94849e10",
+          "card": "403fe108-b3ef-498d-bc04-979bdaf7decb"
+        },
+        {
+          "id": "fb506ae1-2693-4e8f-bd26-109552903bd3",
+          "card": "7803dc1b-d9b7-4153-b48e-68acf4f30991"
+        },
+        {
+          "id": "33684f79-8e16-4037-9671-0cb0b5995355",
+          "card": "4ac7c70d-8cb7-4e83-a9b9-27df2927387c"
+        },
+        {
+          "id": "cd74fa50-42dd-4eb0-8050-b6035ac8a705",
+          "card": "a95b1e46-5f8b-4f9f-8267-60e2024f6294"
+        },
+        {
+          "id": "ef818c9a-2325-4b41-9d48-227a36f87fb0",
+          "card": "c42b779a-3ae8-4cee-a055-12a1f33083b6"
+        },
+        {
+          "id": "f740d5ff-3cbe-40f2-b26a-fbeab2cc88d4",
+          "card": "4ef6fc0a-b8a0-44dd-8dcb-95b126b2af2a"
+        },
+        {
+          "id": "90852b3e-27d3-417d-99ca-4f0a0daa04f0",
+          "card": "5343e30f-24cc-4d96-a079-404e0c4fb3cc"
+        },
+        {
+          "id": "c3160200-2f87-4326-b6b1-5fc97c682e2d",
+          "card": "be9b29a2-997f-42ab-9f10-0e5cbcba2a4f"
+        },
+        {
+          "id": "170948cd-3c4e-479a-98e5-87e6f52dc1aa",
+          "card": "9a16ffb3-4a7a-4fd9-883c-9ba22de466fe"
+        },
+        {
+          "id": "34b40144-c137-44f4-80ea-7c5725263a71",
+          "card": "09731c21-ba15-4119-9a6f-919fcbc2c589"
+        },
+        {
+          "id": "d27e165f-e7c8-4f36-b63f-7168cdd248c1",
+          "card": "8fcd18d3-e86d-4269-89cb-fe8c4a32edb2"
+        },
+        {
+          "id": "a02738b8-f54d-4f02-8835-db845274e5fd",
+          "card": "afa4e7c1-6b5c-4bdb-a858-add62484285b"
+        },
+        {
+          "id": "f024ebc6-46b4-4e8a-a49a-f7e8acd44a20",
+          "card": "d4e53fd0-3aa8-413b-a5bf-ac7c925ca88e"
+        },
+        {
+          "id": "e9b38a99-01bb-480f-95cf-34eacc43814b",
+          "card": "df461eac-5843-40cf-80b2-f0b37a216940"
+        },
+        {
+          "id": "188b6b6a-801e-4039-98a6-c3a6537d0aa8",
+          "card": "3de14c1e-cf75-4084-8ee2-232b56473599"
+        },
+        {
+          "id": "fc28ffcb-def4-41a0-a472-368a0e26430a",
+          "card": "2214dfce-26a9-42e1-bf2d-935fd393ab9f"
+        },
+        {
+          "id": "72fc3cfb-f4e1-47e8-9df8-6f9b3cc713a0",
+          "card": "c90ad497-b0dc-44a8-8f73-6ce1c7054837"
+        },
+        {
+          "id": "982adab8-e325-4f16-8a0d-d0dc6df43490",
+          "card": "ab632a4e-d0e6-4788-94b1-128cc29a39c5"
+        },
+        {
+          "id": "856c4c50-f75b-42cb-82a3-eea53afcfec6",
+          "card": "40060098-792f-47fa-9ec0-8c94eda92916"
+        },
+        {
+          "id": "bf8646f4-2484-469e-95e1-d3102cb92bf6",
+          "card": "c7924efc-46bb-4cb8-a5ad-20db5a14ab6e"
+        },
+        {
+          "id": "43361699-5c2b-49fb-8a72-ffddc311996e",
+          "card": "2f69ddd1-94e7-4360-b59b-d0723fa86737"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The End of Dominion",
+      "id": 1204396
+    }
+  }
+}

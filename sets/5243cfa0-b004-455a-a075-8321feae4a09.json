@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "5243cfa0-b004-455a-a075-8321feae4a09",
+  "date": "2026-06-04",
+  "name": {
+    "en": "The Hotheads of the Great Sand Sea"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/6/6e/The_Hotheads_of_the_Great_Sand_Sea-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "6eef6e7e-2a39-4420-a48d-a7d068019140",
+          "card": "150c4435-140b-4499-8169-e1dc982cbd34"
+        },
+        {
+          "id": "ba7c9152-2502-4bbd-b09e-cc2b0bbf8f51",
+          "card": "efaae4da-51e1-4860-a713-dacfd80528a3"
+        },
+        {
+          "id": "e57f64f3-8953-4022-8f01-5df1327742b4",
+          "card": "069f8597-3ef5-4cf5-aabc-b6dc7ecd672f"
+        },
+        {
+          "id": "dfe90d98-34f5-4ed7-a0af-06025b592340",
+          "card": "e8a80e38-6dbf-4561-9d16-d1dcd243fa02"
+        },
+        {
+          "id": "56b437e4-f11e-4436-80e8-5c0753ce4ff0",
+          "card": "61a03411-31bb-4f74-b6c1-b01c197a1cdd"
+        },
+        {
+          "id": "47c65c04-7d66-4de1-861d-55e444141b36",
+          "card": "9a7ffb31-fd93-4932-9fcd-31cfe243bab7"
+        },
+        {
+          "id": "fb3a493b-63d2-4337-b95e-121b68ba6d1b",
+          "card": "1376aeb1-cd30-4e5b-9976-ab408c9ae253"
+        },
+        {
+          "id": "4dbd7b7c-18e8-4be5-993c-69a9c83d65f0",
+          "card": "ac348add-7274-4b3e-93a7-8ba4c54b9b61"
+        },
+        {
+          "id": "1a0155ad-3236-4061-bfc0-31dc74382f6e",
+          "card": "2044e795-50a6-4187-9167-128858a0b336"
+        },
+        {
+          "id": "66d2c939-72f6-441c-8324-63c0bf1532bb",
+          "card": "5bf0e2fd-cf4b-4a8b-a4d8-83727f1beec5"
+        },
+        {
+          "id": "ea017897-ab30-445b-b9d3-a312298a5257",
+          "card": "074a4037-f722-457f-a02a-2e5b3d067b74"
+        },
+        {
+          "id": "d0549b85-43a1-4ab6-bb19-7458f65824d6",
+          "card": "990ac4c5-5d18-4116-829c-a99287a894c3"
+        },
+        {
+          "id": "5ab609cc-a20d-4bdc-92a7-9c8007c98ea6",
+          "card": "411adaea-9eed-4c9c-81d0-db26aa42bbe8"
+        },
+        {
+          "id": "8b6da5e7-9fe8-4b06-9edc-866a85a70a35",
+          "card": "f57176e1-5e49-4929-be8e-b21f04f56ae0"
+        },
+        {
+          "id": "5c6b28af-4b7d-4fbc-9d62-1a5a4a9d48e4",
+          "card": "0b2e97fe-6f18-49d0-a6a4-ef4d4d87764e"
+        },
+        {
+          "id": "76b20452-d8f4-4b3a-8c4c-d8fbaf683be2",
+          "card": "a9771396-f3fb-488f-9c66-2e123f519d46"
+        },
+        {
+          "id": "40a557f6-4f72-4733-9550-e1eaf744c533",
+          "card": "61f678a7-09c0-4059-82cf-22fc5c8126a1"
+        },
+        {
+          "id": "f41969ab-0497-4115-8f0e-be633884ea73",
+          "card": "65420eee-6537-4223-a88d-cdd34b274b5d"
+        },
+        {
+          "id": "f9e7a352-37a9-46af-9e30-968a6894b633",
+          "card": "c2db2c1c-cb09-442c-8316-cdbe8e046d77"
+        },
+        {
+          "id": "19d255eb-9b0c-4022-9f70-eb9e2041caae",
+          "card": "b5c13656-a592-41f7-92ce-be26a0dcf63c"
+        },
+        {
+          "id": "51f7baf3-5d8a-435e-869c-136deb8d62b7",
+          "card": "b1ec1f7a-e14f-48b8-ba29-199db2d69bbc"
+        },
+        {
+          "id": "0c4c9ed5-3b5c-4cfe-be7f-a1cd29dca7b8",
+          "card": "35aa1616-0450-435c-97b7-5d3afd64fd55"
+        },
+        {
+          "id": "4f5dcec7-bda1-4403-93a8-7c9eeebd19cd",
+          "card": "43a45cf5-09e2-4390-a1a9-32744a46608e"
+        },
+        {
+          "id": "19426d9c-5213-49a0-bc18-2b4e813b0ede",
+          "card": "8968ddae-4a45-4242-9a00-b139a106a97b"
+        },
+        {
+          "id": "11dcde4b-089d-45e5-b0f8-4a268a02e676",
+          "card": "24c66c54-2c7a-4af6-8c7c-c295fa25375b"
+        },
+        {
+          "id": "99f45cd4-13c6-46ac-a640-4f0163217bb1",
+          "card": "235a2c4b-5454-405a-b0a4-cd77500fee5a"
+        },
+        {
+          "id": "2e34c8a4-12e7-4d9e-899f-0e56fb756766",
+          "card": "3ddf0e51-bd2c-4f55-b7ab-5694d97dc3b0"
+        },
+        {
+          "id": "3bff6708-90e8-4167-aed5-ef867a36811c",
+          "card": "f89168ae-a30e-4e81-9586-cedd7eafe260"
+        },
+        {
+          "id": "4a0910c4-7684-4d65-997f-a32caf3ad642",
+          "card": "cc8f4aa3-e81f-4747-92d4-b19c45cfa1c6"
+        },
+        {
+          "id": "5191d606-e0f2-41fd-b785-060b8bbf4e7a",
+          "card": "73cdab86-9adc-4eae-af65-6745cb52556a"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Hotheads of the Great Sand Sea",
+      "id": 1199893
+    }
+  }
+}

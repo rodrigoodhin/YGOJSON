@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "62bea19e-3e4f-403e-8305-d953cbb7a71e",
+  "name": {
+    "en": "V Jump October 2026",
+    "ja": "\uff36\u30b8\u30e3\u30f3\u30d7 \uff12\uff10\uff12\uff16\u5e74 \uff11\uff10\u6708\u53f7 \u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "VJMP-JP",
+      "date": "2026-08-21",
+      "image": "https://img.yugipedia.com/3/3c/VJMP-2026-10-Cover.png",
+      "cardImages": {
+        "unlimited": {
+          "2828f765-1b2a-46ee-bbf9-2645b977e56a": "https://img.yugipedia.com/5/5a/DestinedDuel-VJMP-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "2828f765-1b2a-46ee-bbf9-2645b977e56a": {
+            "image": "https://img.yugipedia.com/5/5a/DestinedDuel-VJMP-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009616000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/3/3c/VJMP-2026-10-Cover.png",
+      "cards": [
+        {
+          "id": "2828f765-1b2a-46ee-bbf9-2645b977e56a",
+          "card": "29ef9088-1cbb-41e3-a787-83507732fe92",
+          "suffix": "296",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "V Jump October 2026 promotional card",
+      "id": 1207124
+    }
+  }
+}

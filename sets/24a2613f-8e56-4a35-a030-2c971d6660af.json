@@ -1,0 +1,120 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "24a2613f-8e56-4a35-a030-2c971d6660af",
+  "name": {
+    "en": "Yu-Gi-Oh! Tag Force GX promotional cards",
+    "ja": "\u904a\u622f\u738b \uff34\uff21\uff27 \uff26\uff2f\uff32\uff23\uff25 \uff27\uff38 \u540c\u68b1\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "TFGX-EN",
+      "date": "2027-02-16",
+      "image": "https://img.yugipedia.com/4/44/TFGX-VideoGameEN.png",
+      "cardImages": {
+        "limited": {}
+      },
+      "cardInfo": {
+        "limited": {}
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {}
+    },
+    "jp": {
+      "language": "ja",
+      "prefix": "TFGX-JP",
+      "date": "2027-02-16",
+      "cardImages": {
+        "limited": {}
+      },
+      "cardInfo": {
+        "limited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "image": "https://img.yugipedia.com/4/44/TFGX-VideoGameEN.png",
+      "cards": [
+        {
+          "id": "0aed1a5c-a617-4d97-b0bc-49cd441c645e",
+          "card": "d9885d8b-17a3-4b54-8e01-63d67c1684d3",
+          "suffix": "001",
+          "rarity": "starlight"
+        },
+        {
+          "id": "83e31b16-2b25-4894-bb7e-f1690484bb6f",
+          "card": "ba354b30-c457-49e6-a06a-698e57073f89",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "fea1d337-dfe7-4278-b855-551031a02366",
+          "card": "54909b26-8d86-4b99-bb51-583bb0326d85",
+          "suffix": "003",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "587a66d5-84cc-4315-9c6f-779f9e955ae6",
+          "card": "d9885d8b-17a3-4b54-8e01-63d67c1684d3",
+          "suffix": "001",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "83e31b16-2b25-4894-bb7e-f1690484bb6f",
+          "card": "ba354b30-c457-49e6-a06a-698e57073f89",
+          "suffix": "002",
+          "rarity": "ultra"
+        },
+        {
+          "id": "fea1d337-dfe7-4278-b855-551031a02366",
+          "card": "54909b26-8d86-4b99-bb51-583bb0326d85",
+          "suffix": "003",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Tag Force GX promotional cards",
+      "id": 1223662
+    }
+  }
+}

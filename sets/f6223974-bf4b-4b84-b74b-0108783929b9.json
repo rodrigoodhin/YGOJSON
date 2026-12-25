@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "f6223974-bf4b-4b84-b74b-0108783929b9",
+  "name": {
+    "en": "Yu-Gi-Oh! Summer Challenge 2009 promotional card",
+    "ja": "\u904a\u622f\u738b\u30c1\u30e3\u30ec\u30f3\u30b82009\u590f"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "YSD4-JPP",
+      "date": "2009-08-09",
+      "image": "https://img.yugipedia.com/9/96/YSD4-PromoJP.jpg",
+      "cardImages": {
+        "unlimited": {
+          "f2e14a28-a3cb-4b93-bebd-e7ae3772ab4b": "https://img.yugipedia.com/f/fe/GaiaKnighttheForceofEarth-YSD4-JP-NR.png",
+          "6c970467-02e4-4dfa-90d2-ddcb16951071": "https://img.yugipedia.com/5/54/GaiaKnighttheForceofEarth-YSD4-JP-NPR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "6c970467-02e4-4dfa-90d2-ddcb16951071": {
+            "image": "https://img.yugipedia.com/5/54/GaiaKnighttheForceofEarth-YSD4-JP-NPR.png"
+          },
+          "f2e14a28-a3cb-4b93-bebd-e7ae3772ab4b": {
+            "image": "https://img.yugipedia.com/f/fe/GaiaKnighttheForceofEarth-YSD4-JP-NR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/9/96/YSD4-PromoJP.jpg",
+      "cards": [
+        {
+          "id": "f2e14a28-a3cb-4b93-bebd-e7ae3772ab4b",
+          "card": "f43aa51c-99db-48c4-8571-13ab71f50bad",
+          "suffix": "01",
+          "rarity": "shortprint"
+        },
+        {
+          "id": "6c970467-02e4-4dfa-90d2-ddcb16951071",
+          "card": "f43aa51c-99db-48c4-8571-13ab71f50bad",
+          "suffix": "01",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Summer Challenge 2009 promotional card",
+      "id": 169016
+    }
+  }
+}

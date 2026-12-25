@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "6c3a5b00-1820-48c9-b02b-8e2a725c1820",
+  "name": {
+    "en": "Structure Deck: Deluxe Edition"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "SD2-ENDE",
+      "image": "https://img.yugipedia.com/8/88/SD-PromoEN.jpg",
+      "cardImages": {
+        "limited": {
+          "a931f419-5490-4922-be8c-7fbe627b15f9": "https://img.yugipedia.com/3/39/ArmedDragonLV7-SD1-EN-ScR-LE.jpg",
+          "ac744df0-ff28-40e6-ae05-8b8bc6454c9f": "https://img.yugipedia.com/6/68/RopeofLife-SD2-EN-ScR-LE.jpg"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "ac744df0-ff28-40e6-ae05-8b8bc6454c9f": {
+            "image": "https://img.yugipedia.com/6/68/RopeofLife-SD2-EN-ScR-LE.jpg"
+          },
+          "a931f419-5490-4922-be8c-7fbe627b15f9": {
+            "image": "https://img.yugipedia.com/3/39/ArmedDragonLV7-SD1-EN-ScR-LE.jpg"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "image": "https://img.yugipedia.com/8/88/SD-PromoEN.jpg",
+      "cards": [
+        {
+          "id": "a931f419-5490-4922-be8c-7fbe627b15f9",
+          "card": "f81de953-21b6-4c68-bfea-aa9e475cd241",
+          "suffix": "1",
+          "rarity": "secret"
+        },
+        {
+          "id": "ac744df0-ff28-40e6-ae05-8b8bc6454c9f",
+          "card": "28e99b9d-9ecc-4576-83fd-82cb36a71ac7",
+          "suffix": "1",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Structure Deck: Deluxe Edition",
+      "id": 144118
+    }
+  }
+}

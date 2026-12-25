@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "52ce3956-9169-444f-a22e-df16dba632d5",
+  "name": {
+    "en": "Duelist Card Protector: Magician of Dark Chaos - Black Chaos"
+  },
+  "locales": {
+    "ae": {
+      "language": "ae",
+      "prefix": "26YC-AEH",
+      "date": "2027-01-24",
+      "image": "https://img.yugipedia.com/1/13/26YCH2-PromoAE.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "ae"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/1/13/26YCH2-PromoAE.png",
+      "cards": [
+        {
+          "id": "badffa8c-254b-4c77-93b0-684b409e79fe",
+          "card": "3885abe4-952c-4b25-acaa-94bcd77a937d",
+          "suffix": "02",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Duelist Card Protector: Magician of Dark Chaos - Black Chaos",
+      "id": 1239563
+    }
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "be6bde59-0e00-413d-9e8f-4b42af1c984f",
+  "name": {
+    "en": "I Park Mall Pop-Up Special Pack B",
+    "ko": "I PARK MALL POP-UP \ud2b9\ubcc4 \ud329 B"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "26IM-KRB",
+      "date": "2026-10-15",
+      "image": "https://img.yugipedia.com/f/f1/26IMB-BoosterKR.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1010001732000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/f/f1/26IMB-BoosterKR.png",
+      "cards": [
+        {
+          "id": "196202fa-d096-40e1-9b16-6c177a3c6838",
+          "card": "431a6148-ab71-445d-bb82-a18d339701e5",
+          "suffix": "01",
+          "rarity": "common"
+        },
+        {
+          "id": "c1d31cad-0c10-49c5-8e46-dfbba22b1b17",
+          "card": "431a6148-ab71-445d-bb82-a18d339701e5",
+          "suffix": "01",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "6b570761-8042-40cd-9e77-ed9c77d19cee",
+          "card": "ee59059b-2c61-4b8a-a3f0-36a50c06a7d0",
+          "suffix": "02",
+          "rarity": "common"
+        },
+        {
+          "id": "f72a12fa-3a7c-49c0-96df-1163e78fab4c",
+          "card": "ee59059b-2c61-4b8a-a3f0-36a50c06a7d0",
+          "suffix": "02",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "7f29cfed-45c4-41d3-b887-84d128605a28",
+          "card": "bbd3a9f0-8b7e-467d-91c2-28165f1a3434",
+          "suffix": "03",
+          "rarity": "common"
+        },
+        {
+          "id": "60cd4e38-23ee-4028-9d42-4d5d20c7346e",
+          "card": "bbd3a9f0-8b7e-467d-91c2-28165f1a3434",
+          "suffix": "03",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "fba0da81-47a4-438e-8716-3254c9cb2ad4",
+          "card": "b3427d48-d6e8-4081-afe2-ab6353d70e9e",
+          "suffix": "04",
+          "rarity": "common"
+        },
+        {
+          "id": "a7c237be-99bc-43c6-96bd-164b3c77f0df",
+          "card": "b3427d48-d6e8-4081-afe2-ab6353d70e9e",
+          "suffix": "04",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "1895aa8e-6377-4e8a-b9f7-ddf28434df43",
+          "card": "a07fd96a-dac9-41f1-8da5-e453f9654cb7",
+          "suffix": "05",
+          "rarity": "common"
+        },
+        {
+          "id": "0383e428-a67e-485a-b0ed-1b8e2754757a",
+          "card": "a07fd96a-dac9-41f1-8da5-e453f9654cb7",
+          "suffix": "05",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "50ed6f7d-5193-4331-9d68-49dd638c2e5a",
+          "card": "408b4ae5-2d46-4c55-af62-d0367546992e",
+          "suffix": "06",
+          "rarity": "common"
+        },
+        {
+          "id": "13f8d27b-4182-4bf9-8131-f9f74a6b43a3",
+          "card": "408b4ae5-2d46-4c55-af62-d0367546992e",
+          "suffix": "06",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "1daeec80-ac2a-44e5-b08c-60b1151f6a1d",
+          "card": "654c1ae7-0447-4fe0-8e98-57cd74832902",
+          "suffix": "07",
+          "rarity": "common"
+        },
+        {
+          "id": "c6395484-2623-429f-ae17-106e12a62bf9",
+          "card": "654c1ae7-0447-4fe0-8e98-57cd74832902",
+          "suffix": "07",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "6255f1c0-c390-4379-9c94-3e40fd54828d",
+          "card": "9a54a9b2-176f-4c12-9941-1b0dfd28ebad",
+          "suffix": "08",
+          "rarity": "common"
+        },
+        {
+          "id": "d6e1216e-1133-4855-876c-e4d5460bba26",
+          "card": "9a54a9b2-176f-4c12-9941-1b0dfd28ebad",
+          "suffix": "08",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "511f9298-023a-43fe-8e84-63ec02d3fb34",
+          "card": "b2f27f6a-600c-4273-a751-a7e7f2a5d99d",
+          "suffix": "09",
+          "rarity": "common"
+        },
+        {
+          "id": "8c1a623f-fbbf-4b21-b6f4-79a0aee17721",
+          "card": "b2f27f6a-600c-4273-a751-a7e7f2a5d99d",
+          "suffix": "09",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "a559314e-1769-422c-aa19-40d3b9c0f396",
+          "card": "6dc25591-4b27-4931-b5c6-57d9b8235328",
+          "suffix": "10",
+          "rarity": "common"
+        },
+        {
+          "id": "67a61e21-720d-40a7-8b8f-2b43f7f83e05",
+          "card": "6dc25591-4b27-4931-b5c6-57d9b8235328",
+          "suffix": "10",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "75615d9e-fcfe-40ac-a9e2-d3b77729e7ea",
+          "card": "d15ea879-903e-481a-9ad1-774823a8518b",
+          "suffix": "11",
+          "rarity": "common"
+        },
+        {
+          "id": "275ec782-39ab-4dbd-826d-a1bd126c3128",
+          "card": "d15ea879-903e-481a-9ad1-774823a8518b",
+          "suffix": "11",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "d3865892-8696-404c-befb-0928141913ab",
+          "card": "7e415bd1-0395-400d-9d27-e974d582cf05",
+          "suffix": "12",
+          "rarity": "common"
+        },
+        {
+          "id": "4c0d324d-0eda-4e1a-ad1f-e69a7a39062e",
+          "card": "7e415bd1-0395-400d-9d27-e974d582cf05",
+          "suffix": "12",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "74f63af6-df2e-49d1-988f-0f655d1b8f45",
+          "card": "0bfcc499-7a45-452e-ad36-d2e2026ad580",
+          "suffix": "13",
+          "rarity": "common"
+        },
+        {
+          "id": "b48a5e13-c925-4512-befc-b81b1790dcd3",
+          "card": "0bfcc499-7a45-452e-ad36-d2e2026ad580",
+          "suffix": "13",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "43ec617e-e65a-4686-8209-70456a738a1c",
+          "card": "1cb1d9f3-6418-49cf-b974-9cf14ec30a73",
+          "suffix": "14",
+          "rarity": "common"
+        },
+        {
+          "id": "d0de832b-a82e-4436-8ec7-1df3813fb898",
+          "card": "1cb1d9f3-6418-49cf-b974-9cf14ec30a73",
+          "suffix": "14",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "47883a42-06a8-44a2-9bc0-2f12434518bc",
+          "card": "48f303de-8788-472f-96d3-3d59b7d8b56a",
+          "suffix": "15",
+          "rarity": "common"
+        },
+        {
+          "id": "738f8e67-04aa-45ab-952d-8286accf6388",
+          "card": "48f303de-8788-472f-96d3-3d59b7d8b56a",
+          "suffix": "15",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "e2b334f9-678d-470f-8adb-2de08e96544b",
+          "card": "10ea7a65-55c9-4ed9-83c7-4ab97e98e0ad",
+          "suffix": "16",
+          "rarity": "common"
+        },
+        {
+          "id": "36b564c4-22fe-416c-a8cb-783bc4ed7f7f",
+          "card": "10ea7a65-55c9-4ed9-83c7-4ab97e98e0ad",
+          "suffix": "16",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "2f426192-cb08-48b3-a9d1-1d3d90f5a022",
+          "card": "c68337e1-a9a5-486b-aca5-b7565c571643",
+          "suffix": "17",
+          "rarity": "common"
+        },
+        {
+          "id": "2f778960-0dec-4ab1-bfdf-2a7099b4dc3a",
+          "card": "c68337e1-a9a5-486b-aca5-b7565c571643",
+          "suffix": "17",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "39a72593-0367-4e9d-8d49-5a7ed8ab3cd0",
+          "card": "b8554c4a-11e5-402e-9b44-c395883b55db",
+          "suffix": "18",
+          "rarity": "common"
+        },
+        {
+          "id": "1b9c14b8-04c1-4b03-9fcd-fdf64a046512",
+          "card": "b8554c4a-11e5-402e-9b44-c395883b55db",
+          "suffix": "18",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "ca27ea93-3e68-400c-b7f3-4a5c737f46bf",
+          "card": "2debed2e-60ce-4c2b-b7af-9ea8c6b8e614",
+          "suffix": "19",
+          "rarity": "common"
+        },
+        {
+          "id": "ff7ff56f-d9d3-4536-92c2-d7e2945c3d3c",
+          "card": "2debed2e-60ce-4c2b-b7af-9ea8c6b8e614",
+          "suffix": "19",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "3605290b-22cd-4a0d-b7a9-380a701aae6c",
+          "card": "de1d6a87-f181-4589-9b0b-a5ce3ac4b559",
+          "suffix": "20",
+          "rarity": "common"
+        },
+        {
+          "id": "247e9475-0286-4948-85d6-a139a4d8ded0",
+          "card": "de1d6a87-f181-4589-9b0b-a5ce3ac4b559",
+          "suffix": "20",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "b6dca22b-b7b5-41d0-a6c3-91254605c859",
+          "card": "dfa40131-9994-4e34-98db-9a69a842d401",
+          "suffix": "21",
+          "rarity": "common"
+        },
+        {
+          "id": "e0cf867f-baaf-4137-88e4-c24707041a80",
+          "card": "dfa40131-9994-4e34-98db-9a69a842d401",
+          "suffix": "21",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "110ba5c3-9a8c-4110-8319-fe02735e6bba",
+          "card": "09dc48ae-4e9a-459c-9519-ddd1fbb11d9d",
+          "suffix": "22",
+          "rarity": "common"
+        },
+        {
+          "id": "4cf50e61-8710-4888-93ff-848e9a994e50",
+          "card": "09dc48ae-4e9a-459c-9519-ddd1fbb11d9d",
+          "suffix": "22",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "f8afb074-daa7-44b3-8cde-1e40f7426dc7",
+          "card": "d5925772-8b55-4b7e-80df-54d920599856",
+          "suffix": "23",
+          "rarity": "common"
+        },
+        {
+          "id": "940f401c-13a8-419e-9d54-70a0a49629d8",
+          "card": "d5925772-8b55-4b7e-80df-54d920599856",
+          "suffix": "23",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "8f92c0e8-c2a7-4261-9133-ce5d354e9d2b",
+          "card": "f151806e-86ed-4d04-a5ae-c0d7d63ce3b7",
+          "suffix": "24",
+          "rarity": "common"
+        },
+        {
+          "id": "600a5adb-ea95-4d77-9518-a7e1980995d3",
+          "card": "f151806e-86ed-4d04-a5ae-c0d7d63ce3b7",
+          "suffix": "24",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "21743642-1274-4a35-9bbe-de8595b1c0ce",
+          "card": "a4befd40-4ebd-40d0-b02d-9f7e433ac2fe",
+          "suffix": "25",
+          "rarity": "common"
+        },
+        {
+          "id": "59553b7e-d528-4c20-af36-28689cd9badf",
+          "card": "a4befd40-4ebd-40d0-b02d-9f7e433ac2fe",
+          "suffix": "25",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "6837f320-81ee-42ab-89b5-cde5db15876c",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "26",
+          "rarity": "common"
+        },
+        {
+          "id": "fd065ee3-6190-4d08-8cc3-69ba553bb9c8",
+          "card": "08a59d85-df4c-4a8d-a9f6-b07dc21f58b0",
+          "suffix": "26",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "6e3c820b-ab4f-4740-8f0a-8aebf15e7dd6",
+          "card": "368d3359-2498-4aca-b2f6-ea986d6f23d8",
+          "suffix": "27",
+          "rarity": "common"
+        },
+        {
+          "id": "da3a759a-de3c-42bd-ba24-0125605e9cc4",
+          "card": "368d3359-2498-4aca-b2f6-ea986d6f23d8",
+          "suffix": "27",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "72fe5986-321f-4fd9-b407-5d329a76c18e",
+          "card": "38b5f35d-3bf4-441b-9e53-bc24467ea403",
+          "suffix": "28",
+          "rarity": "common"
+        },
+        {
+          "id": "4488937c-5f7d-40db-a106-ecb713182164",
+          "card": "38b5f35d-3bf4-441b-9e53-bc24467ea403",
+          "suffix": "28",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "7c9628d7-c67e-44b1-a7ef-7fd6e36155e1",
+          "card": "595af811-6d4c-4640-afde-4e93a1ffd768",
+          "suffix": "29",
+          "rarity": "common"
+        },
+        {
+          "id": "cb9b2b00-51a2-46ea-821c-412d261a6369",
+          "card": "595af811-6d4c-4640-afde-4e93a1ffd768",
+          "suffix": "29",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "813a6a7c-3229-40bb-bfbf-eeae64dc2a22",
+          "card": "a24c6422-09bb-4aac-9aa2-ba56baa5fa77",
+          "suffix": "30",
+          "rarity": "common"
+        },
+        {
+          "id": "48d70762-724d-466d-b65b-13720324486e",
+          "card": "a24c6422-09bb-4aac-9aa2-ba56baa5fa77",
+          "suffix": "30",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "4c87db7d-4390-4c19-b6dd-0cd3f1dea066",
+          "card": "ef477daa-af6b-4494-a000-d98fd1941dbd",
+          "suffix": "31",
+          "rarity": "common"
+        },
+        {
+          "id": "300bda8f-19e0-4a43-b003-77715f33e5d0",
+          "card": "ef477daa-af6b-4494-a000-d98fd1941dbd",
+          "suffix": "31",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "fef8e8d7-3846-44d7-b397-1ddccb7f9ee9",
+          "card": "ef19a452-42ee-43e1-b40f-1fe69778c0f2",
+          "suffix": "32",
+          "rarity": "common"
+        },
+        {
+          "id": "934db958-c488-433b-977a-3f58fe3a003c",
+          "card": "ef19a452-42ee-43e1-b40f-1fe69778c0f2",
+          "suffix": "32",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "I Park Mall Pop-Up Special Pack B",
+      "id": 1234439
+    }
+  }
+}

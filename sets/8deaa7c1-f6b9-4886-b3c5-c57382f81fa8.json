@@ -1,0 +1,118 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "8deaa7c1-f6b9-4886-b3c5-c57382f81fa8",
+  "name": {
+    "en": "Tournament Pack 2026 Vol.4",
+    "ja": "\u30c8\u30fc\u30ca\u30e1\u30f3\u30c8\u30d1\u30c3\u30af \uff12\uff10\uff12\uff16 \uff36\uff4f\uff4c\uff0e\uff13"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "26TP-JP",
+      "date": "2027-01-01",
+      "image": "https://img.yugipedia.com/d/d2/26TP-BoosterJP-Vol4.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/d/d2/26TP-BoosterJP-Vol4.png",
+      "cards": [
+        {
+          "id": "de5bcfe2-bef6-4070-aaf5-e2fad50f9c84",
+          "card": "9ad65400-43f2-4b79-a3fb-65cd7d0f1ff3",
+          "suffix": "402",
+          "rarity": "superparallel"
+        },
+        {
+          "id": "91bb896e-f2a2-47a2-bf51-dee0ec2ea00f",
+          "card": "404a7df9-ef39-43dc-8ac0-bbaf2f4e47f5",
+          "suffix": "403",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "df778193-4b05-42e9-85f1-e6a67cb37200",
+          "card": "88d631bb-8a84-483c-b4c8-5d032559590b",
+          "suffix": "404",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "65dcf56b-ef85-42e7-8ba3-4213e9c945c5",
+          "card": "7ad2e10f-b673-4ea1-9b10-ccb7712e0000",
+          "suffix": "405",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "2fc2b144-bd1e-4387-821c-5d73c198e280",
+          "card": "ebc58157-eb21-4ac1-8927-cedf11479f31",
+          "suffix": "407",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "43a0f1f3-a01b-41cc-94ac-4bbd036ed154",
+          "card": "938cd847-fadd-430d-b9db-42f11135f5d9",
+          "suffix": "408",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "63ff5a33-5adb-4369-9f25-d3c7553d2bd9",
+          "card": "c3cacaa0-242b-46d0-ba20-1e761fbc7780",
+          "suffix": "409",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "aa0fcc89-98d5-4f5e-a628-6460232dc790",
+          "card": "75c6c722-2b44-4fc7-a80d-0f6e3b721a87",
+          "suffix": "410",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "a0d8b491-a3fc-4cf0-b253-5584af53dacb",
+          "card": "e51361cc-5bbc-41ef-8265-15d56af94344",
+          "suffix": "411",
+          "rarity": "secret-blue"
+        },
+        {
+          "id": "c73827a1-cda0-4c58-bb52-14ceaedab4f5",
+          "card": "faa6a6c2-1b03-46ac-98fe-ff43a356cd00",
+          "suffix": "406",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "404d0b9a-063e-4308-8667-2363406a8cfa",
+          "card": "d0001d78-9dc2-43a9-b692-54e4de0f2ffb",
+          "suffix": "401",
+          "rarity": "superparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Tournament Pack 2026 Vol.4",
+      "id": 1248702
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "dcee5dd3-c8cb-4e61-bb01-62aaf5ad7f06",
+  "name": {
+    "en": "White Knight",
+    "es": "Caballeros Blancos",
+    "ja": "\u30db\u30ef\u30a4\u30c8\u30ca\u30a4\u30c4"
+  },
+  "archetype": true,
+  "members": [
+    "979e6315-df48-49a6-a2eb-5cc21432dfe1"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "White Knight",
+      "id": 29833
+    }
+  }
+}

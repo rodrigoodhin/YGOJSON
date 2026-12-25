@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "5c442a67-850d-4161-a309-08cd91bc83bf",
+  "name": {
+    "en": "Crocs collaboration card",
+    "ja": "\uff23\uff32\uff2f\uff23\uff33 \u30b3\u30e9\u30dc\u8a18\u5ff5\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "en": {
+      "language": "en",
+      "prefix": "CRC1-EN",
+      "date": "2026-09-09",
+      "cardImages": {
+        "limited": {
+          "3e74ea53-4c06-4bf1-9c4c-749fdf4d17cf": "https://img.yugipedia.com/c/c3/Crocodile-CRC1-EN-NPR-LE.png"
+        }
+      },
+      "cardInfo": {
+        "limited": {
+          "3e74ea53-4c06-4bf1-9c4c-749fdf4d17cf": {
+            "image": "https://img.yugipedia.com/c/c3/Crocodile-CRC1-EN-NPR-LE.png"
+          }
+        }
+      },
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          2000001705000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "en"
+      ],
+      "formats": [
+        "tcg"
+      ],
+      "editions": [
+        "limited"
+      ],
+      "cards": [
+        {
+          "id": "3e74ea53-4c06-4bf1-9c4c-749fdf4d17cf",
+          "card": "cf1fb23b-a39f-4d5b-b460-b84c168c5740",
+          "suffix": "001",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Crocs collaboration card",
+      "id": 1215448
+    }
+  }
+}
