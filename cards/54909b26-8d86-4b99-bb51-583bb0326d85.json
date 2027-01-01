@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "54909b26-8d86-4b99-bb51-583bb0326d85",
+  "text": {
+    "en": {
+      "name": "Hope for the Future",
+      "effect": "If you control a \"Neos\" Fusion Monster or \"Elemental HERO Neos\": Discard 1 card; Fusion Summon 1 Fusion Monster from your Extra Deck that mentions a \"HERO\" monster as material, using monsters from your hand, Deck, or field. If you control a \"Neos\" Fusion Monster: You can banish this card from your GY, then target 1 face-up card your opponent controls; negate its effects until the end of this turn. You can only use each effect of \"Hope for the Future\" once per turn."
+    },
+    "ja": {
+      "name": "\u672a\u6765\u3078\u306e\u5e0c\u671b\uff0d\u30d5\u30e5\u30fc\u30c1\u30e3\u30fc\u30f4\u30a3\u30b8\u30e7\u30f3"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "normal",
+  "passwords": [],
+  "images": [
+    {
+      "id": "66610191-27ab-420f-a43c-904a0724c20e",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100461003.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100461003.jpg"
+    }
+  ],
+  "sets": [
+    "24a2613f-8e56-4a35-a030-2c971d6660af",
+    "24a2613f-8e56-4a35-a030-2c971d6660af"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Hope for the Future",
+        "id": 1223667
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100461003,
+      "name": "hope-for-the-future-15928"
+    }
+  },
+  "series": []
+}

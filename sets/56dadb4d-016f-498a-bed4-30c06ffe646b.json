@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "56dadb4d-016f-498a-bed4-30c06ffe646b",
+  "date": "2026-09-03",
+  "name": {
+    "en": "Cycle of Life and Death"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/8/8a/Cycle_of_Life_and_Death-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "494dc102-8752-4a76-aded-51d57eecfea9",
+          "card": "e06734ac-cb77-42e6-9d3f-9bdb463188db"
+        },
+        {
+          "id": "db39edc7-37ba-42fe-9e76-3c2bb5aaf47b",
+          "card": "29addbfe-6915-4ee2-96bf-b5597d6d3d58"
+        },
+        {
+          "id": "aeef079f-4ba6-4fc4-8686-9028083b41d1",
+          "card": "b31291f0-e349-4fe1-92ee-0b4a19589a7b"
+        },
+        {
+          "id": "5db7094b-e324-49ed-b611-9dea1c4c1f8d",
+          "card": "e245bd78-f144-458a-b7af-1e80a44dc914"
+        },
+        {
+          "id": "39e4725e-97ad-488a-bf55-754152d082ee",
+          "card": "ffd52bbb-c86b-43fb-85b9-c8b19d47aa37"
+        },
+        {
+          "id": "9d031f0b-784d-4ca2-bb8a-7d0120b253bc",
+          "card": "6c25efd8-f56d-4238-8e0d-d53821a5c833"
+        },
+        {
+          "id": "581a108a-c6b3-4db2-a437-b24a42750935",
+          "card": "ea6f1fa7-45aa-47bc-b8c1-9e3f3fd80fd8"
+        },
+        {
+          "id": "6fd1073e-d617-4b19-845d-c14419eadec5",
+          "card": "9701c61b-3dd1-4d48-8938-7d4988b9cc2e"
+        },
+        {
+          "id": "20834acd-016f-4db8-9116-2fb64fc5320e",
+          "card": "3d6ae59d-081e-4463-8bc1-f9ec2b16b618"
+        },
+        {
+          "id": "a9cad5b2-a5fa-4ef9-9914-d4d66c8423d8",
+          "card": "1bad35dc-8170-45bd-a93a-a7c8afea71ce"
+        },
+        {
+          "id": "beada7dd-691e-43f3-96ad-c68fa7fb8fc6",
+          "card": "bb83a1e1-8e75-4a6e-bc8a-641ad4b06975"
+        },
+        {
+          "id": "951a6357-5be1-4ce2-b8c3-da8d9a70a195",
+          "card": "cd7fda9a-d00d-4db4-b1d4-64695b8d67a9"
+        },
+        {
+          "id": "8ecddf1c-fdf6-45e0-8ef8-4eb05a46d7c6",
+          "card": "1e564991-2dc2-47be-b440-06049c0198da"
+        },
+        {
+          "id": "57fdbce9-f466-4850-97dd-757534f77628",
+          "card": "ecddb6fd-1e80-4bf9-8e5b-7c845f878b7e"
+        },
+        {
+          "id": "689c539a-7cd1-4353-a504-14a9f2409947",
+          "card": "1cf5d230-ce5c-41d9-b751-13a1fa9e8624"
+        },
+        {
+          "id": "fb85f643-a190-45c9-bb78-e118cef85cea",
+          "card": "d88db0e5-f87a-43db-b353-9902bdf94101"
+        },
+        {
+          "id": "f5f39350-7f73-421c-93a1-e2c2581988d1",
+          "card": "5539f6ab-dda1-49c5-92e8-1d64fee3c3ba"
+        },
+        {
+          "id": "e3c8b999-5096-4afc-8bb8-cd0645408629",
+          "card": "877212be-3ae9-4fa5-9f61-7f615c56fc5d"
+        },
+        {
+          "id": "b959254f-0af2-4a53-9725-8451b806d287",
+          "card": "32fbef70-9821-4b79-b057-fdd2bfe51bb9"
+        },
+        {
+          "id": "39bfb60e-6e80-4442-a2e5-921bb7a8581d",
+          "card": "e71481cc-1e07-48d7-9ff2-627298503c73"
+        },
+        {
+          "id": "30d0fe26-8661-48fa-8b6d-8b7ebf15554e",
+          "card": "8778e8ab-647a-4e8b-a0b5-446fb21850ce"
+        },
+        {
+          "id": "0d89c2ba-2053-4fbb-894d-602b1099423d",
+          "card": "75fcaed4-893c-4b8f-8310-6393a2dd607a"
+        },
+        {
+          "id": "a5d9d63c-d3cd-4308-9ac6-211c9ff436a6",
+          "card": "51327a3a-3650-4a3e-9727-2d985f5a3680"
+        },
+        {
+          "id": "2bdc99de-1390-4560-9192-31dc1a2cfd0c",
+          "card": "ffdba256-c39e-4edf-b411-f973ff294bde"
+        },
+        {
+          "id": "b6aafba5-3908-4ea4-88f0-96a80339a93b",
+          "card": "988c768a-a2cd-4d94-91da-91694d3d86c9"
+        },
+        {
+          "id": "2b5f3f57-0488-4bbf-9e06-a4a4dc400da6",
+          "card": "4d23b945-115b-4577-947e-701c0e13193c"
+        },
+        {
+          "id": "a432eb9a-345a-456b-b641-b9dcfee55146",
+          "card": "e7292448-9a70-4496-b156-cf51b625aa54"
+        },
+        {
+          "id": "8dbdf303-373f-4c36-b410-227261f91733",
+          "card": "df557d01-a87a-4ce5-8375-a0da203133cf"
+        },
+        {
+          "id": "28e410f9-2e43-4101-bcf1-068f9f3dd913",
+          "card": "46041955-7769-4f66-bb70-d89a29518458"
+        },
+        {
+          "id": "96055d5b-b212-4fe4-9387-049a36f77c71",
+          "card": "e02cd2ec-80c2-422e-8754-57739421ca8b"
+        },
+        {
+          "id": "31c710e3-a11f-45f9-9e5b-fc5abdcfb51f",
+          "card": "ebaafbb8-5454-4a8c-ac7d-e2bd8123a1f6"
+        },
+        {
+          "id": "60294857-b249-4e6e-9511-b8304f4816aa",
+          "card": "ba8f49ef-07fb-436d-975f-ab0fed36696f"
+        },
+        {
+          "id": "12992b82-571e-46f4-9742-2d6f144e86c5",
+          "card": "1376bb1b-682c-4299-88c5-558f4bc2bc07"
+        },
+        {
+          "id": "17db78d3-e60c-469e-8300-0d13d86d93f3",
+          "card": "a820c6d0-eea6-4f8e-b6d5-10652c9fb3aa"
+        },
+        {
+          "id": "80baf3b0-e171-4e06-a5a5-304281a3b635",
+          "card": "22e75cbe-90d4-4287-a6c5-608cc5ae19b4"
+        },
+        {
+          "id": "3c6b127e-0e1c-4882-9b03-a280abf56efa",
+          "card": "9d802273-9253-4957-9187-287189508f90"
+        },
+        {
+          "id": "4ffaa94c-fc86-45b7-912d-a1b523db91a1",
+          "card": "8fb12d1b-b028-4547-9c04-e957bc5b510b"
+        },
+        {
+          "id": "f574f5c9-94ca-4123-82c8-d0a4f9774c55",
+          "card": "e608a5f3-ae74-46fa-b51e-bb3a562b87d9"
+        },
+        {
+          "id": "e789b624-4ed1-4d79-81c1-e78bd5167819",
+          "card": "f253672e-ee9f-4879-a9ff-b2d020641403"
+        },
+        {
+          "id": "c3160c87-bde1-4234-8ef4-f7ec21359a79",
+          "card": "ba16e978-ef66-4c7d-bfe9-70d44450eaf2"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Cycle of Life and Death",
+      "id": 1219841
+    }
+  }
+}

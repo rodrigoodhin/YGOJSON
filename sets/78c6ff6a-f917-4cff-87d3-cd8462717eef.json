@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "78c6ff6a-f917-4cff-87d3-cd8462717eef",
+  "name": {
+    "en": "Yu-Gi-Oh! World Championship Qualifier 2026 Mainland China Finals prize card",
+    "zh-CN": "WCQ\u4e2d\u56fd \u5956\u54c1\u5361"
+  },
+  "locales": {
+    "sc": {
+      "language": "zh-CN",
+      "prefix": "26YC-SC",
+      "date": "2026-06-27",
+      "image": "https://img.yugipedia.com/4/40/WCQ2026MainlandChina.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "sc"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/4/40/WCQ2026MainlandChina.png",
+      "cards": [
+        {
+          "id": "66df0c8f-c322-44b3-b225-eb08ab7f01da",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "super"
+        },
+        {
+          "id": "4c5420ae-0c6e-4f9b-9741-2ce89bec0cdd",
+          "card": "0626cd7e-9544-4a18-8625-85b0ac76bb54",
+          "suffix": "001",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! World Championship Qualifier 2026 Mainland China Finals prize card",
+      "id": 1204177
+    }
+  }
+}

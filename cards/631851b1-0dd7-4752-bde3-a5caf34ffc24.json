@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "631851b1-0dd7-4752-bde3-a5caf34ffc24",
+  "text": {
+    "en": {
+      "name": "Arcana Force VIII - The Strength",
+      "effect": "If this card is in your hand and a card that has a coin tossing effect is on the field: You can Special Summon this card. You can only use this effect of \"Arcana Force VIII - The Strength\" once per turn. If this card is Summoned: Toss a coin.\n\u25cf Heads: Take control of 1 monster your opponent controls.\n\u25cf Tails: Your opponent takes control of 1 other monster you control.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a2\u30eb\u30ab\u30ca\u30d5\u30a9\u30fc\u30b9\u2167\uff0d\uff33\uff34\uff32\uff25\uff2e\uff27\uff34\uff28"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "light",
+  "type": "fairy",
+  "classifications": [
+    "effect"
+  ],
+  "level": 5,
+  "atk": 1800,
+  "def": 1800,
+  "passwords": [],
+  "images": [
+    {
+      "id": "36209039-5eb4-4f0c-9f15-14bb7bebc6b3",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100461101.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100461101.jpg"
+    }
+  ],
+  "sets": [
+    "0493872a-8ec1-4d32-a420-cb33d2c0c1a2",
+    "2f7bb62a-b53f-4069-8e65-01d1b543254c"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Arcana Force VIII - The Strength",
+        "id": 1240052
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100461101,
+      "name": "arcana-force-viii-the-strength-16077"
+    }
+  },
+  "series": [
+    "c123e4ec-bff6-475e-a914-5162a5624c54"
+  ]
+}

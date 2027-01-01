@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "5fc5b059-3bed-4700-a8d9-8b99e9f4354f",
+  "date": "2026-07-06",
+  "name": {
+    "en": "Destructor of Explosion"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/d/d6/DestructorofExplosion.png",
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Destructor of Explosion",
+      "id": 1245861
+    }
+  }
+}

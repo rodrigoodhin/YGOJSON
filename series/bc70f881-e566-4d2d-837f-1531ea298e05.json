@@ -1,0 +1,20 @@
+{
+  "id": "bc70f881-e566-4d2d-837f-1531ea298e05",
+  "name": {
+    "en": "Kuribot",
+    "fr": "Kuribot",
+    "de": "Kuribot",
+    "it": "Kuribot",
+    "es": "Kuribot",
+    "ja": "\u30af\u30ea\u30dc\u30c3\u30c8",
+    "ko": "\ud06c\ub9ac\ubd07"
+  },
+  "archetype": false,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Kuribot (series)",
+      "id": 1250156
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "7f8506d4-7683-430a-9c2c-227b102e7dd6",
+  "name": {
+    "en": "Korea Championship 2025 Final Tournament prize card",
+    "ko": "KCS2025 \ucd5c\uc885\uc804 \ud1a0\ub108\uba3c\ud2b8 16\uac15 \uc9c4\ucd9c\uc790 \uacbd\ud488"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "25YC-KR",
+      "date": "2025-11-02",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "a95aeff1-98fc-4322-a8ad-fa2fe21087d2",
+          "card": "6c8c49a6-f514-4b0f-844b-ffc3832f1481",
+          "suffix": "002",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Korea Championship 2025 Final Tournament prize card",
+      "id": 1243536
+    }
+  }
+}

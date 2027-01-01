@@ -1,0 +1,189 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "1117b302-8810-4b64-a166-3b5296dfa3c0",
+  "date": "2026-12-04",
+  "name": {
+    "en": "Duality of the Heart"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/b/bd/Duality_of_the_Heart-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "93442e33-3a37-4f34-896a-e3ea4f50950d",
+          "card": "599f3034-3e2c-46d6-b15d-9f9ee34a56aa"
+        },
+        {
+          "id": "076bad5b-27bf-4bcd-8d26-80282ea33fa7",
+          "card": "284d104c-9318-4938-b009-673f039dc22e"
+        },
+        {
+          "id": "10c45df5-ea73-4e5b-97ca-99d5d8f4afa6",
+          "card": "0c7742e7-3046-4d11-8ebd-88370ae3f5bb"
+        },
+        {
+          "id": "eab73efc-2fc5-41a3-b697-31dd331f0bec",
+          "card": "bc661f15-ef96-491c-b91f-313f04f8045b"
+        },
+        {
+          "id": "894df53f-adb7-470d-bd62-ff0ed2ca86a0",
+          "card": "c39f0c99-707c-42cd-ace9-116aae84fd02"
+        },
+        {
+          "id": "367f905d-124f-43b5-b8a2-358595382622",
+          "card": "8f7239af-6179-42d0-ac6f-7c9c402e0324"
+        },
+        {
+          "id": "77640fc2-de90-425c-9e78-b547b9dd5336",
+          "card": "450186c3-17b4-4821-a75d-7f545e248a68"
+        },
+        {
+          "id": "21fd81a2-0388-4612-9eae-8c85328b154a",
+          "card": "476b549b-3e78-4f37-9546-180bce368c1a"
+        },
+        {
+          "id": "393f9706-efc6-4f94-9f58-85272ed20f9e",
+          "card": "61fb6641-5d08-4c49-82bd-dd339ea17c77"
+        },
+        {
+          "id": "ee2f3041-22eb-4888-a2ab-e99c99ab0054",
+          "card": "055894ac-2b7c-4cc1-9292-ad05d01d8c3a"
+        },
+        {
+          "id": "414ae86c-b76c-4dc6-90b3-886de58b33e7",
+          "card": "e008d369-54f0-4b68-b8ec-459df12a734c"
+        },
+        {
+          "id": "0909a775-d2e8-4fd9-8fa9-2958729b124c",
+          "card": "3885abe4-952c-4b25-acaa-94bcd77a937d"
+        },
+        {
+          "id": "268adcc5-01f7-477c-8958-79864fcd8eb8",
+          "card": "7e031f67-75ee-4418-bf14-6ef65b3144a8"
+        },
+        {
+          "id": "e654c14e-7177-4a81-90fa-117304f6f4ce",
+          "card": "745008f4-92d2-4dcf-9514-9ac051507015"
+        },
+        {
+          "id": "9c6d5edd-adb6-414a-80b3-e9ba983cd5ce",
+          "card": "a34f6685-78db-4b47-9ecb-65a25f514339"
+        },
+        {
+          "id": "38360785-c481-4ff3-91b1-f2eb5d28043a",
+          "card": "58ab2fbf-e2f7-4bd6-97f3-dfbe5d206ce9"
+        },
+        {
+          "id": "77e29c3b-bbc0-463e-a59b-558a361489e8",
+          "card": "798f5056-bda6-4937-9fc3-343caa9c3ac7"
+        },
+        {
+          "id": "a2ff25b6-57d1-46d8-9645-f9140b95f08a",
+          "card": "9262b60b-eb59-4a33-ae43-4d88b44938e6"
+        },
+        {
+          "id": "13fd8e57-d2ad-49f9-b11b-cd8f524ef7c3",
+          "card": "955bc66d-e4ee-4c87-b680-92920416c7c0"
+        },
+        {
+          "id": "96a093fa-2662-4396-b464-6d47a1768f17",
+          "card": "69c79cd7-0cf9-4b7c-91ac-879945a7dac5"
+        },
+        {
+          "id": "4b46880b-e384-4d64-bcef-383787116418",
+          "card": "2e9e5dfd-c441-427e-a629-2541db086ab1"
+        },
+        {
+          "id": "ee8fcb36-5537-4b1f-a3d0-527ca00e1046",
+          "card": "68c459cb-2fdc-4f71-8e53-0d1e1eb9d32b"
+        },
+        {
+          "id": "67b1e007-257f-45d1-86c8-0cfa09208733",
+          "card": "99ed42da-2745-4f80-bdd0-d35a7c327cbc"
+        },
+        {
+          "id": "493a1ba7-0254-4264-b7c2-3d473478e1de",
+          "card": "26e48ab9-0366-4397-97d6-8b0c60d36c7c"
+        },
+        {
+          "id": "f64c1171-a5d0-4007-b0a8-20f92da9a1d6",
+          "card": "4b3ed897-a454-46ca-9e6f-e847f2e93b0e"
+        },
+        {
+          "id": "bfda13af-3d7f-404d-be07-b3afd94da0be",
+          "card": "1c35a99c-265e-4db2-9e37-60fb4ec92eb7"
+        },
+        {
+          "id": "cf8d179c-22dd-4d1a-b9b2-2791b9667525",
+          "card": "3ae0131e-6896-4176-894a-78659b2f4751"
+        },
+        {
+          "id": "8d03d274-fc05-4170-afda-077cfb74dc8d",
+          "card": "9dd2ce8b-589d-4733-9644-eab895111c71"
+        },
+        {
+          "id": "89b1bf25-247f-44ca-b784-c34271190232",
+          "card": "522280c6-850e-42b4-bcdf-1e75513d1848"
+        },
+        {
+          "id": "89caae9f-01e1-4dea-b126-e895fd89d413",
+          "card": "b0a51807-98dc-4d2a-b84c-404ca8d00cfd"
+        },
+        {
+          "id": "d8368764-c8b5-4567-8cb3-3cba6c5fc5e7",
+          "card": "87d40c10-b44b-4e23-961a-0665c9a6ce3b"
+        },
+        {
+          "id": "739ae265-9316-4c4e-8481-29b9acd3bca2",
+          "card": "d1c6fce0-abe8-48c0-bf39-82a42d94a908"
+        },
+        {
+          "id": "785f403b-5891-4a46-b791-e0b546315917",
+          "card": "7e0beb50-acba-47e9-b580-0ee51aebb54b"
+        },
+        {
+          "id": "0213060a-acd0-4628-957f-8a07f392e269",
+          "card": "64e4d89f-bcd6-4039-bd5e-df67e02d93d4"
+        },
+        {
+          "id": "7211e096-518f-4d8b-a77f-d1b728b997c2",
+          "card": "3625b745-fa82-4faa-8469-0c479162bc35"
+        },
+        {
+          "id": "1579f842-1119-4615-8457-539d71a90e14",
+          "card": "bb480798-0306-406a-8578-8969d8985c7b"
+        },
+        {
+          "id": "6eead6f3-5a62-4a6d-8520-b081428dc1a3",
+          "card": "0e74824e-161d-4732-839d-390413c05027"
+        },
+        {
+          "id": "9c5bd986-785d-4354-8ece-e04dbed255d0",
+          "card": "7bc4015a-bf55-4bfb-b9f5-ce35ddbae80e"
+        },
+        {
+          "id": "f6635f04-4062-4c5e-a369-afd247e7deda",
+          "card": "9cf5beba-7d34-414d-9cf8-9872fb6dcb58"
+        },
+        {
+          "id": "4cc4face-54c4-43f8-9023-6235cda6a6fa",
+          "card": "8c412b17-1077-41a2-811e-89c510dc1be4"
+        },
+        {
+          "id": "a5d8f949-d901-4e9e-8d39-67e465a6ac8b",
+          "card": "db56d1f3-0db0-4a33-b45c-758b5b966e44"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Duality of the Heart",
+      "id": 1245289
+    }
+  }
+}

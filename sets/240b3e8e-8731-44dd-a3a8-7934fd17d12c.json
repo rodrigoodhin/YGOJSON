@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "240b3e8e-8731-44dd-a3a8-7934fd17d12c",
+  "date": "2026-10-06",
+  "name": {
+    "en": "Destruction Patron Thunderclap Empire"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/1/1e/Destruction_Patron_Thunderclap_Empire-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "1ed0775f-5899-4729-8fc2-88a26c502b80",
+          "card": "d137ba13-544c-4a7a-92e2-69e046ebe646"
+        },
+        {
+          "id": "9e50f427-dba0-457f-ad50-66736240e148",
+          "card": "475b7a11-b6af-4e35-a5ff-13dba351558a"
+        },
+        {
+          "id": "78e7d44f-cb1b-4c1d-aab2-e76134f3697a",
+          "card": "4197cf43-f603-49dc-8a3a-b1b725a68ee2"
+        },
+        {
+          "id": "93a3b601-7486-4fe3-a15b-089c410c3f46",
+          "card": "2f1da6f4-4535-42a8-a715-700f26d76079"
+        },
+        {
+          "id": "07b927cd-906a-4cdf-bfe2-cfd3605b4158",
+          "card": "8d29d50d-d95f-446a-8e6b-c301268c3f80"
+        },
+        {
+          "id": "3ab9715d-934a-4fe0-9fd2-5a2b5ed26146",
+          "card": "df825a86-aced-4996-8e13-dbd2583fbace"
+        },
+        {
+          "id": "c4b41777-c814-4999-aff0-932cbe03f32a",
+          "card": "5e7af838-1328-43b0-a9bf-c198753bef09"
+        },
+        {
+          "id": "489c21f2-2e70-426a-b5bb-3719b824e8c4",
+          "card": "6eac3356-9afc-4131-9a37-9a609889d5dc"
+        },
+        {
+          "id": "9aef296c-b3ac-4c85-88a5-ac1e4f33680f",
+          "card": "4442a6ad-42ed-4d18-9c08-5bee6f599813"
+        },
+        {
+          "id": "723c6b4b-df68-4830-a73d-8606a80886f5",
+          "card": "8963f899-5908-47d7-bfe3-ad6ea9c4e721"
+        },
+        {
+          "id": "21045599-4f2b-4fba-8e68-eedc641a3784",
+          "card": "ffd33d18-bb83-48af-a6a7-172a4c8f85cb"
+        },
+        {
+          "id": "54390e28-540a-489e-8365-807c7aba27c6",
+          "card": "c602c249-5fd2-44ad-8ea1-9d2111a51999"
+        },
+        {
+          "id": "53ad48c5-aaf0-4794-808e-3a27b5942533",
+          "card": "ca456bc9-cd8b-4695-bee9-4df328fe8238"
+        },
+        {
+          "id": "74e2bdef-e9bf-476c-96be-8ab9e15f39fe",
+          "card": "d01c65dc-1d25-4b80-98f0-65a9bddff3b9"
+        },
+        {
+          "id": "be11ead8-27f1-4f09-ad23-ca25cb0ce75b",
+          "card": "e462eaee-60f7-4c4f-a98e-a8dd4bbb4edc"
+        },
+        {
+          "id": "46ecf12f-50ab-46ff-82be-136c276dc78f",
+          "card": "7e6c9f8e-d16e-4327-801f-ab30e73f8a63"
+        },
+        {
+          "id": "b82391ea-f432-47b1-992a-7954b8faa3fe",
+          "card": "ff310f6f-ccbd-4dd2-8425-4006e91512ae"
+        },
+        {
+          "id": "3b9ea010-6bff-4b84-9554-089ac61469e3",
+          "card": "f8dd51fa-16e7-41df-b0c5-e8b6e44d8521"
+        },
+        {
+          "id": "05fb3885-72ac-4cb0-9307-6ba5d291f61a",
+          "card": "d010379b-048d-4ec4-8367-8d05a2f9d012"
+        },
+        {
+          "id": "53b5db84-99d0-431e-9c45-6916f4512416",
+          "card": "1d847dda-6ddb-4551-960d-195f2a4e3d2c"
+        },
+        {
+          "id": "e5726fb8-680c-4c0a-915b-312855e1dabc",
+          "card": "747b483b-da39-4019-a88a-9d41cc9902cc"
+        },
+        {
+          "id": "91ac6179-d7dd-45cd-9c20-15effcea559d",
+          "card": "6a71ed14-5b75-4a0e-b6ca-7cc12fd072cf"
+        },
+        {
+          "id": "1a69af01-36f9-4d5d-9c03-a97b7e761ecf",
+          "card": "cc4d11f3-30aa-41c1-a0ca-5569bb17d19d"
+        },
+        {
+          "id": "ea11989f-b404-4853-b21a-3b5b23eadbb6",
+          "card": "9bf5eaff-86e2-41df-8430-d93b1b1bc45b"
+        },
+        {
+          "id": "7d05c4d2-97ac-4c6a-b0dd-b40fe04f0c0a",
+          "card": "bbab1373-b176-4bc5-b9aa-f120c479532c"
+        },
+        {
+          "id": "3909d0db-fe1b-43cc-a572-fef6017aa6f8",
+          "card": "17e22011-0d21-4d7b-872a-322bf90f1a3e"
+        },
+        {
+          "id": "f2f0ba7f-cef3-4764-81a2-d9ffd1049e35",
+          "card": "58902a60-e43c-4769-a82b-9ccbf7908b91"
+        },
+        {
+          "id": "b68deb66-d73e-4dff-83a3-69a80cbafabd",
+          "card": "fd7b1e35-c50d-49a1-8503-130d8c51ef1d"
+        },
+        {
+          "id": "8f64a157-848e-4e9d-8528-75ef739f1c3c",
+          "card": "6b2f4ec7-0211-47b5-ba15-550ae46ea0e0"
+        },
+        {
+          "id": "af4c9b17-903c-46f3-b359-dc33e44c4ac3",
+          "card": "5b634c04-1698-45fd-9887-bfd1ff3e0558"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Destruction Patron Thunderclap Empire",
+      "id": 1232217
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "4489d718-3a67-490a-97d7-c85ae403d208",
+  "date": "2026-05-07",
+  "name": {
+    "en": "Team Solar System on the Rise!"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/3/3c/Team_Solar_System_on_the_Rise%21-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "0dcfc082-85ca-4bff-85e9-b65e3d0b23f9",
+          "card": "08325553-77f8-4f24-86fb-8d8cc2e432fc"
+        },
+        {
+          "id": "25d0badb-f37c-4a27-ad2a-e10a8e623c84",
+          "card": "b31c4f86-6ab8-4361-bb8a-096b306cf7ee"
+        },
+        {
+          "id": "a8511c8f-dacd-4fb3-95d6-88e5dbd9ba89",
+          "card": "7e881f67-0550-4682-b821-58fcafea236e"
+        },
+        {
+          "id": "d7414c1b-8b51-4b21-ab7b-2bd575de64a8",
+          "card": "bba9781f-c8a2-4830-9c02-2ad63c0613d6"
+        },
+        {
+          "id": "a05dc11b-17eb-476a-90e4-2c8728276dc8",
+          "card": "e2e02620-9f70-48a1-ab8b-026b46663d05"
+        },
+        {
+          "id": "c7e54d90-cbad-456d-b782-0c10a4b2510b",
+          "card": "db3b7741-0d8d-4dc9-90f5-a4a8918c3c4b"
+        },
+        {
+          "id": "017fad6a-aeec-40cc-83b2-65dcb00ffcd7",
+          "card": "2dfd819b-96fe-446a-970b-022c20694669"
+        },
+        {
+          "id": "a7a1e954-11ae-4112-b375-3f56bb7456a2",
+          "card": "bb21ec70-bf02-4950-8557-7b0c1eee745d"
+        },
+        {
+          "id": "7e5e7dd1-c133-4f73-8595-ff0b1428ed9c",
+          "card": "f442ddda-fa22-458c-b433-2aab989be741"
+        },
+        {
+          "id": "ee243d3f-8a04-4a7c-9dd5-b4fdaab8e882",
+          "card": "daa45ab9-1acf-47ff-ab0f-1ffab7a7a361"
+        },
+        {
+          "id": "412baa22-b6ea-4437-a76d-64b471a533ff",
+          "card": "a5cba2cd-8571-4420-b3a5-64ba2483c294"
+        },
+        {
+          "id": "76ffb6e8-d9c7-43f8-b05a-c605ac05dd19",
+          "card": "890f5036-22dd-44f7-b37b-a6fbdc235832"
+        },
+        {
+          "id": "a715cf4f-681a-4084-957e-66c12a853076",
+          "card": "c0196010-00bf-4afa-a8f0-bc7016fcfa27"
+        },
+        {
+          "id": "eb000708-9185-40d0-9225-3746acb669e3",
+          "card": "b15bac7d-dfae-4451-9639-64bf5d64f0a6"
+        },
+        {
+          "id": "350caef7-06b2-4cda-b449-ecda94c72e3b",
+          "card": "873193f6-359b-40b6-b1ef-38a59036ad3a"
+        },
+        {
+          "id": "611559fd-6b40-4f76-a791-96b0caad8439",
+          "card": "ab03d04f-2f9f-49e1-8d86-ffeeef3dbf34"
+        },
+        {
+          "id": "14e9a249-3bab-4d41-ba77-ebade76e5bdb",
+          "card": "dd636a50-2328-4a84-b2b5-84f83d1db3fc"
+        },
+        {
+          "id": "803bc5a1-ee36-44fc-a204-93960224c2a2",
+          "card": "6eea34b2-c460-4df9-b0d7-49616dd80283"
+        },
+        {
+          "id": "64df4678-c3b3-48ea-86d0-67df9b88ab2e",
+          "card": "67db5f33-ad7b-4bfb-bac5-703db7f6047b"
+        },
+        {
+          "id": "75046083-1f2c-4bce-911c-0b4fee0820ad",
+          "card": "d6f36abf-316d-4638-b575-0b3c93fb7f25"
+        },
+        {
+          "id": "834c21c4-2269-422b-9621-700d7c3e64e8",
+          "card": "aee3b3f9-1ae6-470a-a343-29758a873dc5"
+        },
+        {
+          "id": "6d6e470c-2e0e-4ee9-bf13-8417f51bbdb5",
+          "card": "925ea907-9c6d-4c56-852b-bfca0b8be521"
+        },
+        {
+          "id": "55467973-e014-4df8-a80c-e7c6a41e2af1",
+          "card": "c8a8c511-009c-4145-a3e7-0be2fc155491"
+        },
+        {
+          "id": "d5e8bc99-a854-4ed7-9f88-063ce652590e",
+          "card": "9c96a80c-ab79-4acd-ae13-6160316a56e5"
+        },
+        {
+          "id": "dc82c435-eb5f-4202-ad73-996c93b25ef4",
+          "card": "efcd2720-2c46-45c2-afa0-53fa1478006d"
+        },
+        {
+          "id": "09074d68-b3a9-42d7-bde3-0bbd8e593cbe",
+          "card": "aef606b9-abda-4fa1-9822-0212df93c735"
+        },
+        {
+          "id": "92fbfa48-93b0-4cf3-a5d3-aa0c42056d88",
+          "card": "b4c9cd32-92f7-4238-a37b-5cb997dc1a8b"
+        },
+        {
+          "id": "906aca40-6b44-4ab7-b2a8-fecb006db36b",
+          "card": "4afb2081-192f-49d8-bb4f-eaf890a2e3f4"
+        },
+        {
+          "id": "c98f0cc8-dfef-4d16-b45d-880d1240137f",
+          "card": "d9efe115-e081-42aa-ac89-ea923e803a51"
+        },
+        {
+          "id": "b6b20afb-e82d-4377-96f7-4957c7500ddd",
+          "card": "d553d094-088e-4951-86c0-97a82b18c1c6"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Team Solar System on the Rise!",
+      "id": 1195804
+    }
+  }
+}

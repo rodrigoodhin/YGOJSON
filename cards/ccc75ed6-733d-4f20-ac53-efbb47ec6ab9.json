@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "ccc75ed6-733d-4f20-ac53-efbb47ec6ab9",
+  "text": {
+    "en": {
+      "name": "Buster Blader, the One Who Surpasses the Limits",
+      "effect": "If this card is in your hand or GY: You can discard 1 Spell; Special Summon this card, and if you do, its name becomes \"Buster Blader\", also banish it when it leaves the field. You can only use this effect of \"Buster Blader, the One Who Surpasses the Limits\" once per turn. Gains 500 ATK for each Attack Position monster your opponent controls. When this card destroys a monster by battle: You can discard 1 card; Special Summon that monster to your field.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u6975\u9650\u3092\u8d85\u3048\u3057\u8005\uff0d\u30d0\u30b9\u30bf\u30fc\u30fb\u30d6\u30ec\u30a4\u30c0\u30fc"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "earth",
+  "type": "warrior",
+  "classifications": [
+    "effect"
+  ],
+  "level": 8,
+  "atk": 2600,
+  "def": 2300,
+  "passwords": [],
+  "images": [
+    {
+      "id": "ae642b60-dc08-4c90-a6b6-1409b22e675e",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100461001.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100461001.jpg"
+    }
+  ],
+  "sets": [
+    "48ce1a0b-7f55-497c-b65f-4ad69432c14e",
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Buster Blader, the One Who Surpasses the Limits",
+        "id": 1231435
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100461001,
+      "name": "buster-blader-the-breaker-of-limits-15996"
+    }
+  },
+  "series": [
+    "c7a3c407-255a-4ea0-83c6-b071aba35d1c"
+  ]
+}

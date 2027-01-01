@@ -1,0 +1,16 @@
+{
+  "id": "284cd7f0-0789-444b-9635-20a285b25f6a",
+  "name": {
+    "en": "Heavy Metal"
+  },
+  "archetype": true,
+  "members": [
+    "73649108-29da-494c-a87d-baa1cd62356d"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Heavy Metal",
+      "id": 1237337
+    }
+  }
+}

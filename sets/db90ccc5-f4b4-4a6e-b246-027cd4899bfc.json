@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "db90ccc5-f4b4-4a6e-b246-027cd4899bfc",
+  "name": {
+    "en": "Heroic Spectacle",
+    "ja": "\u30d2\u30ed\u30a4\u30c3\u30af\u30fb\u30b9\u30da\u30af\u30bf\u30af\u30eb"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "date": "2027-04-24",
+      "cardImages": {},
+      "cardInfo": {},
+      "formats": [
+        "ocg"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "cards": [],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Heroic Spectacle",
+      "id": 1251498
+    }
+  }
+}

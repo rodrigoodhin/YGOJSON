@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "502caba1-1584-40dc-b72f-1b2c7ece7a78",
+  "name": {
+    "en": "I Park Mall Pop-Up Special Pack A",
+    "ko": "I PARK MALL POP-UP \ud2b9\ubcc4 \ud329 A"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "26IM-KRA",
+      "date": "2026-10-15",
+      "image": "https://img.yugipedia.com/2/21/26IMA-BoosterKR.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1010001731000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/2/21/26IMA-BoosterKR.png",
+      "cards": [
+        {
+          "id": "d331c382-2d8c-49e7-aaeb-ce671d050e92",
+          "card": "1bad35dc-8170-45bd-a93a-a7c8afea71ce",
+          "suffix": "01",
+          "rarity": "secret"
+        },
+        {
+          "id": "c4a47dc9-81d4-4336-b246-7d32f3f5c957",
+          "card": "1bad35dc-8170-45bd-a93a-a7c8afea71ce",
+          "suffix": "02",
+          "rarity": "secret"
+        },
+        {
+          "id": "391a53ca-ced9-4646-bc03-13b046d06d3e",
+          "card": "13314cd5-7dde-4265-b71a-ac433e0219b1",
+          "suffix": "03",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "I Park Mall Pop-Up Special Pack A",
+      "id": 1232442
+    }
+  }
+}

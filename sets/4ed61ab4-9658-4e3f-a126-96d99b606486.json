@@ -1,0 +1,78 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "4ed61ab4-9658-4e3f-a126-96d99b606486",
+  "name": {
+    "en": "Duel Set World Championship 2026",
+    "ja": "\u30c7\u30e5\u30a8\u30eb\u30bb\u30c3\u30c8 \uff37\uff23\uff33\uff12\uff10\uff12\uff16"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "2026-JPD",
+      "date": "2026-08-29",
+      "image": "https://img.yugipedia.com/6/6a/DuelSetWCS2026-PromoJP.png",
+      "cardImages": {
+        "unlimited": {
+          "b5947407-1d56-495b-a60e-4a74bfcdf0b0": "https://img.yugipedia.com/c/c3/DarkMagician-2026-JP-UR.png",
+          "207bbb20-c8ca-4587-b28e-a4ad600c78ad": "https://img.yugipedia.com/2/2d/DarkMagicianGirl-2026-JP-UR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "207bbb20-c8ca-4587-b28e-a4ad600c78ad": {
+            "image": "https://img.yugipedia.com/2/2d/DarkMagicianGirl-2026-JP-UR.png"
+          },
+          "b5947407-1d56-495b-a60e-4a74bfcdf0b0": {
+            "image": "https://img.yugipedia.com/c/c3/DarkMagician-2026-JP-UR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009604000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/6/6a/DuelSetWCS2026-PromoJP.png",
+      "cards": [
+        {
+          "id": "b5947407-1d56-495b-a60e-4a74bfcdf0b0",
+          "card": "c0285d04-cadd-402d-a865-799a182d7510",
+          "suffix": "01",
+          "rarity": "ultra"
+        },
+        {
+          "id": "207bbb20-c8ca-4587-b28e-a4ad600c78ad",
+          "card": "6cb08e9f-e85c-464b-b3ec-71fe7790ceb7",
+          "suffix": "02",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Duel Set World Championship 2026",
+      "id": 1201326
+    }
+  }
+}

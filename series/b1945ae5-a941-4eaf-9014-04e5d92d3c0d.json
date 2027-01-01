@@ -1,0 +1,20 @@
+{
+  "id": "b1945ae5-a941-4eaf-9014-04e5d92d3c0d",
+  "name": {
+    "en": "Goe Goe",
+    "fr": "Goe Goe",
+    "de": "Goe Goe",
+    "it": "Goe Goe",
+    "es": "Goe Goe",
+    "ja": "\u30b4\u30a8\u30b4\u30a8",
+    "ko": "\uace0\uc5d0\uace0\uc5d0"
+  },
+  "archetype": false,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Goe Goe",
+      "id": 1207849
+    }
+  }
+}

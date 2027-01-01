@@ -1,0 +1,86 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "f6cb5d3d-8bdd-46f4-8320-7408d1e4e991",
+  "name": {
+    "en": "Winner's Pack 2026 Vol.3",
+    "ja": "\u30a6\u30a3\u30ca\u30fc\u30ba\u30d1\u30c3\u30af \uff12\uff10\uff12\uff16 \uff36\uff4f\uff4c\uff0e\uff13"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "26WP-JP",
+      "date": "2026-10-01",
+      "image": "https://img.yugipedia.com/6/68/26WP-BoosterJP-Vol3.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009625000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/6/68/26WP-BoosterJP-Vol3.png",
+      "cards": [
+        {
+          "id": "3dc55821-1aab-45c5-9092-aa86f2018ddf",
+          "card": "47a2ad70-324d-4074-847b-3cd18bdd72dd",
+          "suffix": "301",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "cfab35dd-899c-44f6-93f6-08dedc73d94f",
+          "card": "37275b2f-8785-4c3f-9bee-6fac928af3c8",
+          "suffix": "302",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "1289551e-313a-4870-97a2-e1b5fc1e92db",
+          "card": "44f8ab5a-eaea-4048-bf57-5913c2544ec4",
+          "suffix": "303",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "240c8aea-c175-4b43-8610-6a9d734d55ac",
+          "card": "d05a1bfb-60a3-4e89-9784-c3e82ae19eeb",
+          "suffix": "304",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "ef77f416-dc61-4f18-9f86-f30c336954b7",
+          "card": "f67f5693-7ae2-4e4e-aef3-785392234847",
+          "suffix": "305",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Winner's Pack 2026 Vol.3",
+      "id": 1228324
+    }
+  }
+}

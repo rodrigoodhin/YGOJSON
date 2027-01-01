@@ -1,0 +1,21 @@
+{
+  "id": "9373519b-c739-4d29-9c4a-8a205c4b3613",
+  "name": {
+    "en": "Satisfaction",
+    "ja": "\u30b5\u30c6\u30a3\u30b9\u30d5\u30a1\u30af\u30b7\u30e7\u30f3",
+    "zh-CN": "\u6ee1\u8db3"
+  },
+  "archetype": true,
+  "members": [
+    "2ff4b82e-4408-479b-bde3-da1a864c0b7c",
+    "6319a7d3-aeb3-4435-8896-2cbb0b053b18",
+    "bc7d3af8-cca2-469d-a68a-73a35dae392b",
+    "e42dcc76-078b-4cb7-9ce5-f6eec4a9dfc0"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Satisfaction",
+      "id": 1248080
+    }
+  }
+}

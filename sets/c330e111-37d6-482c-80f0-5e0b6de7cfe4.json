@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "c330e111-37d6-482c-80f0-5e0b6de7cfe4",
+  "date": "2026-11-05",
+  "name": {
+    "en": "The Invisible Hand Delivers Salvation"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/f/f1/The_Invisible_Hand_Delivers_Salvation-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "17fd5e0d-9f0c-472d-a272-601d7b33424d",
+          "card": "a1fcf57d-0a20-4a2b-b305-d3afa9d1dbf4"
+        },
+        {
+          "id": "62c24a13-7f5c-42be-8e38-81d22d34c093",
+          "card": "fe5637d6-8106-4562-bc1a-82a84c312ff4"
+        },
+        {
+          "id": "f9cc88e4-441b-44bf-a832-da5266965f0c",
+          "card": "368d3359-2498-4aca-b2f6-ea986d6f23d8"
+        },
+        {
+          "id": "9478bd7c-db94-4b59-ad49-18569fc534f3",
+          "card": "10fbecc4-dd81-435d-b820-7d6db69cf9e2"
+        },
+        {
+          "id": "9b346853-2787-4dcd-8a80-4d1d66f4ad8f",
+          "card": "f94da51d-20a1-42dc-a176-a703ab8dcde9"
+        },
+        {
+          "id": "29af7259-bb02-4751-a7df-45fce34a9949",
+          "card": "3e417259-4f5f-43f8-bec3-1048b6be52c1"
+        },
+        {
+          "id": "0e614d6e-d792-4091-b480-6fa964dd2afe",
+          "card": "2ad6a382-4abc-40f4-8904-bb8eb6e963e2"
+        },
+        {
+          "id": "7c719420-69c7-432a-a75f-010c8d41e160",
+          "card": "0ee695e5-d0cf-4733-9c89-6b08d4c8133e"
+        },
+        {
+          "id": "8e541b9a-1f2b-4f7a-a366-f63143d25654",
+          "card": "ff297db7-c61d-4bae-ac10-23de44292351"
+        },
+        {
+          "id": "ff8a7568-94a2-4ddb-8c0a-4d37e24cb5ee",
+          "card": "8c47920c-067f-48c2-b146-51bacb40772b"
+        },
+        {
+          "id": "8846fb1d-1ccc-49fd-b6e6-5913c55dae01",
+          "card": "b57b7fdc-4a0c-4ae7-98e6-080a44da3303"
+        },
+        {
+          "id": "254e86b0-f249-42f7-b65a-1adfc984bdea",
+          "card": "feca58b1-cd60-425e-ab07-ee512a64bc5d"
+        },
+        {
+          "id": "b9b105d1-e2b5-4081-8743-648bbe9d52ce",
+          "card": "b76a7edb-c41d-492e-989f-cbac9e79f9f6"
+        },
+        {
+          "id": "d263d0d8-0602-4859-bf8e-be0ead6595eb",
+          "card": "cd94f8a6-670c-40e9-ab50-c0d145145589"
+        },
+        {
+          "id": "ef5a6c47-061f-4f43-8471-f3d027e183b1",
+          "card": "61c10657-8e60-42cd-9a1d-76f8700baeb8"
+        },
+        {
+          "id": "6862462f-3f36-4a75-9ada-fa21689535e6",
+          "card": "a7b1e8f9-4961-4e00-beb3-8c56bac1c010"
+        },
+        {
+          "id": "bc4196e7-259b-40f4-a929-c0cbdb503d1f",
+          "card": "cf604010-e44d-4841-9212-38cf82221be3"
+        },
+        {
+          "id": "8f0e86b0-913e-4cd8-a3f4-0bc2f087230e",
+          "card": "ba021db9-3820-4b17-8078-0376bac36761"
+        },
+        {
+          "id": "450cb521-419f-4e4e-9a87-a6a51c086e7b",
+          "card": "954cc587-15fc-441d-9045-c1a18feb0156"
+        },
+        {
+          "id": "cba600e2-01ac-45c6-937f-1fa7bca25f0f",
+          "card": "f329ef49-200e-46dd-8e9b-96b80ccc2fbf"
+        },
+        {
+          "id": "5e40ceda-4aba-4d93-9bf1-b4b02a2a0b42",
+          "card": "cede58be-dcbf-4fd5-9408-d25c4b4fd018"
+        },
+        {
+          "id": "f5bc4cba-edfe-4941-85e4-597744577635",
+          "card": "0f3dcc14-57aa-4717-b06a-a85f9cbb71dc"
+        },
+        {
+          "id": "5dca58c7-4b4b-412b-841c-f3bb017ea789",
+          "card": "a4cbeef5-b0cb-42f3-9f43-baa542f76e6c"
+        },
+        {
+          "id": "aa0b628d-3360-49ac-81f9-c30e3fdb7a04",
+          "card": "34631087-01fe-4cdf-bb8b-e1ef0dc77417"
+        },
+        {
+          "id": "5e1af41f-08f9-4d10-983f-12a83229efae",
+          "card": "b7da20aa-e10c-4ada-83c6-dc6db5469cc4"
+        },
+        {
+          "id": "ee4edd4a-682f-44dd-acb9-ae3bfc27caf2",
+          "card": "631e5b52-ccd9-4837-97bc-5c0e5fb21d7d"
+        },
+        {
+          "id": "af9f0a29-6c79-4f62-8305-7640c58d1661",
+          "card": "bc64c73f-4fc4-455a-bf39-667a3af3dc59"
+        },
+        {
+          "id": "154bb512-99c3-406f-8e6b-fee694c5fd63",
+          "card": "9504e7fb-6ff6-481b-99f1-bb72debb5287"
+        },
+        {
+          "id": "cc4dfc96-0d1f-4d87-8169-cfe8dace60eb",
+          "card": "6ef0cfba-7aed-4e6c-b273-948ac1ea095a"
+        },
+        {
+          "id": "ec0df92d-a005-4f09-83af-6afbd146bd85",
+          "card": "92f2587f-16a1-4829-9788-3942b8274ca1"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Invisible Hand Delivers Salvation",
+      "id": 1239013
+    }
+  }
+}

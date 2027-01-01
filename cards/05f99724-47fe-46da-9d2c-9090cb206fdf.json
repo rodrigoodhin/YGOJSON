@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "05f99724-47fe-46da-9d2c-9090cb206fdf",
+  "text": {
+    "en": {
+      "name": "Destiny-Guiding Gaia the Fierce Knight",
+      "official": false
+    },
+    "ja": {
+      "name": "\u904b\u547d\u3092\u5c0e\u304f\u6697\u9ed2\u9a0e\u58eb\u30ac\u30a4\u30a2"
+    }
+  },
+  "cardType": "monster",
+  "passwords": [],
+  "images": [
+    {
+      "id": "ab6d20c8-66db-4d87-b82a-b2193b63bc06"
+    }
+  ],
+  "sets": [
+    "4528594d-f4de-40ae-b0ce-0b96cd18bfef"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Destiny-Guiding Gaia the Fierce Knight",
+        "id": 1246690
+      }
+    ]
+  },
+  "series": []
+}

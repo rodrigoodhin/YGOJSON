@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "be68e529-e24d-4a88-979a-50adc0b6fb72",
+  "text": {
+    "en": {
+      "name": "Shadow Camouflage",
+      "effect": "Once per turn: You can target 1 Level 8 Fiend monster you control; send it to the GY, then you can Special Summon it. If a Fiend monster(s) you control would be destroyed by an opponent's card effect, you can send this card to the GY instead. If this card is in your GY: You can place 1 of your banished Traps on the bottom of the Deck; Set this card. You can only use this effect of \"Shadow Camouflage\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u95c7\u8ff7\u5f69"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "continuous",
+  "passwords": [],
+  "images": [
+    {
+      "id": "bc661336-6a77-4b05-b9aa-28120ff48351",
+      "card": "https://img.yugipedia.com/f/f1/ShadowCamouflage-RC05-JP-OP.png"
+    },
+    {
+      "id": "f35fedc4-1b59-41c7-a2e5-ab2a4f10b917",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100466008.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100466008.jpg"
+    }
+  ],
+  "sets": [
+    "885bc31f-a56b-4601-b72d-5fd22fd9ca3b",
+    "885bc31f-a56b-4601-b72d-5fd22fd9ca3b"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Shadow Camouflage",
+        "id": 1250655
+      }
+    ],
+    "ygoprodeck": {
+      "id": 100466008,
+      "name": "shadow-camouflage-16145"
+    }
+  },
+  "series": []
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "9365d2d9-6eea-4e43-b461-b07421b2c45e",
+  "text": {
+    "en": {
+      "name": "Token (Nijisanji Yu-Gi-Oh! Master Duel Festival 2026)",
+      "effect": "This card can be used as any Token.\n\nNijisanji Yu-Gi-Oh! Master Duel Festival 2026"
+    },
+    "ja": {
+      "name": "\u30c8\u30fc\u30af\u30f3",
+      "effect": "\u3053\u306e\u30ab\u30fc\u30c9\u306f\u30c8\u30fc\u30af\u30f3\u3068\u3057\u3066\u4f7f\u7528\u3059\u308b\u4e8b\u304c\u3067\u304d\u308b\u3002\n\n\u306b\u3058\u3055\u3093\u3058\u904a\u622f\u738b\u30de\u30b9\u30bf\u30fc\u30c7\u30e5\u30a8\u30eb\u796d\uff12\uff10\uff12\uff16"
+    }
+  },
+  "cardType": "token",
+  "passwords": [],
+  "images": [
+    {
+      "id": "a8470055-ebde-4e4f-a08f-8714641a16d0",
+      "card": "https://img.yugipedia.com/2/2e/Token-NJSJ-JP-OP-5.png"
+    },
+    {
+      "id": "882f0cb2-f76f-4622-871a-5eaf1abc23f8",
+      "card": "https://img.yugipedia.com/9/91/Token-NJSJ-JP-OP-6.png"
+    },
+    {
+      "id": "3f16464c-d416-4c61-b2e9-ca8e3fc13325",
+      "card": "https://img.yugipedia.com/f/f3/Token-NJSJ-JP-OP-7.png"
+    },
+    {
+      "id": "bb839baf-05bd-4606-a88a-4dfa87a11fad",
+      "card": "https://img.yugipedia.com/3/37/Token-NJSJ-JP-OP-8.png"
+    }
+  ],
+  "sets": [
+    "46c05100-d588-4648-8cda-867d0a348a1e",
+    "46c05100-d588-4648-8cda-867d0a348a1e",
+    "46c05100-d588-4648-8cda-867d0a348a1e",
+    "46c05100-d588-4648-8cda-867d0a348a1e",
+    "46c05100-d588-4648-8cda-867d0a348a1e"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Token (Nijisanji Yu-Gi-Oh! Master Duel Festival 2026)",
+        "id": 1224609
+      }
+    ]
+  },
+  "series": []
+}

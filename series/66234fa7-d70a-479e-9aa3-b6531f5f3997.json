@@ -1,0 +1,22 @@
+{
+  "id": "66234fa7-d70a-479e-9aa3-b6531f5f3997",
+  "name": {
+    "en": "Dominators",
+    "fr": "Dominateurs",
+    "de": "Beherrscher",
+    "it": "Dominatori",
+    "pt": "Dominadores",
+    "es": "Dominadores",
+    "ja": "\u5217\u738b",
+    "ko": "\uc5f4\uc655",
+    "zh-CN": "\u5217\u738b"
+  },
+  "archetype": true,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Dominators",
+      "id": 1209715
+    }
+  }
+}

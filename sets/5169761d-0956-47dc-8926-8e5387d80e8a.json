@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "5169761d-0956-47dc-8926-8e5387d80e8a",
+  "date": "2026-10-06",
+  "name": {
+    "en": "Master of Forbidden Spells"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/d/d3/Master_of_Forbidden_Spells-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "32e67b64-1658-4394-9968-70334587adda",
+          "card": "7874bfc2-099b-4f53-abcc-cb8129842d47"
+        },
+        {
+          "id": "dab23c7d-465a-44e8-80f5-2e1d82a85b59",
+          "card": "03b1d777-cb1d-47c9-94a2-7750ad477888"
+        },
+        {
+          "id": "8ef62a73-68bd-40cb-b1c2-5b6cbf37041d",
+          "card": "4049acdb-a40b-46fe-a01f-27ef0880e495"
+        },
+        {
+          "id": "91bd5785-21e7-4e30-9f7f-52a586c1fc9f",
+          "card": "e2992439-8676-490e-a169-a904a13b0752"
+        },
+        {
+          "id": "1e4bbb3f-522a-4210-8830-cfaa6b8a1f50",
+          "card": "f2e397cf-31b3-452c-b89c-c7273d1c0e84"
+        },
+        {
+          "id": "7d631c95-c12b-4b0c-8ed4-6235c11b2c72",
+          "card": "ca3fd271-23e2-4a3d-b3d8-c5e85a5d557d"
+        },
+        {
+          "id": "77ab28f4-8bbe-441d-9885-80ef44c1337b",
+          "card": "fdbb6d77-6ca9-4e11-8ef1-a410fc448542"
+        },
+        {
+          "id": "48e7aa85-4427-4dfe-895f-77c45ffc6213",
+          "card": "86257be1-581a-452f-8574-9ab29769f88e"
+        },
+        {
+          "id": "b557df46-a89c-4c35-86df-f452103a63ce",
+          "card": "35fb6ed4-f583-472a-b088-f5635e0d829b"
+        },
+        {
+          "id": "cbd3444b-49f7-46f0-85ca-074380edc4b8",
+          "card": "ec53dd8a-dcd2-4ec7-8358-abef5e57877e"
+        },
+        {
+          "id": "bfa989e1-9306-4e15-a6f0-ba960bdfa73e",
+          "card": "2708d156-3741-4d92-86cb-d827a34b2a3a"
+        },
+        {
+          "id": "3cbde0b3-159d-4a58-833d-55fae8421444",
+          "card": "82505e55-bcae-4a76-ac54-a5e333716426"
+        },
+        {
+          "id": "4e62606b-e297-405c-98c0-8b19603ed66a",
+          "card": "8bd54343-0d31-4a8d-8d6b-e5d851449061"
+        },
+        {
+          "id": "69525085-d436-46a3-b0de-eac48ab8b7bb",
+          "card": "ff173841-e847-45f4-9b41-f97eaabca25b"
+        },
+        {
+          "id": "1e6b5171-445d-49c2-b89f-a404b790be00",
+          "card": "1fa9cf6b-8202-41b3-8ce0-5a0ef5455846"
+        },
+        {
+          "id": "03b73a3b-cdd2-4308-8250-6ba1242479f1",
+          "card": "0313c0dd-0f9b-4f14-84fb-b95a8a697ad6"
+        },
+        {
+          "id": "96159592-6805-41ee-8097-fa4b33c5c7b5",
+          "card": "95490abb-fbf1-4dae-b8fe-28a710daae49"
+        },
+        {
+          "id": "2d844a82-9a60-46da-9af5-9a70df85e977",
+          "card": "8b6e7580-8fa2-464f-81ed-e960771ac774"
+        },
+        {
+          "id": "78508236-098e-4315-af20-766e63a77a8d",
+          "card": "28b642a1-98a2-41c9-a075-cdb6863c8995"
+        },
+        {
+          "id": "1c5829c5-ea88-4eb9-904f-db4fa4a1790e",
+          "card": "482536f9-f644-4e7d-8097-39ddd8723d3c"
+        },
+        {
+          "id": "3e26f1a1-b889-4312-aaf7-8665ea2236a9",
+          "card": "ac6a9b08-7dc6-43d6-97a9-d6f6e5423a9a"
+        },
+        {
+          "id": "1b1b18f4-edc6-43ec-82c0-466d756851b6",
+          "card": "cc89a9aa-a1b1-4fd3-8f94-db2e036a78c5"
+        },
+        {
+          "id": "49d89694-e393-44a5-909e-d6831c2bec3c",
+          "card": "503fd104-9890-49d9-8701-838bbcc87104"
+        },
+        {
+          "id": "18161e93-dfdf-46ed-97e2-c2a7eb9d6a32",
+          "card": "ff22b96a-ef8b-4dc6-88ed-10a3891e5f76"
+        },
+        {
+          "id": "1ec71672-fdae-4e73-a833-46cec7e45b37",
+          "card": "0fe58f22-6860-4c16-a376-0dea5e307a2c"
+        },
+        {
+          "id": "6aadb3fe-d51b-4d33-b185-3f9003b25c65",
+          "card": "732115bd-8b17-42ca-adef-074ac4bd4052"
+        },
+        {
+          "id": "03207da7-5d3d-463a-98e5-04200250a68d",
+          "card": "abbe0ecb-23d1-4054-9c25-a849dba59b2c"
+        },
+        {
+          "id": "4e58e94f-7b13-4ede-acfc-bd302c660221",
+          "card": "46773ee6-81a7-406d-9101-706a38e80b96"
+        },
+        {
+          "id": "edd34253-2248-4cf2-95f5-6fb10fa1a64f",
+          "card": "d6360763-f6db-4a67-bf30-2f1dd8fecfff"
+        },
+        {
+          "id": "d8b4eba7-8db0-4e55-8daa-15dcd2a659f3",
+          "card": "19f91000-8448-45dd-90bd-d07936977fae"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Master of Forbidden Spells",
+      "id": 1232221
+    }
+  }
+}

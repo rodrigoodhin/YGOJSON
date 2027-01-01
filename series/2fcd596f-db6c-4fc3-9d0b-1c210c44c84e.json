@@ -1,0 +1,16 @@
+{
+  "id": "2fcd596f-db6c-4fc3-9d0b-1c210c44c84e",
+  "name": {
+    "en": "Healthie",
+    "ja": "\u30d8\u30eb\u30b7\u30a3",
+    "ko": "\ud5ec\uc2dc"
+  },
+  "archetype": false,
+  "members": [],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Healthie",
+      "id": 1207740
+    }
+  }
+}

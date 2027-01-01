@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "2c00e161-8ad1-467b-b972-26e625331a21",
+  "text": {
+    "en": {
+      "name": "Chaos Ultima Slash",
+      "effect": "Activate 1 of these effects;\n\u25cf If you control a Level 8 monster that mentions \"Light and Darkness Ritual\": Banish (face-down) 1 card your opponent controls.\n\u25cf Add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand.\n If this card is discarded, or if this card in its owner's possession is destroyed by an opponent's card: You can add 1 monster that mentions \"Light and Darkness Ritual\" from your Deck to your hand. You can only use 1 \"Chaos Ultima Slash\" effect per turn, and only once that turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u6df7\u6c8c\u5965\u7fa9\uff0d\u30ab\u30aa\u30b9\u30fb\u30a2\u30eb\u30c6\u30de"
+    },
+    "zh-CN": {
+      "name": "\u6df7\u5143\u5965\u4e49\uff0d\u6df7\u6c8c\u7ec8\u6781",
+      "effect": "\u6b64\u5361\u540d\u7684\u2460\u2461\u6548\u679c1\u56de\u54081\u6b21\uff0c\u4ec5\u53ef\u4f7f\u7528\u5176\u4e2d1\u4e2a\u3002\u2460\uff1a\u53ef\u4ece\u4ee5\u4e0b\u6548\u679c\u4e2d\u9009\u62e91\u4e2a\u53d1\u52a8\u3002\n\u25cf\u81ea\u5df1\u573a\u4e0a\u5b58\u5728\u8bb0\u8f7d\u6709\u201c\u5149\u4e0e\u6697\u7684\u4eea\u5f0f\u201d\u5361\u540d\u7684\u7b49\u7ea78\u602a\u517d\u7684\u60c5\u51b5\u4e0b\u53ef\u4ee5\u53d1\u52a8\u3002\u5c06\u5bf9\u624b\u573a\u4e0a\u76841\u5f20\u5361\u4ee5\u91cc\u4fa7\u9664\u5916\u3002\n\u25cf\u4ece\u724c\u7ec4\u5c061\u53ea\u8bb0\u8f7d\u6709\u201c\u5149\u4e0e\u6697\u7684\u4eea\u5f0f\u201d\u5361\u540d\u7684\u602a\u517d\u52a0\u5165\u624b\u724c\u3002\n\u2461\uff1a\u6b64\u5361\u4ece\u624b\u724c\u88ab\u820d\u5f03\u7684\u60c5\u51b5\u4e0b\uff0c\u6216\u56e0\u5bf9\u624b\u88ab\u7834\u574f\u7684\u60c5\u51b5\u4e0b\u53ef\u4ee5\u53d1\u52a8\u3002\u4ece\u724c\u7ec4\u5c061\u53ea\u8bb0\u8f7d\u6709\u201c\u5149\u4e0e\u6697\u7684\u4eea\u5f0f\u201d\u5361\u540d\u7684\u602a\u517d\u52a0\u5165\u624b\u724c\u3002"
+    }
+  },
+  "cardType": "spell",
+  "subcategory": "quickplay",
+  "passwords": [],
+  "images": [
+    {
+      "id": "b5b2f525-0174-4c47-9593-8554e4ed070e",
+      "card": "https://img.yugipedia.com/9/95/ChaosUltima-PASO-JP-OP.png"
+    },
+    {
+      "id": "bc9bf7dc-cd88-49d8-a770-e6b86c1e7141",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404068.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404068.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Chaos Ultima",
+        "id": 1250673
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404068,
+      "name": "chaos-ultima-slash-16143"
+    }
+  },
+  "series": [
+    "719bd53b-c688-46b7-abb6-e4d7419360a1"
+  ]
+}

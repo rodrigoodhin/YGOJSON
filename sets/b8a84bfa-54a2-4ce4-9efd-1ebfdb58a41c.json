@@ -1,0 +1,149 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "b8a84bfa-54a2-4ce4-9efd-1ebfdb58a41c",
+  "date": "2026-06-04",
+  "name": {
+    "en": "The Iron Alliance Sworn in Blue"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/3/31/The_Iron_Alliance_Sworn_in_Blue-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "3cfaa062-0651-4867-b4e7-5f7d27aa5d12",
+          "card": "9f1044ee-57fb-4cc1-9482-def41b1ce48f"
+        },
+        {
+          "id": "6965c6ba-39b5-411e-87bd-c47f708f0b9c",
+          "card": "d053decf-507f-45ee-9365-f8b53f400758"
+        },
+        {
+          "id": "c27dc3c2-d51a-4702-9cc8-5017463e25db",
+          "card": "bd1fa027-3f45-48f5-afea-ec05bae6563f"
+        },
+        {
+          "id": "3285cfdd-ccca-46b4-aa40-07a7954879da",
+          "card": "e8a80e38-6dbf-4561-9d16-d1dcd243fa02"
+        },
+        {
+          "id": "83bb3b69-2fc8-43e0-8fb5-04c225c774fa",
+          "card": "224e42f2-348d-428d-b45c-ce9fa91f6cbe"
+        },
+        {
+          "id": "972f4686-385e-4392-8e13-1edd070fa1ff",
+          "card": "b9089591-3d24-4e9a-a5c8-70321811ee5c"
+        },
+        {
+          "id": "7d57047c-adda-41d1-86e3-648656a05d0a",
+          "card": "cceabe88-937a-4949-84d1-37d9cf35af89"
+        },
+        {
+          "id": "8d298ba8-7a6f-43be-b1dd-0e8128928fda",
+          "card": "09cd724e-5e14-4cca-b03a-8b705a66bd4c"
+        },
+        {
+          "id": "f30f7dcb-3c1b-4471-a8ad-5ee6074114fa",
+          "card": "ffb76453-7a42-4a44-bf47-8cd5b934db4c"
+        },
+        {
+          "id": "c6387586-42b5-44e2-994a-bdd70b23679a",
+          "card": "1376aeb1-cd30-4e5b-9976-ab408c9ae253"
+        },
+        {
+          "id": "3b3d9829-5e64-45ff-ae17-ea972b2ffb50",
+          "card": "6d8eacb7-72d6-4663-b224-de996bec8ace"
+        },
+        {
+          "id": "02ed6af2-bc26-4536-8683-859f0e5945bd",
+          "card": "5871739d-15d3-4f35-991e-5e5b60aa069c"
+        },
+        {
+          "id": "7ec64b42-42cf-4e64-8384-484e990f9874",
+          "card": "8198b1b2-14fb-4d1e-a519-d89d2f374001"
+        },
+        {
+          "id": "c823b3db-4cdc-45ec-90a6-6fb93f4c31de",
+          "card": "65538792-fa68-41bc-ba99-df8d9fb1a209"
+        },
+        {
+          "id": "206c792a-dea2-4ef3-bad6-ca426bf18eab",
+          "card": "55cfdb03-21ee-4ba0-b57c-934c82d7cec8"
+        },
+        {
+          "id": "b192997e-d117-401c-8c60-b065a64fe622",
+          "card": "05356f02-7fe3-4721-8615-20c2614b9417"
+        },
+        {
+          "id": "06c9d91a-e753-4aa5-8350-21ce572dc461",
+          "card": "33b7b66b-78b4-4f66-9d8e-e4f117ef12e3"
+        },
+        {
+          "id": "869d3e98-e993-46fa-a752-75929302fdb0",
+          "card": "48094677-4222-4553-bab7-c194729dcd92"
+        },
+        {
+          "id": "fe7d30ed-1a56-4122-aafc-14020f9b3b1d",
+          "card": "30ed95bf-2ecd-415b-82f2-1ea412797335"
+        },
+        {
+          "id": "2e904458-44ce-4af6-adc9-9b9c3c2f0cea",
+          "card": "a9771396-f3fb-488f-9c66-2e123f519d46"
+        },
+        {
+          "id": "507148ac-de65-45ff-859e-e352e5e874b0",
+          "card": "eddc28b5-af89-4d43-af14-4f3f1531c232"
+        },
+        {
+          "id": "96d7e716-f9fc-4961-960a-97ee9decd1df",
+          "card": "f192402f-19c7-41ce-b07c-152d7b2d9d1a"
+        },
+        {
+          "id": "714f5207-f8ca-41eb-89ce-8bf5e096c34f",
+          "card": "f532e9ad-958a-4bdb-a079-3a147465ab47"
+        },
+        {
+          "id": "571beef1-699d-4eaa-a50c-7aac2d2145f8",
+          "card": "c6ba529c-8189-4edf-99ff-2ef7589184d2"
+        },
+        {
+          "id": "4bd942ef-ee9d-44e9-8620-cb1450553c91",
+          "card": "fb37982f-a316-4a85-8ceb-88e031f769c2"
+        },
+        {
+          "id": "76b413ed-2de1-4bcc-875b-181d273702e0",
+          "card": "4728a532-6f20-440d-a46c-d5c327232123"
+        },
+        {
+          "id": "ed0e3c54-cbd3-4c3e-8513-0ebc360d07e3",
+          "card": "3607a08c-76dc-4d5f-a1bf-9a109d5d995e"
+        },
+        {
+          "id": "846b4384-933e-4840-a90d-edf2cddf820d",
+          "card": "411f3a8c-6040-4485-bc30-4325cc898162"
+        },
+        {
+          "id": "391d064b-3d08-48b9-9e52-9962523f6f5d",
+          "card": "a28886c6-1360-4fd3-ab05-17c3403cf9a0"
+        },
+        {
+          "id": "8f84b14f-278b-4278-ba21-acc0e58cfc82",
+          "card": "7678709f-5e0a-4e64-9563-b4868e3ec2a0"
+        },
+        {
+          "id": "d90aca1c-9762-46c2-ae2d-8b44bf705def",
+          "card": "7d6476b4-d94a-4dfc-8212-023f73c357c6"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Iron Alliance Sworn in Blue",
+      "id": 1199902
+    }
+  }
+}

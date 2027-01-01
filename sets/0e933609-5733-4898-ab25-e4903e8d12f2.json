@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "0e933609-5733-4898-ab25-e4903e8d12f2",
+  "name": {
+    "en": "Korea Championship 2026 Final Tournament prize card",
+    "ko": "KCS2026 \ucd5c\uc885\uc804 \ud1a0\ub108\uba3c\ud2b8 16\uac15 \uc9c4\ucd9c\uc790 \uacbd\ud488"
+  },
+  "locales": {
+    "kr": {
+      "language": "ko",
+      "prefix": "26YC-KR",
+      "date": "2026-11-01",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "kr"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "224b6328-14f6-44d9-98d9-c3aa852f4abc",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "002",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Korea Championship 2026 Final Tournament prize card",
+      "id": 1243528
+    }
+  }
+}

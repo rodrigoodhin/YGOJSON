@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "9adb5f3c-8ed8-4fc5-842a-391489b37fcc",
+  "text": {
+    "en": {
+      "name": "Ticking Blast Sphere",
+      "effect": "",
+      "official": false
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "machine",
+  "classifications": [
+    "effect"
+  ],
+  "level": 6,
+  "atk": 2900,
+  "def": 1400,
+  "passwords": [],
+  "images": [
+    {
+      "id": "57341245-e4b3-4122-a0ff-04568b47f8b0",
+      "card": "https://img.yugipedia.com/0/03/TickingBlastSphere-OW.png"
+    }
+  ],
+  "sets": [
+    "3d8c0381-0381-4bb0-a644-a3cb74d0ab09"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Ticking Blast Sphere",
+        "id": 1237329
+      }
+    ]
+  },
+  "series": []
+}

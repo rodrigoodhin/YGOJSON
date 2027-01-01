@@ -1,0 +1,225 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "50b22e81-e366-400c-9be7-2bfd574a1540",
+  "date": "2026-08-26",
+  "name": {
+    "en": "Princess of Aqua"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/c/c5/PrincessofAqua.png",
+      "cards": [
+        {
+          "id": "95146a81-fe28-4dd8-8f08-4ba0d6bb1469",
+          "card": "16adbefb-42ad-4dd6-8c1d-1bd0c3cc8eab"
+        },
+        {
+          "id": "203fe3a8-d4ec-4f84-a0e5-9ecd85bad15e",
+          "card": "01552c14-4441-4f04-992a-da5fded00a7e"
+        },
+        {
+          "id": "5733309a-1b74-4b27-9d22-ef2613f618d0",
+          "card": "dd1241b2-d5d2-4fab-aa6d-9da505b77f9c"
+        },
+        {
+          "id": "bfea718b-4adc-4aee-bcf4-7d0b8f93239c",
+          "card": "8f59a397-3342-43dd-b081-ac6ca5d84029"
+        },
+        {
+          "id": "4772d577-e746-463d-8ac4-b5fcfb88de55",
+          "card": "7796a68b-d0cb-4907-b62c-e366128b078b"
+        },
+        {
+          "id": "fedaa18d-8757-453b-ac70-336a5a62955a",
+          "card": "025b56f5-3d68-418c-a068-f234709b89cf"
+        },
+        {
+          "id": "7ef486d4-512a-4811-aab0-a270a0e4aa68",
+          "card": "3e162b26-bb69-47e1-92e8-606ed3d76469"
+        },
+        {
+          "id": "6db8aeb9-6499-420b-a324-6446ed6e8d6a",
+          "card": "203cac42-954b-44df-8e60-68741e2ddcea"
+        },
+        {
+          "id": "711aea48-6ac8-4df7-b20b-702cc5bc844d",
+          "card": "4ee46786-2a41-4a59-818d-bb45c2cb02e2"
+        },
+        {
+          "id": "9465f720-8991-4691-8bd5-7675142f6738",
+          "card": "9aaf172d-4f96-43ca-a8b7-303e35c03927"
+        },
+        {
+          "id": "5f184c5e-3c4f-4926-ad1a-a25ebdcff2dc",
+          "card": "6380cba0-8e26-4cef-b7a3-548e6f29580d"
+        },
+        {
+          "id": "2ee51ebd-45d3-4503-be41-f4912f409329",
+          "card": "9f5621e1-3dbe-42ee-90ec-5698582a1db6"
+        },
+        {
+          "id": "397356d9-0568-4cb0-9980-8e9bc1c2c2e8",
+          "card": "69b6dbae-3ad9-4976-b587-c7c23611c7d0"
+        },
+        {
+          "id": "2ccea8b3-93f9-43b1-8538-b34d4eadfc02",
+          "card": "4cb37116-5a6f-4032-96ed-2a7096fb5f8f"
+        },
+        {
+          "id": "464996fe-0dbc-4757-8e46-500a160f0fac",
+          "card": "4abbc7bc-77ff-40f8-95ab-f7c9bae61871"
+        },
+        {
+          "id": "32e803a0-ab7a-4160-bd66-fe79baef3b56",
+          "card": "44cf2a96-dc34-4291-aca5-baaaa2cae83f"
+        },
+        {
+          "id": "6bffd40d-234f-4ee7-99f3-bf15f1d3fcf9",
+          "card": "f754a356-9be7-42ca-be08-2aa42a08fa83"
+        },
+        {
+          "id": "825ab107-ac55-412d-995c-4c7953ca5bfc",
+          "card": "51e0fd26-8d51-494b-b9c8-6f1a7fe8c103"
+        },
+        {
+          "id": "781d81af-6928-4e40-aa87-56a0b81adeeb",
+          "card": "8b16e5c1-6336-4294-95a8-925bd4f89fc0"
+        },
+        {
+          "id": "97c559af-d34b-4859-b5fc-bfcec9323c7a",
+          "card": "4d4759a6-f5e0-44f6-81e8-7029e43e7857"
+        },
+        {
+          "id": "44af47b7-6821-4d72-9e32-d6b64d4dcfb7",
+          "card": "c5828aad-c447-4e2d-89cb-99fc5bf67ed8"
+        },
+        {
+          "id": "ad6e1ac1-e5df-456c-854b-eefa806523f5",
+          "card": "7afe381b-a904-4d7a-8ee9-f283c0f268af"
+        },
+        {
+          "id": "b0778529-04de-4dfd-9b1a-052f0d1d8154",
+          "card": "80c11851-6daa-4a20-a098-13bb283100ba"
+        },
+        {
+          "id": "9727753d-9d23-4c8b-b389-1cca31c56418",
+          "card": "2ea990b5-5c0f-486c-9a79-60d9d6165f4f"
+        },
+        {
+          "id": "9acd59f3-2f1c-4f4a-8ed3-11662a7d4ae8",
+          "card": "28a0de19-90fa-4a60-87c3-3671a185e869"
+        },
+        {
+          "id": "fdb42428-8806-4493-9d58-b24524c063db",
+          "card": "5fa85d83-e882-4a51-beed-fe4bd2f41e47"
+        },
+        {
+          "id": "12f5b6a6-dfbb-45f6-96e4-30d782c9c875",
+          "card": "4ba6d77d-1529-40b4-bc38-546994585e1c"
+        },
+        {
+          "id": "f96b16c1-bd30-438a-b38c-4106def56bfe",
+          "card": "e6a0ea3c-4344-4894-a01a-996ab4bba237"
+        },
+        {
+          "id": "08a7d58f-a9e9-41d8-9653-9c7e41783dac",
+          "card": "0fb1540a-927b-4d30-9671-aa4dd3052966"
+        },
+        {
+          "id": "b4cbff7c-572b-4dbb-8641-556403ac53dd",
+          "card": "898be923-4821-49f4-998b-236dd4cf405d"
+        },
+        {
+          "id": "fc3b9c93-2b0f-4006-9104-edf57f5fc6f6",
+          "card": "3adc5506-360d-4fe7-9dee-9c8bedafd03a"
+        },
+        {
+          "id": "0ccea914-c1dc-429d-9be5-a3d2db381523",
+          "card": "659cdac5-4247-49d3-9b90-919c2d19b587"
+        },
+        {
+          "id": "7dc46d99-d274-4914-a878-70aa913fc0b4",
+          "card": "86ff31e4-3d47-4037-b50d-150b6eff9f8f"
+        },
+        {
+          "id": "95a8a578-d31f-4596-8984-6c6b41d5e91b",
+          "card": "c1e4fccf-5edb-4e42-aded-af55af674b28"
+        },
+        {
+          "id": "b7b687aa-8ebc-4363-a4de-dfbf0f298411",
+          "card": "02e8b262-68cb-4dde-9315-6914ad2e8456"
+        },
+        {
+          "id": "731c316f-ba57-48dc-ab97-2519999c78a0",
+          "card": "224e42f2-348d-428d-b45c-ce9fa91f6cbe"
+        },
+        {
+          "id": "8a3062a3-b8d5-4546-af78-c4354e7e7f33",
+          "card": "b9089591-3d24-4e9a-a5c8-70321811ee5c"
+        },
+        {
+          "id": "325f0136-96e6-4738-8bbe-268ee76fd57a",
+          "card": "ef3157b0-e2f7-447f-ae18-89f584397baf"
+        },
+        {
+          "id": "929712d7-74a6-4042-9b2e-125504ff1885",
+          "card": "c6ba529c-8189-4edf-99ff-2ef7589184d2"
+        },
+        {
+          "id": "b78e89d4-abbd-49da-892b-c9d27ceb131c",
+          "card": "64b34e56-2ec4-4053-a016-3b894ef7c67d"
+        },
+        {
+          "id": "e1f0bff7-d1a8-4a1a-bbdf-1d0acfaa1b4a",
+          "card": "def17008-39a9-4f80-b29a-859f25f5fdfd"
+        },
+        {
+          "id": "af62f19d-7f1d-4ba6-8853-66d2a714ea32",
+          "card": "43d5380a-3ddc-4904-94d2-a933f2039f85"
+        },
+        {
+          "id": "10e78f0c-1cc7-46a4-b610-e59efb2038f8",
+          "card": "64132861-7150-4d31-ae98-59fe35084361"
+        },
+        {
+          "id": "886cf17c-747b-4959-8090-e5d25430361f",
+          "card": "55c31473-1351-46b0-8f31-497f7616e156"
+        },
+        {
+          "id": "c3d63e6c-44f4-4ed8-b7af-eeeb24148441",
+          "card": "05908fd5-2fdd-4806-bd2d-111bb33e40ef"
+        },
+        {
+          "id": "78e9c64f-f2b7-4843-b8d7-9d9b7b65922e",
+          "card": "d18368a6-a99e-42c3-a5f5-db4da5e931f5"
+        },
+        {
+          "id": "fc2e09b8-f886-4cda-9730-070b7a788220",
+          "card": "fb37982f-a316-4a85-8ceb-88e031f769c2"
+        },
+        {
+          "id": "e0e537a0-6908-4ea3-b1d1-80405cf4fd70",
+          "card": "051222e1-846f-4586-b758-7f942c9ec771"
+        },
+        {
+          "id": "d487e835-2667-4c57-942b-87b597486fef",
+          "card": "4e207017-6a95-42ce-814f-e95781b47298"
+        },
+        {
+          "id": "4689f418-9080-429d-b4e9-4af60e6187d4",
+          "card": "2192a588-338b-4e0a-a5f8-c2b10ef69c9c"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Princess of Aqua",
+      "id": 1216653
+    }
+  }
+}

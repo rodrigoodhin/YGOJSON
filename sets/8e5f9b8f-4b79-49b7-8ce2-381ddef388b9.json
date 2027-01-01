@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "8e5f9b8f-4b79-49b7-8ce2-381ddef388b9",
+  "date": "2026-08-05",
+  "name": {
+    "en": "The Realm of Eternal Invincible Fist"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/9/9f/The_Realm_of_Eternal_Invincible_Fist-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "878772aa-ccc2-4bdb-9b99-ce283bd74a8e",
+          "card": "94ee9a6b-fbe8-4e58-908b-310983051634"
+        },
+        {
+          "id": "10c33c80-a2bf-4a30-9c20-3899e0496ab1",
+          "card": "7fc208d4-b01b-4dc2-8cdb-67ff6ddb0c38"
+        },
+        {
+          "id": "414541f0-a004-45f6-8b45-74382bcfab38",
+          "card": "fa741323-74c7-4130-bb50-70b925210249"
+        },
+        {
+          "id": "c500361b-c0c9-4ffe-8c88-d0fcb3bcb9c5",
+          "card": "dac6e983-f6a5-446b-b0c7-8e8d125c5abd"
+        },
+        {
+          "id": "b13e8a36-0a7a-47a0-b2ae-ccf0f606cb1e",
+          "card": "9e3874a7-7a24-49ac-8626-7141cbf8e406"
+        },
+        {
+          "id": "2706d72d-4473-4e61-8507-c87cc03bf4ff",
+          "card": "6ccd034c-7f2b-42a2-9d40-c0a8f38bdb9a"
+        },
+        {
+          "id": "7c89b093-9b08-4681-9792-9bc70b30f862",
+          "card": "5ff6b492-5746-4036-a72c-0f42e2e2c9d0"
+        },
+        {
+          "id": "927cfd0d-02f8-4d7b-a0cb-16441fe0c36f",
+          "card": "2dc3281c-9d4f-47db-9d9b-85ad471ae72f"
+        },
+        {
+          "id": "4c5bee3c-1c08-45f2-a901-163acd0de82a",
+          "card": "f46bd795-9972-4e30-9864-5eb7f4acb472"
+        },
+        {
+          "id": "d2db4402-44d4-4e1e-a2d3-d0feb32b64bc",
+          "card": "ebb481b8-5805-4213-85e5-89e7f9864e78"
+        },
+        {
+          "id": "4a03b8e9-c0fe-47f1-9600-46b76835357c",
+          "card": "bdfaf04f-d565-4cf4-b863-0ae996ec8ed5"
+        },
+        {
+          "id": "c6d7059b-3936-452d-9029-c263ebc83477",
+          "card": "99d15497-0409-4903-a4b8-def81d8a1504"
+        },
+        {
+          "id": "8f698eb1-a19b-4e67-b5ab-230a2f063172",
+          "card": "1a74dcf6-82ef-45a8-a235-5647daddfdd4"
+        },
+        {
+          "id": "6762a711-0156-4607-94fa-5e3d753b7386",
+          "card": "39210a61-e4f9-4212-85a6-bad3d4ebf9ee"
+        },
+        {
+          "id": "0e5f6bd6-5ca6-4c22-9553-e77133e6034b",
+          "card": "18f407c3-a8c6-4474-8143-3ddee4a49d1e"
+        },
+        {
+          "id": "fb904223-9a1d-4bad-9c77-769cb623d86f",
+          "card": "3c7c74c3-2ab3-4a00-b714-4ad02f5fa668"
+        },
+        {
+          "id": "e0aed1cb-adcd-4635-af6a-c163d4008eb3",
+          "card": "c30e7c72-a561-413c-9c8a-1462a230f940"
+        },
+        {
+          "id": "9ace7dcf-2532-4f7a-88c9-7f4a07007d0f",
+          "card": "4b7fbe21-05e6-4b42-9517-4d0213dfb6ba"
+        },
+        {
+          "id": "8f579743-e5f8-462b-9c87-134e655a3bdd",
+          "card": "6e2ed322-c61e-4975-921d-d8e88e305afb"
+        },
+        {
+          "id": "6d229f7a-af60-41af-8ecf-5da336f577d3",
+          "card": "41190195-7a3b-458a-81e9-79ebcd3117f2"
+        },
+        {
+          "id": "38298cc2-31d8-4e24-a186-a2a6efde87ae",
+          "card": "226cc8ed-813e-4da3-aafb-5994907f8fba"
+        },
+        {
+          "id": "d91d9c9e-41a1-4a64-9a5a-ed34d7ea4ebe",
+          "card": "724104df-2939-48b5-9e08-f0c0afbe9d5f"
+        },
+        {
+          "id": "906aac7b-027b-49b3-bd49-5149a84f8e0a",
+          "card": "96adbdf2-7336-4481-a79a-6839d1f9d2ef"
+        },
+        {
+          "id": "95603a00-2907-4783-b89b-dd560ef756f5",
+          "card": "1435f444-c28c-4a3e-b919-c11eae8e43bb"
+        },
+        {
+          "id": "b5d2cf6e-0b94-4e95-9e19-33e80557b219",
+          "card": "8113c8b3-b5e1-4f5b-aa30-4c9a3058e2e7"
+        },
+        {
+          "id": "012cf1ae-d3d4-4af9-909c-95e5ebe15715",
+          "card": "40778453-9988-432a-8c19-40447cace0d8"
+        },
+        {
+          "id": "c1b40d6f-bc24-4432-ae32-7003817ce4bb",
+          "card": "ba664297-d11f-40e7-a640-ae385a289f91"
+        },
+        {
+          "id": "003b6ec0-8e4e-40a1-9675-c4f4584c43be",
+          "card": "27b83a8c-6da1-4dba-aa0e-deb06352ea4d"
+        },
+        {
+          "id": "7a082c7e-5b3e-4280-8b70-d6910d3ccd4d",
+          "card": "0c94303e-5348-4e12-b348-3c91223622a8"
+        },
+        {
+          "id": "bf99df56-d869-4c23-8ba3-3dedab224fa2",
+          "card": "90b9f173-d2c9-4d5f-b03f-056a72427d6b"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "The Realm of Eternal Invincible Fist",
+      "id": 1209653
+    }
+  }
+}

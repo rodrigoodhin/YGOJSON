@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "2f87a8db-eb17-4b74-bc71-19f908491eba",
+  "text": {
+    "en": {
+      "name": "Domain of the Dark Ruler",
+      "effect": "If you control no monsters, you can activate this card the turn it was Set. When your opponent activates a Spell/Trap Card and you have a Level 7 or higher DARK monster with 2500 DEF in your field or GY: Negate the activation, and if you do, destroy that card, then if this card was activated during your turn, you can apply this effect.\n\u25cf Neither player can activate Spell/Trap Cards for the rest of this turn.\nYou can only activate 1 \"Domain of the Dark Ruler\" per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u51a5\u738b\u306e\u9593",
+      "effect": "\u3053\u306e\u30ab\u30fc\u30c9\u540d\u306e\u30ab\u30fc\u30c9\u306f\uff11\u30bf\u30fc\u30f3\u306b\uff11\u679a\u3057\u304b\u767a\u52d5\u3067\u304d\u306a\u3044\u3002\u81ea\u5206\u30d5\u30a3\u30fc\u30eb\u30c9\u306b\u30e2\u30f3\u30b9\u30bf\u30fc\u304c\u5b58\u5728\u3057\u306a\u3044\u5834\u5408\u3001\u3053\u306e\u30ab\u30fc\u30c9\u306f\u30bb\u30c3\u30c8\u3057\u305f\u30bf\u30fc\u30f3\u3067\u3082\u767a\u52d5\u3067\u304d\u308b\u3002\u2460\uff1a\u81ea\u5206\u306e\u30d5\u30a3\u30fc\u30eb\u30c9\u304b\u5893\u5730\u306b\u30ec\u30d9\u30eb\uff17\u4ee5\u4e0a\u3067\u5b88\u5099\u529b\uff12\uff15\uff10\uff10\u306e\u95c7\u5c5e\u6027\u30e2\u30f3\u30b9\u30bf\u30fc\u304c\u5b58\u5728\u3057\u3001\u76f8\u624b\u304c\u9b54\u6cd5\u30fb\u7f60\u30ab\u30fc\u30c9\u3092\u767a\u52d5\u3057\u305f\u6642\u306b\u767a\u52d5\u3067\u304d\u308b\u3002\u305d\u306e\u767a\u52d5\u3092\u7121\u52b9\u306b\u3057\u7834\u58ca\u3059\u308b\u3002\u3053\u306e\u30ab\u30fc\u30c9\u3092\u81ea\u5206\u30bf\u30fc\u30f3\u306b\u767a\u52d5\u3057\u305f\u5834\u5408\u3001\u3055\u3089\u306b\u4ee5\u4e0b\u306e\u52b9\u679c\u3092\u9069\u7528\u3067\u304d\u308b\u3002\u25cf\u3053\u306e\u30bf\u30fc\u30f3\u3001\u304a\u4e92\u3044\u306f\u9b54\u6cd5\u30fb\u7f60\u30ab\u30fc\u30c9\u3092\u767a\u52d5\u3067\u304d\u306a\u3044\u3002"
+    }
+  },
+  "cardType": "trap",
+  "subcategory": "counter",
+  "passwords": [
+    "70012519"
+  ],
+  "images": [
+    {
+      "id": "dddb8404-372f-4f90-b4d0-bd01dcbc3556",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/100465003.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/100465003.jpg"
+    },
+    {
+      "id": "9671a9d2-5e0c-4992-9003-6fd447413324",
+      "password": "70012519",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/70012519.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/70012519.jpg"
+    }
+  ],
+  "sets": [
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f",
+    "17801e23-fa40-479b-9a50-153ae60e6c0f"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Domain of the Dark Ruler",
+        "id": 1242301
+      }
+    ],
+    "dbID": 6562,
+    "ygoprodeck": {
+      "id": 70012519,
+      "name": "domain-of-the-dark-ruler-16102"
+    }
+  },
+  "series": [
+    "a13d1a2b-c1e5-4a9e-bf0b-c6504c76e031"
+  ]
+}

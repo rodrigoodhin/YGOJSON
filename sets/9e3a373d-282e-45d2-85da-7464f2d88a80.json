@@ -1,0 +1,144 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "9e3a373d-282e-45d2-85da-7464f2d88a80",
+  "date": "2026-08-05",
+  "name": {
+    "en": "Masked Hero (set)"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "cards": [
+        {
+          "id": "02c52422-7539-40e3-bc46-a087d4250cc4",
+          "card": "b2318697-c3e8-40a3-9c89-24f628eb7a10"
+        },
+        {
+          "id": "ebc1d879-c0d6-47bf-a210-ac69b26cdd44",
+          "card": "634a3fe0-15da-4417-b0af-a31271a660db"
+        },
+        {
+          "id": "0f953588-d330-46d3-b73f-fae67124b1dd",
+          "card": "7e4b22f5-a412-4a16-83f7-78e61487c304"
+        },
+        {
+          "id": "d774621a-907d-4fcc-b7d7-2acc1338a76f",
+          "card": "50912f18-131d-4416-b368-7125f84527d7"
+        },
+        {
+          "id": "6e041061-67ea-41e8-a42d-0af38fa0fa3c",
+          "card": "cf16847d-ba46-42f6-b1f1-b19d5af77123"
+        },
+        {
+          "id": "5ce547dd-b8ac-4577-91d0-b033f4c3884c",
+          "card": "a2300fa2-4769-4c8e-a457-e22599744dc5"
+        },
+        {
+          "id": "ab96dd01-d05a-448a-a9a1-24fc11a03f0c",
+          "card": "4357468a-d055-47a6-bed2-ed0d0b02c702"
+        },
+        {
+          "id": "16d49e33-0fb0-488c-b97e-ea40949f48ca",
+          "card": "8cfb97bf-4c73-4900-aa6c-4b38d2b6106d"
+        },
+        {
+          "id": "a31cce5c-b0fb-4bf9-95fc-69afd10cb4f2",
+          "card": "73fa5526-7a3a-4cf4-88ee-d847609e68b3"
+        },
+        {
+          "id": "d7433e54-f312-4903-8bf4-bb9cd861ca44",
+          "card": "63a95974-bb72-4af9-b9f1-d36b424bbff5"
+        },
+        {
+          "id": "193414e5-3f18-45e4-942c-9759e389f8de",
+          "card": "d33ab374-7b4c-4e1a-bbfe-24e37c722506"
+        },
+        {
+          "id": "aa3aee2e-6d15-45e2-9497-51b268220ee7",
+          "card": "1fa11db7-f905-4d50-8087-691376e326a1"
+        },
+        {
+          "id": "0385f22a-745b-432a-8c9a-871da7342315",
+          "card": "c4c69670-8f2e-4675-894d-2351b0082bd3"
+        },
+        {
+          "id": "e093c84e-bf1d-4cdf-968d-1fa93083291a",
+          "card": "1220f161-b576-4f8c-9eaf-1a2ebf2b0d0f"
+        },
+        {
+          "id": "d605f505-9da5-4d20-b8f9-18b1f2d0168d",
+          "card": "f67f5693-7ae2-4e4e-aef3-785392234847"
+        },
+        {
+          "id": "c2ef8246-5469-44c8-8b08-ff752a2ca891",
+          "card": "fbd644e4-6db3-4aeb-8f4f-1e078feacf9b"
+        },
+        {
+          "id": "b4671f75-b605-44a3-bc48-b392da3ef780",
+          "card": "c42b063f-df0d-4c8d-a997-58475115a3b5"
+        },
+        {
+          "id": "1a9ff249-f556-434b-bbd9-dca12d551c10",
+          "card": "72355e15-cccd-48b3-8631-b62eaac76ee9"
+        },
+        {
+          "id": "d520955b-1c19-4618-9712-9d732f232cfd",
+          "card": "ff2090e1-e6c6-4048-8b36-c8746b226a53"
+        },
+        {
+          "id": "9f2d609f-f923-40f4-915c-1e5bac07c962",
+          "card": "4bf5753e-1f29-4091-8c80-6e5628d6214d"
+        },
+        {
+          "id": "b2ef8f78-4ec9-423c-b6d3-78c3e5b170ab",
+          "card": "a46c4e79-946c-4db0-9434-ab7ac3d5f51a"
+        },
+        {
+          "id": "48a971e1-5ba5-473c-9d71-53238a2d68dd",
+          "card": "79d03d76-e0c3-4c26-8baf-86454462c202"
+        },
+        {
+          "id": "78d17545-60e4-426d-95c6-53afa14dbac3",
+          "card": "dd69a14d-0841-4beb-b648-a06d217320e6"
+        },
+        {
+          "id": "e193d3eb-41a4-4d4e-93b6-d446b56ef2e1",
+          "card": "9a7c05be-354c-41fe-9a5f-dbef9e1ec278"
+        },
+        {
+          "id": "4119bd84-e368-4210-aca6-b8cb2865e740",
+          "card": "c2d123fe-2df4-447c-820d-b0f8a1b67450"
+        },
+        {
+          "id": "cf3dc4b3-8322-44dc-b4e9-71dcf85b1acf",
+          "card": "fa93e5c0-86ba-4592-85bf-833b6ea83495"
+        },
+        {
+          "id": "d79afea5-efc0-4dc2-9e0f-5835b9907a45",
+          "card": "d4e02b3d-2c9f-4d36-8307-d11b938f07ce"
+        },
+        {
+          "id": "0f2ab668-48e7-46e0-900b-64b64cfe42db",
+          "card": "6e2e39c1-e5b2-4070-aff4-ee935a14a83e"
+        },
+        {
+          "id": "57f91cfe-158f-4d8a-a387-97331d426ce6",
+          "card": "da42c95c-1bbe-45be-a55f-e3459b8bf292"
+        },
+        {
+          "id": "7d075d4a-a580-4829-8fc7-b737a40f276b",
+          "card": "19bd8162-13c9-423f-91ca-a804875016ff"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Masked Hero (set)",
+      "id": 1209663
+    }
+  }
+}

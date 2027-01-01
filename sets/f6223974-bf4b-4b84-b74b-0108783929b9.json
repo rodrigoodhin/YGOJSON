@@ -1,0 +1,78 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "f6223974-bf4b-4b84-b74b-0108783929b9",
+  "name": {
+    "en": "Yu-Gi-Oh! Summer Challenge 2009 promotional cards",
+    "ja": "\u904a\u622f\u738b\u30c1\u30e3\u30ec\u30f3\u30b82009\u590f"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "YSD3-JP",
+      "date": "2009-08-05",
+      "image": "https://img.yugipedia.com/9/96/YSD4-PromoJP.jpg",
+      "cardImages": {
+        "unlimited": {
+          "b4b758fc-de6b-4ab0-aea2-6ed7d2c20122": "https://img.yugipedia.com/d/d5/SonicChick-YSD3-JP-NPR.png",
+          "6c970467-02e4-4dfa-90d2-ddcb16951071": "https://img.yugipedia.com/5/54/GaiaKnighttheForceofEarth-YSD4-JP-NPR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "6c970467-02e4-4dfa-90d2-ddcb16951071": {
+            "image": "https://img.yugipedia.com/5/54/GaiaKnighttheForceofEarth-YSD4-JP-NPR.png"
+          },
+          "b4b758fc-de6b-4ab0-aea2-6ed7d2c20122": {
+            "image": "https://img.yugipedia.com/d/d5/SonicChick-YSD3-JP-NPR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          141408006
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/9/96/YSD4-PromoJP.jpg",
+      "cards": [
+        {
+          "id": "b4b758fc-de6b-4ab0-aea2-6ed7d2c20122",
+          "card": "d238eb12-d6da-445e-99fa-0ea0f174c215",
+          "suffix": "010",
+          "rarity": "commonparallel"
+        },
+        {
+          "id": "6c970467-02e4-4dfa-90d2-ddcb16951071",
+          "card": "f43aa51c-99db-48c4-8571-13ab71f50bad",
+          "suffix": "01",
+          "rarity": "commonparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! Summer Challenge 2009 promotional cards",
+      "id": 169016
+    }
+  }
+}

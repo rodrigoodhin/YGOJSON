@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "05c1b3c8-a477-46fa-8964-85ae7575c44c",
+  "date": "2026-08-05",
+  "name": {
+    "en": "Fallen Dragon's Starmancery"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/a/a8/Fallen_Dragon%27s_Starmancery-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "6849b705-9f41-4b1a-b316-e557d09ac086",
+          "card": "0b36df67-c270-4fc2-a42e-a52e619f754b"
+        },
+        {
+          "id": "5c23fb08-c7f8-4fe5-a5ee-c9d1a45b9a3a",
+          "card": "96525a21-8fa4-412b-83f9-b44aef5d539e"
+        },
+        {
+          "id": "56d3b5ee-ae6c-4883-b65b-b68cd507b83a",
+          "card": "54d2829f-9b94-4cf0-86dd-7f1eb858def6"
+        },
+        {
+          "id": "9a66cff8-1603-426c-8281-462e39d5ad35",
+          "card": "d9f796c5-c24e-4909-9fcb-7e8afc50004a"
+        },
+        {
+          "id": "d1a0e5bb-10af-4a8f-9fc6-42b4f9281951",
+          "card": "bd5263bd-d850-447f-b9f5-a12604e34359"
+        },
+        {
+          "id": "4fe7b9a6-f947-4441-ac0c-46b713796873",
+          "card": "c0b749db-9f3a-45a2-a505-068ea4a43094"
+        },
+        {
+          "id": "c6d7cb84-1898-42e8-9e1b-b255866c5a08",
+          "card": "f10b6986-56b7-4a10-8de1-433b48eb9572"
+        },
+        {
+          "id": "eb22c155-dc64-494b-a6cc-593d6aeecfff",
+          "card": "f48492b0-e7ad-46d9-88bd-4d820910d343"
+        },
+        {
+          "id": "fa7268c3-95df-4da0-a1cd-f9aa596d0758",
+          "card": "cdf8e959-6805-4ec9-b5fc-654eaf84ee04"
+        },
+        {
+          "id": "f80d8f8f-5425-4f28-af5a-e203815484a2",
+          "card": "9f0578f2-3568-4017-a3f4-253312a51918"
+        },
+        {
+          "id": "9bb33aae-393c-4b9b-95ee-60571f828347",
+          "card": "d9058431-f1dc-4621-b93b-2b7f72ddc875"
+        },
+        {
+          "id": "7c08ffe1-1302-443a-bf98-27ffbbd3d6c1",
+          "card": "cce64f30-5e04-4aff-9f58-a0f2d6df9591"
+        },
+        {
+          "id": "00dbf68d-31ec-4b37-bc8d-54e0bea5363f",
+          "card": "d7ba98dd-ce9b-48e0-a6e1-087d8ca68862"
+        },
+        {
+          "id": "4febfcc1-e5e7-4243-af27-9b56c55fbe1c",
+          "card": "f2119314-9bc9-4a94-8d39-6f11d61bf2d8"
+        },
+        {
+          "id": "9e05396b-f7c1-4d9b-9914-c014dfe9b510",
+          "card": "74d70150-e60a-4536-862e-c054ce94db71"
+        },
+        {
+          "id": "973c9eda-ca99-4159-a5fc-6c90b2239475",
+          "card": "ee294350-23e4-44a7-8113-da31d246dd34"
+        },
+        {
+          "id": "ec0fc458-5f98-4575-896f-4ecd47c09bc9",
+          "card": "f81acaf2-7099-4beb-8620-38a2bf969394"
+        },
+        {
+          "id": "6e251b3d-6fdd-43bc-8435-c3a65c5b2a2f",
+          "card": "a167d8c9-32bc-41ca-a793-3617e623ad39"
+        },
+        {
+          "id": "fdf99be2-14fe-4155-b5f8-75a8a703c3bd",
+          "card": "1fa9cf6b-8202-41b3-8ce0-5a0ef5455846"
+        },
+        {
+          "id": "57b1022a-b0b3-47e7-a93b-10c8f9629d0c",
+          "card": "cdaeb3e1-050e-4a60-8f0e-9c7fe8f43d68"
+        },
+        {
+          "id": "c4bcabe1-4219-4207-b749-2eb112de6936",
+          "card": "c8c21599-bca3-41e6-a949-d5f46eb05520"
+        },
+        {
+          "id": "94dad6c0-a5ca-4e50-a27c-a5d1fe2cead4",
+          "card": "108bbd7b-5753-4391-a092-fc1f4dc43394"
+        },
+        {
+          "id": "3bdf46b4-ff8b-4da7-8d95-3fa3905b7fb9",
+          "card": "da9049f7-2d4d-4837-be87-5be1151e63b6"
+        },
+        {
+          "id": "c91f77e5-2c6f-4c3e-836c-215f7a356f2e",
+          "card": "40517b1a-8f3f-42ed-9314-cec3c8b2c04d"
+        },
+        {
+          "id": "5034231a-0c5f-442c-9543-d4e4aa776d86",
+          "card": "2f09cac0-aaac-4651-842f-b0092474eb7c"
+        },
+        {
+          "id": "839ae27a-7c1d-46be-ba51-821d4d18272a",
+          "card": "5a7a6516-62f4-4fd7-9945-95afd1fb098b"
+        },
+        {
+          "id": "74e59822-d5a9-404b-af90-5280feb3ed47",
+          "card": "aaff0f7d-b7c8-43ad-b739-6727b5a7cc00"
+        },
+        {
+          "id": "adf81ffd-013f-4b59-883d-ffe9b8ff6315",
+          "card": "de403ec8-a9a3-40fa-8f58-a5bd1096055c"
+        },
+        {
+          "id": "ef11d46d-490d-4a8f-905b-e9897018f795",
+          "card": "bbe613ba-0415-4248-930c-7d91941cf501"
+        },
+        {
+          "id": "66b53335-abe4-4308-8d84-ba1aa53f7c06",
+          "card": "be88152b-1f56-47e9-8d8b-2ce832174903"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Fallen Dragon's Starmancery",
+      "id": 1209655
+    }
+  }
+}

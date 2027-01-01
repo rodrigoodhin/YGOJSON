@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "2b0b1187-af64-4303-a4ed-479cab1aa4a9",
+  "date": "2026-10-26",
+  "name": {
+    "en": "Supernaturally Skilled Secret Squad"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/6/6e/Supernaturally_Skilled_Secret_Squad-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "f4483b99-1730-4985-8849-02d40b87c4d8",
+          "card": "bacb727c-f82f-4c9e-8f33-6b283750c799"
+        },
+        {
+          "id": "f3e40f0e-d302-422c-948d-350143b37be5",
+          "card": "5f2ca821-6bbe-496f-962c-c7853d162c74"
+        },
+        {
+          "id": "7c8da3ee-42d4-46bc-bb64-21c30d939e5f",
+          "card": "acaeb45a-73af-47be-900b-1f6cf83e886a"
+        },
+        {
+          "id": "af4737ed-319f-4241-a094-5adacd76d7a0",
+          "card": "712384f2-3845-49bc-8ba5-1430c7b337f2"
+        },
+        {
+          "id": "720d4ef1-505f-4524-872a-0acb1274d21b",
+          "card": "76474e76-3061-4d5e-b89f-38011cd86321"
+        },
+        {
+          "id": "c5ec20b5-98d4-4b22-bde2-14a60f89d4cf",
+          "card": "d916f281-175e-4190-9d32-e5a2402d86b1"
+        },
+        {
+          "id": "e1ea0cac-3c3f-45ec-b822-13e373ee69bd",
+          "card": "51553885-29f0-4911-935e-39900b337c4e"
+        },
+        {
+          "id": "d2dc2226-eb47-4e51-be48-b907eaec1824",
+          "card": "da14b425-faa4-479f-af17-cd7cb85b006e"
+        },
+        {
+          "id": "fedf5015-e2c5-48a1-a5be-1a547984ac0f",
+          "card": "3963fd08-ae30-4bf0-8b0d-fe1551433cfe"
+        },
+        {
+          "id": "09853bd5-9b66-43ea-926f-2476a3861897",
+          "card": "9d45385d-c5f3-46de-9572-e67d758ccf80"
+        },
+        {
+          "id": "4595c9fa-46a0-4a20-9eeb-5d4083978c74",
+          "card": "aae8c06b-b899-4e80-a298-56c939bbdfdf"
+        },
+        {
+          "id": "8a0f3b78-f8f3-4e65-8a5b-1005dc6094c1",
+          "card": "3075697b-5231-4c5c-bf8c-085857acdfc8"
+        },
+        {
+          "id": "c34f6bb2-ae6c-46ac-852b-a36c419147ee",
+          "card": "34a9604f-da04-469c-96f6-4fe2e8933cc8"
+        },
+        {
+          "id": "a8d15001-4fbd-4e50-958b-92f107faa541",
+          "card": "98a5fb8e-44f7-4601-9414-4ae9fc1cbbc0"
+        },
+        {
+          "id": "6508df4f-46c0-46c5-9446-c8bbfa1f3421",
+          "card": "f2457020-47f5-4444-8cc0-9385cbd0bc9b"
+        },
+        {
+          "id": "aa8f5ec0-56ca-4e21-a215-7028d41ee201",
+          "card": "84c65123-bf12-49b9-9dc6-57145d159d53"
+        },
+        {
+          "id": "b65e44c5-5ace-4d28-b358-2c088c7bd2d3",
+          "card": "a5d32b07-03ca-4d9f-869f-587f29d31fe5"
+        },
+        {
+          "id": "42a1aa7b-2c59-44ac-90f3-7a93076e102b",
+          "card": "58f63996-223d-469e-95e1-6177e110062d"
+        },
+        {
+          "id": "52a871ee-e3b0-4683-b474-5d4d1a53dad1",
+          "card": "29057017-bfcf-4f51-8407-81505a1baddd"
+        },
+        {
+          "id": "2dd8a8fe-450d-425e-b10d-78ace9589884",
+          "card": "d7f35d26-f997-4ab0-bbc2-b50bd638929e"
+        },
+        {
+          "id": "46518695-f272-41bf-b0df-749ae8e64884",
+          "card": "5e88dc44-41d7-4584-853f-28cfea372a46"
+        },
+        {
+          "id": "66b39a78-a5ac-4127-a3a3-5804779f0f93",
+          "card": "4eb39777-1102-4e38-bba8-3fa407d48d8b"
+        },
+        {
+          "id": "06dc4265-6361-4cb1-9ac7-b4c4201973bb",
+          "card": "1c150d1d-44de-4ca2-878a-8df717764ee3"
+        },
+        {
+          "id": "1ae4daa0-b134-44d5-a29a-96b348b2e7bf",
+          "card": "0050d63f-12f8-4ed6-bca3-966416e75493"
+        },
+        {
+          "id": "082af271-437e-4c57-8402-bd6c5ccb6cc9",
+          "card": "40632b41-b964-4d66-9640-60ef3c373f37"
+        },
+        {
+          "id": "2d7ae531-efdc-4b46-924c-29b496dc65aa",
+          "card": "1ce4fc36-f6e3-446a-a86a-175a5b23e86d"
+        },
+        {
+          "id": "a6032deb-0132-4239-b448-dd0ed1b72eb9",
+          "card": "9ddc8ecc-67fd-491c-a05d-e19e65e130d0"
+        },
+        {
+          "id": "d11b7e1b-c321-4744-9b5e-e9d44e149cfd",
+          "card": "5c20aad4-162a-459b-8549-ccc07410f5f9"
+        },
+        {
+          "id": "74bd286d-9e0f-4298-ace7-c0e477f0a89b",
+          "card": "7b37168a-d578-4df4-bd78-e40e89ccd7e7"
+        },
+        {
+          "id": "11f3ff91-8f36-4818-beee-c670ac28d89c",
+          "card": "ea961125-4fe4-4ee6-ab5f-d73cec8c0979"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Supernaturally Skilled Secret Squad",
+      "id": 1236955
+    }
+  }
+}

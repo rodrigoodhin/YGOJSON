@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "6ccf6bd9-5c10-4883-b468-a31c575633eb",
+  "name": {
+    "en": "Yu-Gi-Oh! OCG Structures Volume 13",
+    "ja": "\u904a\u2606\u622f\u2606\u738b \uff2f\uff23\uff27\u30b9\u30c8\u30e9\u30af\u30c1\u30e3\u30fc\u30ba \u7b2c\uff11\uff13\u5dfb\u4ed8\u9332\u30ab\u30fc\u30c9"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "YO13-JP",
+      "date": "2027-02-04",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "80f9e976-cff3-4183-bcca-04b048178a78",
+          "card": "8b783852-4940-450c-ad30-f138753a708b",
+          "suffix": "001",
+          "rarity": "ultra"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Yu-Gi-Oh! OCG Structures Volume 13 promotional card",
+      "id": 1240356
+    }
+  }
+}

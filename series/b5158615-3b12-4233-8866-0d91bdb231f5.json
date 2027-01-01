@@ -1,0 +1,20 @@
+{
+  "id": "b5158615-3b12-4233-8866-0d91bdb231f5",
+  "name": {
+    "en": "Sheep",
+    "ja": "\u7f8a"
+  },
+  "archetype": false,
+  "members": [
+    "057e838c-0a4b-4758-bc93-e4198e5a037a",
+    "2936d7e9-7c26-4dd4-a2e1-03f2746d6439",
+    "723708a3-e0ba-44f6-a04d-ac1a574a6d06",
+    "c2b065a4-c34f-48cd-866f-ac491efd86ce"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Sheep (series)",
+      "id": 1252715
+    }
+  }
+}

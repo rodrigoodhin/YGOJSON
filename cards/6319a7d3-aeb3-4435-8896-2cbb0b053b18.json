@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "6319a7d3-aeb3-4435-8896-2cbb0b053b18",
+  "text": {
+    "en": {
+      "name": "Infernity Archfiend ZERO",
+      "effect": "(This card is always treated as a \"Satisfaction\" card.)\nIf you control a DARK monster with 0 ATK/DEF: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can Set 1 \"Satisfaction\" Spell/Trap from your Deck, then if you have no cards in your hand, you can add 1 \"Satisfaction\" card from your Deck to your hand. You can only use each effect of \"Infernity Archfiend ZERO\" once per turn.",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30a4\u30f3\u30d5\u30a7\u30eb\u30cb\u30c6\u30a3\u30fb\u30c7\u30fc\u30e2\u30f3\u30fb\uff3a\uff25\uff32\uff2f"
+    },
+    "zh-CN": {
+      "name": "\u65e0\u9650\u72f1\u6076\u9b54\u30fb\u96f6",
+      "effect": "\u6b64\u5361\u540d\u5728\u89c4\u5219\u4e0a\u4e5f\u89c6\u4e3a\u201c\u6ee1\u8db3\u201d\u5361\u3002\u6b64\u5361\u540d\u7684\u2460\u2461\u6548\u679c1\u56de\u5408\u4ec5\u53ef\u5404\u4f7f\u75281\u6b21\u3002\u2460\uff1a\u81ea\u5df1\u573a\u4e0a\u5b58\u5728\u653b\u51fb\u529b\u548c\u5b88\u5907\u529b\u4e3a0\u7684\u6697\u5c5e\u6027\u602a\u517d\u7684\u60c5\u51b5\u4e0b\u53ef\u4ee5\u53d1\u52a8\u3002\u4ece\u624b\u724c\u5c06\u6b64\u5361\u7279\u6b8a\u53ec\u5524\u3002\u2461\uff1a\u6b64\u5361\u53ec\u5524\u30fb\u7279\u6b8a\u53ec\u5524\u7684\u60c5\u51b5\u4e0b\u53ef\u4ee5\u53d1\u52a8\u3002\u4ece\u724c\u7ec4\u5c061\u5f20\u201c\u6ee1\u8db3\u201d\u9b54\u6cd5\u30fb\u9677\u9631\u5361\u653e\u7f6e\u5728\u81ea\u5df1\u573a\u4e0a\u3002\u81ea\u5df1\u7684\u624b\u724c\u4e3a0\u5f20\u7684\u60c5\u51b5\u4e0b\uff0c\u8fdb\u800c\u53ef\u4ece\u724c\u7ec4\u5c061\u5f20\u201c\u6ee1\u8db3\u201d\u5361\u52a0\u5165\u624b\u724c\u3002"
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "fiend",
+  "classifications": [
+    "effect"
+  ],
+  "level": 4,
+  "atk": 0,
+  "def": 0,
+  "passwords": [],
+  "images": [
+    {
+      "id": "096f31f2-757d-4996-bde2-c2209b85477b"
+    },
+    {
+      "id": "80ccda45-bf8d-4221-b414-97e27d1146df",
+      "art": "https://images.ygoprodeck.com/images/cards_cropped/101404012.jpg",
+      "card": "https://images.ygoprodeck.com/images/cards/101404012.jpg"
+    }
+  ],
+  "sets": [
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470",
+    "160de70f-86c5-4bb9-9e7c-0a79311d0470"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Infernity Archfiend ZERO",
+        "id": 1247991
+      }
+    ],
+    "ygoprodeck": {
+      "id": 101404012,
+      "name": "infernity-archfiend-zero-16123"
+    }
+  },
+  "series": [
+    "6d111c6f-022f-42b9-85dd-9c996a4843d3",
+    "9373519b-c739-4d29-9c4a-8a205c4b3613"
+  ]
+}

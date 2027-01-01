@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "1db77f8f-5698-4909-a947-e7e4ca053713",
+  "text": {
+    "en": {
+      "name": "Silver Belfry Battery Bastion",
+      "effect": "Cannot be Special Summoned. Requires 3 Machine Tributes to Normal Summon (cannot be Normal Set). If this card attacks your opponent directly and reduces their LP to 0, you win the Match."
+    }
+  },
+  "cardType": "monster",
+  "attribute": "dark",
+  "type": "machine",
+  "classifications": [
+    "effect"
+  ],
+  "level": 7,
+  "atk": 2500,
+  "def": 2000,
+  "passwords": [],
+  "images": [
+    {
+      "id": "d9bfca71-f0e4-4c06-8d64-b9b01d5ed492",
+      "card": "https://img.yugipedia.com/3/35/SilverBelfryBatteryBastion-2026-EN-EScR-UE.png"
+    }
+  ],
+  "sets": [
+    "84912c5b-c1ff-4618-803e-856be406fb99"
+  ],
+  "illegal": true,
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Silver Belfry Battery Bastion",
+        "id": 1215390
+      }
+    ],
+    "dbID": 23415
+  },
+  "series": [
+    "2572d2bf-aa08-42a8-81df-a074cca75fd6"
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "dfb420e1-d396-47e2-8132-2ad87c2d3805",
+  "name": {
+    "en": "Teaching Deck Dragon x Fusion Summon",
+    "zh-CN": "\u6559\u5b66\u724c\u7ec4 \u9f99\u65cf\u00d7\u878d\u5408\u53ec\u5524"
+  },
+  "locales": {
+    "sc": {
+      "language": "zh-CN",
+      "prefix": "TH01-SC",
+      "date": "2026-11-28",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          3000001747000
+        ]
+      }
+    },
+    "ae": {
+      "language": "ae",
+      "prefix": "TH01-AE",
+      "date": "2026-11-28",
+      "image": "https://img.yugipedia.com/6/61/TH01-DeckAE.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          5000001743000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "sc"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "cards": [
+        {
+          "id": "da98ee92-4afe-482e-9464-d348dcd427c6",
+          "card": "5b0c0c35-2b41-4762-a1ba-f845d116a4a2",
+          "suffix": "001",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "6d5face4-721a-4d79-8fd7-8487a43d9826",
+          "card": "e6d90448-64ef-484a-8be5-cb479caaa4e7",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "ebdf51b7-c5a8-47a5-9f73-3c4542b80519",
+          "card": "d19c3c19-085a-4c13-bec1-8fbd16e424e2",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "f0aa90df-a23e-4915-b76b-7594b7c1a450",
+          "card": "77a19713-f88d-4abd-b395-de060c386ac1",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "e008d93a-ad79-4eb9-af0b-9414b226dcfb",
+          "card": "80007ee2-b63d-4791-a869-fc5c17aa0303",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "da35adfc-8211-4761-9c18-ebbd7ad521a9",
+          "card": "c46898c0-1ddf-404a-bcfc-47c81b693958",
+          "suffix": "006",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "90355186-9139-43da-886e-22a1ed915506",
+          "card": "3f09c8f6-8a50-4291-aed6-d2c009e08726",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "008a36c5-734a-4b30-9b40-184636526026",
+          "card": "ca078277-f752-4e4b-8e04-d89dabe78f7b",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "c14e9962-d88c-4086-ab96-a03edb9f0305",
+          "card": "f6c3f101-d862-4f12-add1-a3e3cf9ff1e6",
+          "suffix": "009",
+          "rarity": "common"
+        },
+        {
+          "id": "4b0aebb5-56a6-4656-995d-0a6ed13cc38d",
+          "card": "6e2e39c1-e5b2-4070-aff4-ee935a14a83e",
+          "suffix": "010",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "9d6711d8-d416-4869-964a-0c6134418300",
+          "card": "67677888-7b99-4c00-b365-5b46b5d2437e",
+          "suffix": "011",
+          "rarity": "common"
+        },
+        {
+          "id": "1c77b25b-0a6a-4d58-835d-f92cb3d00aeb",
+          "card": "7e415bd1-0395-400d-9d27-e974d582cf05",
+          "suffix": "012",
+          "rarity": "common"
+        },
+        {
+          "id": "af3251f5-958b-41af-9369-b9e7da941026",
+          "card": "ecca5f5a-d6a2-4e77-9b50-477b9076c9a3",
+          "suffix": "013",
+          "rarity": "common"
+        },
+        {
+          "id": "9e32b75d-ca86-402f-a424-2c42d9449f94",
+          "card": "4c793ed1-cc41-4851-ac05-0891706293b7",
+          "suffix": "014",
+          "rarity": "common"
+        },
+        {
+          "id": "501f489d-8eeb-4f31-81e2-1237b4533312",
+          "card": "a24c6422-09bb-4aac-9aa2-ba56baa5fa77",
+          "suffix": "015",
+          "rarity": "common"
+        },
+        {
+          "id": "219b60cc-a40a-4ea7-b3af-acac303cd097",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "016",
+          "rarity": "common"
+        },
+        {
+          "id": "9baee1cf-19f1-4f59-bf3f-b0cd8f45cf74",
+          "card": "e6100e20-d56e-488a-96ad-1fed7d700f4a",
+          "suffix": "017",
+          "rarity": "common"
+        },
+        {
+          "id": "c0c3cb85-693b-4498-bd5b-367dc725f990",
+          "card": "ffb945a9-966c-420c-a6ba-10c133203c91",
+          "suffix": "018",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    },
+    {
+      "locales": [
+        "ae"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/6/61/TH01-DeckAE.png",
+      "cards": [
+        {
+          "id": "da98ee92-4afe-482e-9464-d348dcd427c6",
+          "card": "5b0c0c35-2b41-4762-a1ba-f845d116a4a2",
+          "suffix": "001",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "6d5face4-721a-4d79-8fd7-8487a43d9826",
+          "card": "e6d90448-64ef-484a-8be5-cb479caaa4e7",
+          "suffix": "002",
+          "rarity": "common"
+        },
+        {
+          "id": "ebdf51b7-c5a8-47a5-9f73-3c4542b80519",
+          "card": "d19c3c19-085a-4c13-bec1-8fbd16e424e2",
+          "suffix": "003",
+          "rarity": "common"
+        },
+        {
+          "id": "f0aa90df-a23e-4915-b76b-7594b7c1a450",
+          "card": "77a19713-f88d-4abd-b395-de060c386ac1",
+          "suffix": "004",
+          "rarity": "common"
+        },
+        {
+          "id": "e008d93a-ad79-4eb9-af0b-9414b226dcfb",
+          "card": "80007ee2-b63d-4791-a869-fc5c17aa0303",
+          "suffix": "005",
+          "rarity": "common"
+        },
+        {
+          "id": "da35adfc-8211-4761-9c18-ebbd7ad521a9",
+          "card": "c46898c0-1ddf-404a-bcfc-47c81b693958",
+          "suffix": "006",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "90355186-9139-43da-886e-22a1ed915506",
+          "card": "3f09c8f6-8a50-4291-aed6-d2c009e08726",
+          "suffix": "007",
+          "rarity": "common"
+        },
+        {
+          "id": "008a36c5-734a-4b30-9b40-184636526026",
+          "card": "ca078277-f752-4e4b-8e04-d89dabe78f7b",
+          "suffix": "008",
+          "rarity": "common"
+        },
+        {
+          "id": "c14e9962-d88c-4086-ab96-a03edb9f0305",
+          "card": "f6c3f101-d862-4f12-add1-a3e3cf9ff1e6",
+          "suffix": "009",
+          "rarity": "common"
+        },
+        {
+          "id": "4b0aebb5-56a6-4656-995d-0a6ed13cc38d",
+          "card": "6e2e39c1-e5b2-4070-aff4-ee935a14a83e",
+          "suffix": "010",
+          "rarity": "common",
+          "qty": 2
+        },
+        {
+          "id": "9d6711d8-d416-4869-964a-0c6134418300",
+          "card": "67677888-7b99-4c00-b365-5b46b5d2437e",
+          "suffix": "011",
+          "rarity": "common"
+        },
+        {
+          "id": "1c77b25b-0a6a-4d58-835d-f92cb3d00aeb",
+          "card": "7e415bd1-0395-400d-9d27-e974d582cf05",
+          "suffix": "012",
+          "rarity": "common"
+        },
+        {
+          "id": "af3251f5-958b-41af-9369-b9e7da941026",
+          "card": "ecca5f5a-d6a2-4e77-9b50-477b9076c9a3",
+          "suffix": "013",
+          "rarity": "common"
+        },
+        {
+          "id": "9e32b75d-ca86-402f-a424-2c42d9449f94",
+          "card": "4c793ed1-cc41-4851-ac05-0891706293b7",
+          "suffix": "014",
+          "rarity": "common"
+        },
+        {
+          "id": "501f489d-8eeb-4f31-81e2-1237b4533312",
+          "card": "a24c6422-09bb-4aac-9aa2-ba56baa5fa77",
+          "suffix": "015",
+          "rarity": "common"
+        },
+        {
+          "id": "219b60cc-a40a-4ea7-b3af-acac303cd097",
+          "card": "07240dec-046f-4b64-a5ab-9fe3508dda64",
+          "suffix": "016",
+          "rarity": "common"
+        },
+        {
+          "id": "9baee1cf-19f1-4f59-bf3f-b0cd8f45cf74",
+          "card": "e6100e20-d56e-488a-96ad-1fed7d700f4a",
+          "suffix": "017",
+          "rarity": "common"
+        },
+        {
+          "id": "c0c3cb85-693b-4498-bd5b-367dc725f990",
+          "card": "ffb945a9-966c-420c-a6ba-10c133203c91",
+          "suffix": "018",
+          "rarity": "common"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Teaching Deck Dragon x Fusion Summon",
+      "id": 1246102
+    }
+  }
+}

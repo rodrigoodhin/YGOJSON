@@ -1,0 +1,23 @@
+{
+  "id": "42d4cd5b-31cc-4218-847d-1b7d31fcc0a5",
+  "name": {
+    "en": "Pinya",
+    "ja": "\u30d4\u30a3\u30cb\u30e3",
+    "zh-CN": "\u76ae\u5450"
+  },
+  "archetype": true,
+  "members": [
+    "112262cc-5f3b-47e9-9a43-c199f5c1550a",
+    "2e2b1696-396f-4f7b-9f05-8d5761a4fe94",
+    "697d45e1-f3ed-4661-bc9c-6bcb42cfb855",
+    "71b8eb85-8c56-40ad-b9bb-3e13f64df5ad",
+    "88929c6e-9dcc-4d68-a43c-592deacf5125",
+    "e6e36d08-c271-460b-a99e-c82cfce22f17"
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Pinya",
+      "id": 1248782
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "e58c4a84-a758-402a-9117-b6a78718b322",
+  "date": "2026-09-30",
+  "name": {
+    "en": "Structure Deck EX: Dark Magician the Magician of Black Magic"
+  },
+  "contents": [
+    {
+      "formats": [
+        "duellinks"
+      ],
+      "image": "https://img.yugipedia.com/a/a1/DarkMagiciantheMagicianofBlackMagic.png",
+      "cards": [
+        {
+          "id": "6a5f011c-5d0c-4afb-9b9a-3050382a8ad4",
+          "card": "fd1d2afe-c237-4f91-a238-618aa3f6e5b4"
+        },
+        {
+          "id": "c3800aab-f853-4f58-bfd8-8ad9b248a529",
+          "card": "f7b345d7-a4e3-4ec0-9923-963cbecddd81"
+        },
+        {
+          "id": "3e060290-254a-4f59-803f-84ff50954cd1",
+          "card": "7b7fb36a-5a4b-4234-95ba-9c885abc80f9"
+        },
+        {
+          "id": "59b36fef-4c11-4811-beda-80b5311a3186",
+          "card": "14a5d8ad-7430-450c-b6cd-5d4a6c982087"
+        },
+        {
+          "id": "17e92f34-74de-4311-827a-5c9e767ac858",
+          "card": "fee21224-4088-486b-88ea-9494129ef629"
+        },
+        {
+          "id": "4242cc73-1d18-452a-b470-d8a076b016dd",
+          "card": "c3bad482-531a-4a41-aa9c-106fbb54dec8"
+        },
+        {
+          "id": "9f1df211-0c3c-4ce4-aa5e-d805ecdafc1b",
+          "card": "a3405c79-f9f7-49f5-b8ef-46171ea8ac98"
+        },
+        {
+          "id": "f4b94461-ae70-413f-8711-6858711a34bd",
+          "card": "b8cb7021-bf6c-4c73-b0c6-7d78197ab52b"
+        },
+        {
+          "id": "2905e088-7e3a-44fa-87b8-2d916877e9f0",
+          "card": "0bff3608-d88b-499a-aea2-b7a113321fa0"
+        },
+        {
+          "id": "521f6162-9c49-4fc2-9acc-073d8ef897fd",
+          "card": "d93fe7df-a3b6-4bbd-abc0-1ae51a863fe9"
+        },
+        {
+          "id": "13eb4fb4-2c83-4700-886d-30f116da88e4",
+          "card": "b11a4d58-8d0f-4ac1-9378-a7785617e4f7"
+        },
+        {
+          "id": "764d7465-16e6-4d94-a2b2-b935d290950c",
+          "card": "f394d2a1-e71e-4d59-acb5-44add2e12249"
+        },
+        {
+          "id": "6b89b24f-2747-4cc4-aef6-69d71ede7e30",
+          "card": "d497f3b4-d921-4bfc-bfae-fa9026a083c1"
+        },
+        {
+          "id": "9045f5d2-b950-448d-a984-7fb81db74288",
+          "card": "cbf68183-f47a-41d1-af2e-9d390c9a5841"
+        },
+        {
+          "id": "01d48549-5975-4c7d-b279-19cfd478e00e",
+          "card": "ee294350-23e4-44a7-8113-da31d246dd34"
+        },
+        {
+          "id": "b512fb7f-4acb-4abb-8da0-dfe394162bbc",
+          "card": "9ce35e09-5f21-480f-9cad-a6123032249c"
+        },
+        {
+          "id": "11f520a7-3c08-4cb7-8965-0975656902ca",
+          "card": "fd698068-180e-430a-baed-2365de990af8"
+        },
+        {
+          "id": "6379f168-85b4-4fff-ac00-d18b2a69ed75",
+          "card": "e1dddb38-c69d-474d-b885-3dfbc1c47a14"
+        },
+        {
+          "id": "084e819f-53fb-4cc0-8fe5-763bab3187db",
+          "card": "c8cd7e26-fccd-41b6-a37c-cf75c20e5933"
+        },
+        {
+          "id": "6c83c98f-3792-4fec-bab5-6ba2be81a768",
+          "card": "9dcf0b8e-1153-4c41-bba9-63829b0d5ee2"
+        },
+        {
+          "id": "42d0051e-5ba8-4768-b945-fab0e1381c89",
+          "card": "d126127d-6beb-441a-af5f-23254bf61110"
+        },
+        {
+          "id": "5d8e0481-d9de-476a-888e-cf2ac88358d4",
+          "card": "75ddb0c8-2020-4d3d-a602-42ed17c122dc"
+        },
+        {
+          "id": "b82226c3-e497-443c-bc32-9a4bc1aea207",
+          "card": "d6afdf10-3e04-4402-8e7b-1fa3c5d36643"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Structure Deck EX: Dark Magician the Magician of Black Magic",
+      "id": 1232431
+    }
+  }
+}

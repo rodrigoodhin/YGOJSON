@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/card.json",
+  "id": "d4e2d317-c075-4fce-97cd-6f217f1be39a",
+  "text": {
+    "en": {
+      "name": "Token (Tag Force 3)",
+      "effect": "This card can be used as any Token.\n\n\"Jaden's last hope is you!\"",
+      "official": false
+    },
+    "ja": {
+      "name": "\u30c8\u30fc\u30af\u30f3",
+      "effect": "\u3053\u306e\u30ab\u30fc\u30c9\u306f\u30c8\u30fc\u30af\u30f3\u3068\u3057\u3066\u4f7f\u7528\u3059\u308b\u4e8b\u304c\u3067\u304d\u308b\u3002\n\n\u300e\u5341\u4ee3\u6700\u5f8c\u306e\u76f8\u68d2\u306f\u30ad\u30df\u3060\uff01\u300f"
+    }
+  },
+  "cardType": "token",
+  "passwords": [],
+  "images": [
+    {
+      "id": "a407d751-bc17-46b5-bbbb-6281759158d6",
+      "card": "https://img.yugipedia.com/5/56/Token-TFGX-JP-NPR-TagForce3.png"
+    }
+  ],
+  "sets": [
+    "8c6fc9c1-48b0-4183-b76f-7097b4527c30"
+  ],
+  "legality": {},
+  "externalIDs": {
+    "yugipedia": [
+      {
+        "name": "Token (Tag Force 3)",
+        "id": 1225585
+      }
+    ]
+  },
+  "series": []
+}

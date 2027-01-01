@@ -1,0 +1,92 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "6fa92c3e-8458-4d06-a0eb-50f597a1a0de",
+  "name": {
+    "en": "Winner's Pack 2026 Vol.2",
+    "ja": "\u30a6\u30a3\u30ca\u30fc\u30ba\u30d1\u30c3\u30af \uff12\uff10\uff12\uff16 \uff36\uff4f\uff4c\uff0e\uff12"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "26WP-JP",
+      "date": "2026-07-01",
+      "image": "https://img.yugipedia.com/3/3c/26WP-BoosterJP-Vol2.png",
+      "cardImages": {
+        "unlimited": {
+          "7a8afc46-5a74-468e-bdf1-d8ab50fab0bd": "https://img.yugipedia.com/1/17/Theorealize-26WP-JP-UPR.png"
+        }
+      },
+      "cardInfo": {
+        "unlimited": {
+          "7a8afc46-5a74-468e-bdf1-d8ab50fab0bd": {
+            "image": "https://img.yugipedia.com/1/17/Theorealize-26WP-JP-UPR.png"
+          }
+        }
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {
+        "dbIDs": [
+          1000009606000
+        ]
+      }
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/3/3c/26WP-BoosterJP-Vol2.png",
+      "cards": [
+        {
+          "id": "2d6f995b-0f89-4272-9e29-db7959cd6f0f",
+          "card": "2af832c6-8c71-46b5-ac72-39181393a703",
+          "suffix": "201",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "03a77ad3-0cf4-4c9d-862c-eaa7ad3210d2",
+          "card": "5e4f73ba-5a85-44c9-b04e-e8cb39e77336",
+          "suffix": "202",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "1c4c4f7a-5fc4-4038-8566-2966d7e27ffa",
+          "card": "6fbe3a9d-05c8-4f3b-856b-8b200f92e44f",
+          "suffix": "203",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "7a8afc46-5a74-468e-bdf1-d8ab50fab0bd",
+          "card": "c7b3d7c6-d39f-41d4-a756-412ebaec103f",
+          "suffix": "204",
+          "rarity": "ultraparallel"
+        },
+        {
+          "id": "bbd34e9f-4cfb-43df-a839-c3071eb3922a",
+          "card": "8391f61a-cc92-4ad5-929f-bf450a334a2b",
+          "suffix": "205",
+          "rarity": "ultraparallel"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Winner's Pack 2026 Vol.2",
+      "id": 1202028
+    }
+  }
+}

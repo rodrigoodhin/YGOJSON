@@ -1,0 +1,145 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "0b62b435-364e-4cbd-a2fc-8ed1b359eec0",
+  "date": "2026-11-24",
+  "name": {
+    "en": "Shadow of an Eternal Vow"
+  },
+  "contents": [
+    {
+      "formats": [
+        "masterduel"
+      ],
+      "image": "https://img.yugipedia.com/5/5a/Shadow_of_an_Eternal_Vow-Pack-Master_Duel.png",
+      "cards": [
+        {
+          "id": "7dad7e20-702d-4ed8-bbe8-4e4181e93608",
+          "card": "9c1bf200-4755-4610-a18b-5fb0a5214720"
+        },
+        {
+          "id": "d7a27d03-b4f7-4a55-810a-d7d097fb0b20",
+          "card": "bc4e60a4-9d07-436f-add0-0b24bda27786"
+        },
+        {
+          "id": "f04676df-5d06-4865-bf29-2ad7723ea158",
+          "card": "829491e1-5124-4bf1-9df2-a9c5dacb286b"
+        },
+        {
+          "id": "7538c010-0143-4974-a034-90b1821e3a2c",
+          "card": "8a551fc5-693b-4716-9729-2c02fb076791"
+        },
+        {
+          "id": "2f07858f-52ac-49dd-9b19-8f71d212ea41",
+          "card": "5865190b-1315-4329-9910-a287cb20ca95"
+        },
+        {
+          "id": "badd6f5a-25c8-4385-bfa5-93490d77b9d4",
+          "card": "ed8e74ca-1c43-4e82-9213-cc3cdca94320"
+        },
+        {
+          "id": "48cedf06-8a95-4aaf-b3a6-78c181bde151",
+          "card": "0d439404-104d-4bde-b3ce-444b0a23b42b"
+        },
+        {
+          "id": "053e111b-f6f6-451d-a041-1cc3eae27a45",
+          "card": "a5767b87-6639-4427-a06f-da236c5baa43"
+        },
+        {
+          "id": "0eb9107b-1a3b-469e-84df-53a40b10685b",
+          "card": "bfe44ba3-63a7-4612-8a8a-0bfac42d89a1"
+        },
+        {
+          "id": "79963d66-fb2a-49e2-8a46-c9841fda700e",
+          "card": "e50c787f-7eb4-4541-a8d0-77c2de16c670"
+        },
+        {
+          "id": "625f5657-20ee-4af4-8f7c-1c88201545af",
+          "card": "9ee11b05-2a58-44ea-9572-4ab61a27ae78"
+        },
+        {
+          "id": "0efcd0f4-bad7-40e8-9f1b-9082ccbd3a14",
+          "card": "e7875e16-2782-4f1a-b8c6-5fed3dbbaf66"
+        },
+        {
+          "id": "44ffa28a-71a7-4380-9177-856b3227d5b8",
+          "card": "1b0a8067-dd2b-4882-98f4-05f5751b5962"
+        },
+        {
+          "id": "2308bba3-f3f9-4b6f-967b-3fda379ac8bc",
+          "card": "980619d6-4ff4-49e9-9eae-1f44bc5bb1b3"
+        },
+        {
+          "id": "a83a4d04-d7b2-4013-95be-13b7f353f169",
+          "card": "8ac2cca8-578b-44b3-9a5a-0291a5d8f67d"
+        },
+        {
+          "id": "e3500151-a45a-4a36-9d48-74483f3794ef",
+          "card": "b869f64e-9428-4e76-9e26-fd22c5fa67dc"
+        },
+        {
+          "id": "30c388c7-aabf-4ae3-84ee-1b4bb0255505",
+          "card": "72ccc917-c2a8-47f6-a0e8-0f89c2184709"
+        },
+        {
+          "id": "eabe5890-b93e-4d30-8f96-ccc52bcd3bad",
+          "card": "660958f3-4bd5-49df-aae4-088428d677f3"
+        },
+        {
+          "id": "c39b971a-e32e-4861-9e05-5eec058c0697",
+          "card": "a58c9f6d-02b8-4463-a0b6-6c7086cc218d"
+        },
+        {
+          "id": "ec50bb99-7d6c-48de-a472-ab4105e27329",
+          "card": "2604f9e0-c346-401b-963c-d4109b63a742"
+        },
+        {
+          "id": "61acdc89-55b8-4d20-b24a-bc7bdf6fcfe3",
+          "card": "eae85db1-f9c2-4071-a7a3-13001e0b45fe"
+        },
+        {
+          "id": "78303f55-f36c-46db-9f77-1c96a9f3e9b9",
+          "card": "9d44c418-0715-4b73-b544-8db1b969f1c0"
+        },
+        {
+          "id": "a6a9d55c-bbb2-4c24-9fff-c827d0cd0fff",
+          "card": "66554957-4450-4cb3-a871-ef855a026af7"
+        },
+        {
+          "id": "b8c50e4f-d64b-4531-bb82-1c71b08c9350",
+          "card": "f8c223b7-1121-4f4f-a41d-f564cef50ba7"
+        },
+        {
+          "id": "384027ed-30e3-4bf7-8b74-592d718f47b9",
+          "card": "d9885d8b-17a3-4b54-8e01-63d67c1684d3"
+        },
+        {
+          "id": "b8344c27-039f-4ae7-91bc-26c79f29df8a",
+          "card": "c3e710b7-7062-497c-90cd-017c9ae55e7c"
+        },
+        {
+          "id": "36840dc0-5ff1-468b-8130-64ed41897e80",
+          "card": "8c3d586a-e719-4a0f-8b72-5381c817b6ab"
+        },
+        {
+          "id": "704a109d-80e3-443b-b9b6-93fda9c14e94",
+          "card": "3576d9bd-314d-48e8-9605-1a79d9cb3c43"
+        },
+        {
+          "id": "e85d8ccd-b25e-4776-8acb-ca52f52d1eaf",
+          "card": "ff33e430-cd8c-4cff-bc73-b2ba5bbc6428"
+        },
+        {
+          "id": "276ea169-7c44-4cf8-8382-4344189f70e3",
+          "card": "d55a119e-e4f1-4d1c-bbd8-64debb462aaf"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Shadow of an Eternal Vow",
+      "id": 1243231
+    }
+  }
+}

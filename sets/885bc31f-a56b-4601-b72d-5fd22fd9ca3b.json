@@ -1,0 +1,275 @@
+{
+  "$schema": "https://raw.githubusercontent.com/iconmaster5326/YGOJSON/main/schema/v1/set.json",
+  "id": "885bc31f-a56b-4601-b72d-5fd22fd9ca3b",
+  "name": {
+    "en": "Rarity Collection: Climax Scene Edition",
+    "ja": "\uff32\uff21\uff32\uff29\uff34\uff39 \uff23\uff2f\uff2c\uff2c\uff25\uff23\uff34\uff29\uff2f\uff2e \uff0d\uff23\uff2c\uff29\uff2d\uff21\uff38 \uff33\uff23\uff25\uff2e\uff25 \uff25\uff24\uff29\uff34\uff29\uff2f\uff2e\uff0d"
+  },
+  "locales": {
+    "jp": {
+      "language": "ja",
+      "prefix": "RC05-JP",
+      "date": "2027-02-27",
+      "image": "https://img.yugipedia.com/e/e0/RC05-BoosterJP.png",
+      "cardImages": {
+        "unlimited": {}
+      },
+      "cardInfo": {
+        "unlimited": {}
+      },
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "externalIDs": {}
+    }
+  },
+  "contents": [
+    {
+      "locales": [
+        "jp"
+      ],
+      "formats": [
+        "ocg"
+      ],
+      "editions": [
+        "unlimited"
+      ],
+      "image": "https://img.yugipedia.com/e/e0/RC05-BoosterJP.png",
+      "cards": [
+        {
+          "id": "95a22640-4fdc-4953-b0c0-8f34bd6e7adf",
+          "card": "329cbe42-bab7-44e0-bc69-c07f984023dd",
+          "suffix": "001",
+          "rarity": "ultra",
+          "qty": 2
+        },
+        {
+          "id": "9382bc5d-f104-4d22-9226-34d6dcc8e2cf",
+          "card": "329cbe42-bab7-44e0-bc69-c07f984023dd",
+          "suffix": "001",
+          "rarity": "secret"
+        },
+        {
+          "id": "fc86096a-007e-44af-b8e6-94a3092b36a7",
+          "card": "329cbe42-bab7-44e0-bc69-c07f984023dd",
+          "suffix": "001",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "e9ad68bf-d688-4c05-a360-29909ae838cf",
+          "card": "cde94d36-1cae-4563-b41f-4ada4d31d9cf",
+          "suffix": "007",
+          "rarity": "ultra"
+        },
+        {
+          "id": "39294df6-6b51-495c-b394-4f4e64a4173d",
+          "card": "cde94d36-1cae-4563-b41f-4ada4d31d9cf",
+          "suffix": "007",
+          "rarity": "secret"
+        },
+        {
+          "id": "4da7d822-6e4b-42af-a043-97fe96aa4b8b",
+          "card": "be68e529-e24d-4a88-979a-50adc0b6fb72",
+          "suffix": "008",
+          "rarity": "ultra"
+        },
+        {
+          "id": "a01bfa70-8566-4d45-97d7-85e5b5b3b6b5",
+          "card": "be68e529-e24d-4a88-979a-50adc0b6fb72",
+          "suffix": "008",
+          "rarity": "secret"
+        },
+        {
+          "id": "f30d2515-154e-4aa0-ad72-e925a58da8e4",
+          "card": "2454dd0b-5492-4248-8aca-9d8ccdd5d975",
+          "suffix": "023",
+          "rarity": "super"
+        },
+        {
+          "id": "a7c6f1bb-8918-44c6-b582-a9adf09bd3ca",
+          "card": "2454dd0b-5492-4248-8aca-9d8ccdd5d975",
+          "suffix": "023",
+          "rarity": "secret"
+        },
+        {
+          "id": "11fba295-5be2-4f80-b7ba-2fe1ca19ee2a",
+          "card": "2454dd0b-5492-4248-8aca-9d8ccdd5d975",
+          "suffix": "023",
+          "rarity": "ultra"
+        },
+        {
+          "id": "b7f72527-acf9-439b-ad35-69f6d5cd447e",
+          "card": "3af3df5f-6793-457f-b10e-0a66e6753845",
+          "suffix": "027",
+          "rarity": "super"
+        },
+        {
+          "id": "e2c4abba-d6ac-46bf-b578-b9a2db0a31e1",
+          "card": "3af3df5f-6793-457f-b10e-0a66e6753845",
+          "suffix": "027",
+          "rarity": "secret"
+        },
+        {
+          "id": "5dfc26df-3f41-43f5-b256-16c61c7df712",
+          "card": "3af3df5f-6793-457f-b10e-0a66e6753845",
+          "suffix": "027",
+          "rarity": "ultra"
+        },
+        {
+          "id": "e91e1697-5033-4a05-85f9-691d48f8c167",
+          "card": "6380cba0-8e26-4cef-b7a3-548e6f29580d",
+          "suffix": "029",
+          "rarity": "super"
+        },
+        {
+          "id": "bca2c100-0c49-4542-ab0f-9ad53a01edcc",
+          "card": "6380cba0-8e26-4cef-b7a3-548e6f29580d",
+          "suffix": "029",
+          "rarity": "secret"
+        },
+        {
+          "id": "f829bf88-aa70-4f89-9397-bb1733bda4ef",
+          "card": "6380cba0-8e26-4cef-b7a3-548e6f29580d",
+          "suffix": "029",
+          "rarity": "ultra"
+        },
+        {
+          "id": "02ce49cd-77b1-4bdf-a24a-e4a2324cbba6",
+          "card": "6380cba0-8e26-4cef-b7a3-548e6f29580d",
+          "suffix": "029",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "083068e1-da0f-4bc5-bdcf-c5a1c7e6ec02",
+          "card": "0a5c3f72-054c-4b0a-828d-c327a33b5683",
+          "suffix": "035",
+          "rarity": "super"
+        },
+        {
+          "id": "f404f9bf-1fb6-4479-8830-0dde42ca00dc",
+          "card": "0a5c3f72-054c-4b0a-828d-c327a33b5683",
+          "suffix": "035",
+          "rarity": "secret"
+        },
+        {
+          "id": "fd65e9bd-12ee-4760-a133-8875cf9bbd57",
+          "card": "0a5c3f72-054c-4b0a-828d-c327a33b5683",
+          "suffix": "035",
+          "rarity": "ultra"
+        },
+        {
+          "id": "96718e2d-f443-4962-a975-37b621fd68b7",
+          "card": "0a5c3f72-054c-4b0a-828d-c327a33b5683",
+          "suffix": "035",
+          "rarity": "prismaticsecret"
+        },
+        {
+          "id": "d69bb9ea-d7c7-4685-b57c-d1594f99ebaf",
+          "card": "00bb31dd-73f3-4b1e-bc67-14f8055a92ce",
+          "suffix": "040",
+          "rarity": "super"
+        },
+        {
+          "id": "68ed2e44-ee8e-4651-9e4a-2a3c90b5607c",
+          "card": "00bb31dd-73f3-4b1e-bc67-14f8055a92ce",
+          "suffix": "040",
+          "rarity": "secret"
+        },
+        {
+          "id": "6b44f7c3-f802-4160-99e0-b2ec582c7919",
+          "card": "00bb31dd-73f3-4b1e-bc67-14f8055a92ce",
+          "suffix": "040",
+          "rarity": "ultra"
+        },
+        {
+          "id": "1959a137-19b2-40fc-9f90-97ed1f4405a7",
+          "card": "59368354-b2a5-45b2-ab9a-745c9bfd4ecf",
+          "suffix": "042",
+          "rarity": "super"
+        },
+        {
+          "id": "73f6ea78-520f-4043-80f0-eb1d19457c99",
+          "card": "59368354-b2a5-45b2-ab9a-745c9bfd4ecf",
+          "suffix": "042",
+          "rarity": "secret"
+        },
+        {
+          "id": "dfbbcb41-80c7-4559-b305-168e8651d0ad",
+          "card": "59368354-b2a5-45b2-ab9a-745c9bfd4ecf",
+          "suffix": "042",
+          "rarity": "ultra"
+        },
+        {
+          "id": "cdac789b-6d72-4482-b6a8-b8e2ec916dd3",
+          "card": "9baf5984-d398-4246-b962-a167cc8924c7",
+          "suffix": "050",
+          "rarity": "super"
+        },
+        {
+          "id": "f2b2d0fc-c8d5-42c2-a61e-53b6c6ef473c",
+          "card": "9baf5984-d398-4246-b962-a167cc8924c7",
+          "suffix": "050",
+          "rarity": "secret"
+        },
+        {
+          "id": "dd14caa3-26b6-497b-b393-9fda3bb98643",
+          "card": "019a1d5a-ac6a-450f-bea9-49e46abda630",
+          "suffix": "051",
+          "rarity": "super"
+        },
+        {
+          "id": "6b658122-7639-4774-92b1-a0cb8ba6936f",
+          "card": "019a1d5a-ac6a-450f-bea9-49e46abda630",
+          "suffix": "051",
+          "rarity": "secret"
+        },
+        {
+          "id": "94e0f29e-e5a6-42c8-8954-53518fab61d7",
+          "card": "5d6eb9e8-cf28-4b0f-ad06-671ed755364c",
+          "suffix": "052",
+          "rarity": "super"
+        },
+        {
+          "id": "c80351ff-2606-41e9-bb48-3783f9dfa422",
+          "card": "5d6eb9e8-cf28-4b0f-ad06-671ed755364c",
+          "suffix": "052",
+          "rarity": "secret"
+        },
+        {
+          "id": "eacfb27a-23a3-4b13-a80b-168e8f4bbc79",
+          "card": "8164f813-d644-47f4-8f6c-3e71c2c496cd",
+          "suffix": "054",
+          "rarity": "super"
+        },
+        {
+          "id": "cb47098b-069e-4b31-8888-e43e6cc83e98",
+          "card": "8164f813-d644-47f4-8f6c-3e71c2c496cd",
+          "suffix": "054",
+          "rarity": "secret"
+        },
+        {
+          "id": "943e3da1-f751-4073-a71d-bbd7e52283bf",
+          "card": "b68d1f72-60ec-4703-80be-4574402fe664",
+          "suffix": "066",
+          "rarity": "super"
+        },
+        {
+          "id": "ad24859d-132f-4002-a30a-32697fb0236b",
+          "card": "b68d1f72-60ec-4703-80be-4574402fe664",
+          "suffix": "066",
+          "rarity": "secret"
+        }
+      ],
+      "externalIDs": {}
+    }
+  ],
+  "externalIDs": {
+    "yugipedia": {
+      "name": "Rarity Collection: Climax Scene Edition",
+      "id": 1232064
+    }
+  }
+}
